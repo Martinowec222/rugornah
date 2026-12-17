@@ -81,6 +81,26 @@ yes: Sí
 no: No
 no_video: Esta moneda todavía no tiene vídeo
 more_tiktok: Ver más en TikTok
+see_list: Ver la lista de la semana
+on_page: En esta página
+g_title: Rug or nah?
+g_rug: Rug
+g_nah: Nah
+g_next: Siguiente
+g_right: ¡Bien!
+g_wrong: No.
+g_score: {n} de {t} bien
+g_end: ¿Quieres las diez comprobaciones?
+g_learn: Abrir la guía
+g_again: Jugar otra vez
+
+=== game
+rug | El equipo todavía puede crear monedas nuevas. | Puede crear millones y hundir el precio. Comprueba que el permiso «mint» está desactivado.
+nah | La liquidez está quemada. | Buena señal. Nadie puede sacar el dinero del fondo. Aun así, el equipo puede vender sus propias monedas.
+rug | El gráfico solo sube. Nadie ha vendido nunca. | Seguramente es un honeypot: puedes comprar, pero no vender. Busca ventas reales de muchas wallets.
+rug | Un desconocido te escribe sobre un «10x garantizado». | En cripto no hay nada garantizado, y los desconocidos no regalan dinero.
+nah | Haces una pregunta incómoda en el chat y te responden claro. | Buena señal. En los chats de estafas te expulsan por preguntar. Haz también el resto de comprobaciones.
+rug | Diez wallets tienen el 70 % de la moneda. | Si venden, el precio desaparece en minutos. Más de un 20–30 % ya es un aviso.
 
 === home
 title: Las memecoins más calientes de la semana
@@ -93,7 +113,7 @@ Diez monedas de las que habla todo el mundo, qué son y qué puede salir mal. ¿
 @hotlist
 ~ Estar en esta lista significa que una moneda llama la atención. No significa que sea segura ni una buena compra.
 ## Lee esto antes de comprar nada
-@guides-short
+@guides
 @telegram
 
 === new-launches

@@ -83,6 +83,26 @@ yes: Evet
 no: Hayır
 no_video: Bu coin için henüz video yok
 more_tiktok: TikTok’ta daha fazlası
+see_list: Haftanın listesini gör
+on_page: Bu sayfada
+g_title: Rug or nah?
+g_rug: Rug
+g_nah: Nah
+g_next: Sıradaki
+g_right: Doğru!
+g_wrong: Olmadı.
+g_score: {t} soruda {n} doğru
+g_end: On kontrolün hepsini ister misin?
+g_learn: Rehberi aç
+g_again: Tekrar oyna
+
+=== game
+rug | Ekip hâlâ yeni coin üretebiliyor. | Milyonlarca coin üretip fiyatı çökertebilir. “Mint” yetkisinin kapalı olduğunu kontrol et.
+nah | Likidite yakılmış. | İyi işaret. Kimse havuzdaki parayı çekemez. Yine de ekip kendi coin’lerini satabilir.
+rug | Grafik hep yukarı gidiyor. Bugüne kadar kimse satmamış. | Büyük ihtimalle honeypot: alabilirsin ama satamazsın. Birçok cüzdandan gerçek satış ara.
+rug | Tanımadığın biri “garantili 10x” diye yazıyor. | Kriptoda hiçbir şey garanti değildir ve yabancılar bedava para dağıtmaz.
+nah | Sohbette zor bir soru soruyorsun ve net bir cevap alıyorsun. | İyi işaret. Dolandırıcı sohbetleri soru soranı atar. Yine de diğer kontrolleri yap.
+rug | Coin’in %70’i on cüzdanda. | Satarlarsa fiyat dakikalar içinde biter. %20–30’un üstü bile uyarıdır.
 
 === home
 title: Haftanın en popüler memecoin’leri
@@ -95,7 +115,7 @@ Herkesin paylaştığı on coin, ne oldukları ve neyin ters gidebileceği. Yeni
 @hotlist
 ~ Bu listede olmak, coin’in ilgi gördüğü anlamına gelir. Güvenli ya da iyi bir alım olduğu anlamına gelmez.
 ## Bir şey almadan önce bunları oku
-@guides-short
+@guides
 @telegram
 
 === new-launches

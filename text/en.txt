@@ -82,6 +82,26 @@ yes: Yes
 no: No
 no_video: No video for this coin yet
 more_tiktok: Watch more on TikTok
+see_list: See this week’s list
+on_page: On this page
+g_title: Rug or nah?
+g_rug: Rug
+g_nah: Nah
+g_next: Next
+g_right: Right!
+g_wrong: Nope.
+g_score: {n} of {t} right
+g_end: Want all ten checks?
+g_learn: Open the guide
+g_again: Play again
+
+=== game
+rug | The team can still create new coins. | They can print millions and crush the price. Make sure the mint authority is off.
+nah | The liquidity is burned. | Good sign. Nobody can pull the money out of the pool. The team can still dump its own coins, though.
+rug | The chart only goes up. Nobody has ever sold. | Probably a honeypot: buying works, selling doesn’t. Look for real sells from many wallets.
+rug | A stranger messages you about a “guaranteed 10x”. | Nothing in crypto is guaranteed, and strangers don’t give away free money.
+nah | You ask a hard question in the chat and get a straight answer. | Good sign. Scam chats ban people for asking. Still do the other checks.
+rug | Ten wallets hold 70% of the coin. | If they sell, the price is gone in minutes. Over 20–30% is already a warning.
 
 === home
 title: Hottest memecoins this week
@@ -94,7 +114,7 @@ Ten coins everyone is posting about, what they are, and what could go wrong. New
 @hotlist
 ~ Being on this list means a coin is getting attention. It does not mean it is safe or a good buy.
 ## Read these before you buy anything
-@guides-short
+@guides
 @telegram
 
 === new-launches

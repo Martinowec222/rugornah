@@ -26,6 +26,8 @@ BASE = 'https://' + SITE['domain'].replace('https://', '').strip('/')
 _ry = open(os.path.join(ROOT, 'render.yaml'), encoding='utf-8').read()
 # affiliate buttons stay hidden until their link in render.yaml is real
 LIVE_GO = {k for k, d in re.findall(r'source: /go/(\S+)\s+destination: (\S+)', _ry) if 'REPLACE' not in d}
+import hashlib   # changes the ?v= number when the design changes, so visitors get the new one at once
+VER = hashlib.md5(b''.join(open(os.path.join(ROOT, 'static', f), 'rb').read() for f in ('styles.css', 'app.js'))).hexdigest()[:8]
 NAME = SITE['name']; TT = SITE['tiktok']; TG = SITE['telegram']; CT = SITE['contact']
 
 # ---------- text files
@@ -50,6 +52,20 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'coins', '*.ini'))):
     if 'coin' not in c: stop(f'coins/{slug}.ini must start with [coin]')
     if c['coin'].get('draft') == 'yes': notes.append(f'coins/{slug}.ini is a draft, so it is not published'); DRAFTS.add(slug); continue
     COINS[slug] = c['coin']
+
+SVG = {  # simple line icons for the guide cards
+ 'guide_rug': '<path d="M22 6L4 37h36z"/><path d="M22 18v8M22 31.500v.1"/>',
+ 'guide_buy': '<path d="M6 15h28l-7-7M38 29H10l7 7"/>',
+ 'guide_wallets': '<rect x="5" y="11" width="34" height="25" rx="6"/><path d="M39 19H29a4.500 4.500 0 0 0 0 9h10M10 11l18-6v6"/>',
+ 'guide_exchanges': '<path d="M9 37V22M17.500 37V11M26 37V17M34.500 37V6"/><path d="M5 37h34"/>',
+ 'plane': '<path d="M40 5L4 20l11 5 4 13 7-9 9 6z"/><path d="M40 5L15 25"/>'}
+def svg(k): return f'<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{SVG[k]}</svg>'
+def icon(c):
+    """Coin logo from static/coins/<ticker>.webp (or .png, .svg). No file: a round badge with letters."""
+    k = re.sub(r'[^a-z0-9]', '', c['ticker'].lower())
+    for e in ('webp', 'png', 'svg'):
+        if k and os.path.exists(os.path.join(ROOT, 'static', 'coins', f'{k}.{e}')): return f'<img class="ico" src="/coins/{k}.{e}" width="46" height="46" alt="">'
+    return f'<span class="ico k{sum(map(ord, k)) % 4}" aria-hidden="true">{esc(c["ticker"].strip("$")[:2].upper())}</span>'
 
 def filled(prefix): return [x for x in S.sections() if x.startswith(prefix) and S[x].get('name', '').strip()]
 
@@ -131,35 +147,75 @@ class L:
         p = c.get('page', '').strip(); p = '' if p in DRAFTS else p; cl = f' class="{cls}"' if cls else ''
         return f'<li><a href="{s.coinurl(p, where)}"{cl}>{inner}</a></li>' if p else f'<li><div{cl}>{inner}</div></li>'
     def soon(s): return f'<div class="note"><p>{s.t("soon")}</p></div>'
+    def top(s, c): return f'<span class="coin-top">{icon(c)}<span><b>{esc(c["name"])}</b><span class="meta">{s.on(c)}</span></span>'
+    def moves(s):
+        """The hot list as (section name, data, text, falling?, size of the move)."""
+        out = []
+        for w in filled('hot '):
+            n, down = s.move(S[w]['move'], f'site.ini [{w}]'); out.append((w, S[w], n, down, abs(float(S[w]['move'].replace(',', '.').replace('−', '-')))))
+        return out
     def hot(s):
-        rows = []
-        for i, w in enumerate(filled('hot '), 1):
-            c = S[w]; n, down = s.move(c['move'], f'site.ini [{w}]')
-            rows.append(s.rowlink(c, 'first' if i == 1 else '', f'<span class="rank">{i}</span><span><b>{esc(c["name"])}</b><span class="meta">{s.on(c)}</span></span>'
-                f'<span class="move{" down" if down else ""}">{n}<small>{s.t("days7")}</small></span><span class="take">{s.field(c, "take", w)}</span>', w))
-        j = '\n'.join
-        if not rows: return s.soon()
-        if len(rows) < 6 or not s.ad('box'): return f'<ol class="coins">\n{j(rows)}\n</ol>\n{s.ad("box")}'
-        return f'<ol class="coins">\n{j(rows[:5])}\n</ol>\n{s.ad("box")}\n<ol class="coins" start="6">\n{j(rows[5:])}\n</ol>'
+        ms = s.moves(); big = max([m[4] for m in ms] + [0.1]); rows = []
+        if not ms: return s.soon()
+        for i, (w, c, n, down, v) in enumerate(ms, 1):
+            row = s.rowlink(c, f'coin {"down" if down else "up"}', f'{s.top(c)}<span class="rank">{i}</span></span><span class="move">{n}<small>{s.t("days7")}</small></span>'
+                f'<svg class="bar" aria-hidden="true"><rect width="{max(1.5, 100 * v / big):.1f}%" height="100%" rx="3"/></svg><span class="take">{s.field(c, "take", w)}</span>', w)
+            rows.append(row.replace('<li>', '<li class="big">', 1) if i == 1 else row)
+        box = s.ad('box')
+        if box: rows.insert(6, f'<li>{box}</li>')
+        else: a, b = s.t('guide_rug').split(' | '); rows.append(f'<li><a class="coin tile" href="{s.url("guide-spot-a-rug-pull")}">{svg("guide_rug")}<span><b>{a}</b>{b}</span></a></li>')
+        return '<ol class="coins" id="list">\n' + '\n'.join(rows) + '\n</ol>'
+    def ticker(s):
+        ms = s.moves()
+        if not ms: return ''
+        li = ''.join(f'<li class="{"down" if d else "up"}">{icon(c)}{esc(c["ticker"])} <em>{n}</em></li>' for _, c, n, d, _v in ms)
+        return f'<div class="ticker" aria-hidden="true"><ul>{li}{li}</ul></div>'
+    def game(s):
+        li = ''
+        for l in s.pages['game']:
+            a, q, why = l.split(' | ')
+            if a not in ('rug', 'nah'): stop(f'text/{s.c}.txt, game: each line starts with rug or nah')
+            li += f'<li data-a="{a}"><p class="say">{s.inl(q)}</p><p class="why">{s.inl(why)}</p></li>\n'
+        t = s.t
+        return (f'<section class="game" data-right="{t("g_right")}" data-wrong="{t("g_wrong")}" aria-labelledby="gt"><div class="game-top"><h2 id="gt">{t("g_title")}</h2><span class="count"></span></div>\n<ol class="deck">\n{li}'
+                f'<li class="end" data-score="{t("g_score")}"><p class="say"></p><p class="why">{t("g_end")} <a class="btn" href="{s.url("guide-spot-a-rug-pull")}">{t("g_learn")}</a></p></li></ol>\n'
+                f'<div class="game-btns"><button class="b-rug" type="button">{t("g_rug")}</button><button class="b-nah" type="button">{t("g_nah")}</button><button class="b-next" type="button" data-again="{t("g_again")}" hidden>{t("g_next")}</button></div>'
+                f'<p class="skip" aria-live="polite"></p></section>')
+    def hero(s, head):
+        fl = ''.join(f'<span class="float f{i}" aria-hidden="true">{icon(m[1])}</span>' for i, m in enumerate([m for m in s.moves() if icon(m[1]).startswith('<img')][1:5], 1))
+        go = f'<a class="btn" href="#list">{s.t("see_list")}</a><a class="btn line" href="{s.url("guides")}">{s.t("nav_guides")}</a>' if s.moves() else ''
+        return f'<div class="hero">{fl}<div class="wrap"><div class="hero-text">\n{head}\n{go}</div>\n{s.game()}</div></div>'
+    def doc(s, b):
+        """Text page: heading, then the contents box and ad beside the text on a computer."""
+        box = re.search(r'<!-- AD SLOT 300x250 -->\n<a class="ad ad-rect".*?</a>', b, re.S); ad = box[0] if box else ''
+        if ad: b = b.replace(ad, '')
+        i = b.find('</h1>') + 5
+        m = re.match(r'(\s*<p>\s*<span class="tag">.*?</p>)?(\s*<p class="lead">.*?</p>)?(\s*<p class="soft">.*?</p>)?(\s*<a class="btn.*?</a>)?', b[i:], re.S); i += m.end()
+        heads = []
+        def num(m): heads.append(re.sub('<[^>]+>', '', m[1])); return f'<h2 id="s{len(heads)}">{m[1]}</h2>'
+        main = re.sub(r'<h2>(.*?)</h2>(?!<p>)', num, b[i:])
+        toc = f'<details class="toc" open><summary>{s.t("on_page")}</summary><ol>' + ''.join(f'<li><a href="#s{n}">{h}</a></li>' for n, h in enumerate(heads, 1)) + '</ol></details>' if len(heads) > 2 else ''
+        side = f'<aside class="side">{toc}{ad}</aside>' if toc or ad else ''
+        return f'<div class="{"doc" if side else "plain"}"><div class="doc-head">{b[:i]}</div>\n{side}\n<div class="doc-main">{main}</div></div>'
     def new(s):
         rows = []
         for w in filled('new '):
             c = S[w]; d = s.date(pdate(c['launched'], f'site.ini [{w}] launched'), True)
-            rows.append(s.rowlink(c, '', f'<span><b>{esc(c["name"])}</b><span class="meta">{s.on(c)}</span></span><span class="when">{d}</span><span class="take">{s.field(c, "take", w)}</span>', w))
+            rows.append(s.rowlink(c, 'coin', f'{s.top(c)}<span class="when">{d}</span></span><span class="take">{s.field(c, "take", w)}</span>', w))
         if not rows: return s.soon()
-        return '<ol class="coins new">\n' + '\n'.join(rows) + '\n</ol>'
+        return '<ol class="coins">\n' + '\n'.join(rows) + '\n</ol>'
     def guides(s, skip=None, only=None):
         r = ''
         for slug, k in GUIDES:
             if slug == skip or (only and slug not in only): continue
-            a, b = s.t(k).split(' | '); r += f'<li><a href="{s.url(slug)}"><b>{a}</b>{b}</a></li>\n'
-        return f'<ul class="links">\n{r}</ul>'
+            a, b = s.t(k).split(' | '); r += f'<li><a href="{s.url(slug)}">{svg(k)}<b>{a}</b>{b}</a></li>\n'
+        return f'<ul class="links{"" if skip else " wide4"}">\n{r}</ul>'
     def btn(s, href, label, line=False): return f'<a class="btn{" line" if line else ""}" href="{esc(href)}" rel="noopener" target="_blank">{label}</a>'
     def aff(s, slug, label, line=False):
         if slug not in LIVE_GO: return ''
         return f'<p class="affp"><a class="btn{" line" if line else ""}" href="/go/{slug}" rel="sponsored nofollow noopener" target="_blank">{esc(label)}</a><span class="aff">{s.t("affiliate")}</span></p>'
     def telegram(s):
-        return f'<section class="cta"><h2>{s.t("tg_title")}</h2><p>{s.t("tg_text")}</p>{s.btn(TG, s.t("tg_button"))}<p class="soft">{s.t("tg_note")}</p></section>'
+        return f'<section class="cta"><h2>{s.t("tg_title")}</h2><p>{s.t("tg_text")}</p>{s.btn(TG, s.t("tg_button"))}<p class="soft">{s.t("tg_note")}</p>{svg("plane")}</section>'
     def prices(s):
         r = ''
         for k, size in (('top', '728x90, 320x100'), ('box', '300x250'), ('featured', ''), ('launch', ''), ('review', '')):
@@ -274,7 +330,6 @@ class L:
 
     # ---------- page shell
     def shell(s, slug, title, desc, body, index=True, ads=True, og='website', alts=True):
-        if 'ad-rect' not in body: body = body.replace(' rail">', '">')
         t = s.t; hl, _, loc = LANGS[s.c]; url = BASE + s.url(slug)
         links = [('', 'nav_home'), ('new-launches', 'nav_new'), ('guides', 'nav_guides'), ('advertise', 'nav_advertise'), ('about', 'nav_about')]
         nav = ''.join(f'<a href="{s.url(h)}"{" aria-current=page" if h == slug else ""}>{t(k)}</a>' for h, k in links)
@@ -299,12 +354,12 @@ class L:
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0c0a12">
+<meta name="theme-color" content="#0b0912">
 <meta name="google-site-verification" content="rxxn27r5LNbdiCiz6tU83HRvaNuuXHoDpL6iGIIUjXU">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/anton.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v={VER}">{f"{chr(10)}<script src=/app.js?v={VER} defer></script>" if slug == "" else ""}
 </head>
 <body>
 <a class="skip" href="#main">{t("skip")}</a>
@@ -314,6 +369,7 @@ class L:
 <div class="drops"><details class="menu lang" name="top"><summary aria-label="{t("language")}: {LANGS[s.c][1]}">{s.c.upper()}</summary><nav aria-label="{t("language")}">{lang}</nav></details>
 <details class="menu main" name="top"><summary>{t("menu")}</summary><nav aria-label="{t("menu")}">{nav}</nav></details></div>
 </div></header>
+{s.ticker() if slug == "" else ""}
 {s.ad("top") if ads else ""}
 <main id="main">
 {body}
@@ -336,13 +392,14 @@ class L:
             key = p or 'home'; T, D = s.meta_text(key, 'title'), s.meta_text(key, 'desc')
             if not p:
                 ls = [l for l in s.pages['home'] if not re.match(r'(title|desc): ', l)]
-                body = f'<div class="slab"><div class="wrap">\n{s.render("home", ls[:2])}\n</div></div>\n<div class="wrap rail">\n{s.render("home", ls[2:])}\n</div>'
-            else: body = f'<div class="wrap page{"" if p in NO_ADS else " rail"}">\n{s.render(p)}\n</div>'
+                body = f'{s.hero(s.render("home", ls[:2]))}\n<div class="wrap">\n{s.render("home", ls[2:])}\n</div>'
+            elif p in ('guides', 'new-launches'): body = f'<div class="wrap page">\n{s.render(p)}\n</div>'
+            else: body = f'<div class="wrap page">\n{s.doc(s.render(p))}\n</div>'
             s.save(p, s.shell(p, T, D, body, ads=p not in NO_ADS, og='article' if p.startswith('guide-') else 'website'))
         for slug, c in COINS.items():
             f = dict(n=c['name'], t=c['ticker'])
             s.save('coin/' + slug, s.shell('coin/' + slug, esc(s.t('coin_title').format(**f)), esc(s.t('coin_desc').format(**f)),
-                   f'<div class="wrap page rail">\n{s.coin(slug)}\n</div>', index=c.get('draft') != 'yes', og='article'))
+                   f'<div class="wrap page">\n{s.doc(s.coin(slug))}\n</div>', index=c.get('draft') != 'yes', og='article'))
 
 def main():
     if os.path.isdir(OUT): shutil.rmtree(OUT)

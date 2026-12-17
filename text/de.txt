@@ -81,6 +81,26 @@ yes: Ja
 no: Nein
 no_video: Zu diesem Coin gibt es noch kein Video
 more_tiktok: Mehr auf TikTok ansehen
+see_list: Zur Liste der Woche
+on_page: Auf dieser Seite
+g_title: Rug or nah?
+g_rug: Rug
+g_nah: Nah
+g_next: Weiter
+g_right: Richtig!
+g_wrong: Leider nein.
+g_score: {n} von {t} richtig
+g_end: Willst du alle zehn Prüfungen?
+g_learn: Zur Anleitung
+g_again: Noch mal spielen
+
+=== game
+rug | Das Team kann noch neue Coins erzeugen. | Es kann Millionen davon erzeugen und den Preis zerstören. Prüf, ob das Mint-Recht aus ist.
+nah | Die Liquidität ist verbrannt. | Gutes Zeichen. Niemand kommt an das Geld im Pool. Seine eigenen Coins kann das Team trotzdem verkaufen.
+rug | Der Chart steigt nur. Noch nie hat jemand verkauft. | Wahrscheinlich ein Honeypot: Kaufen geht, Verkaufen nicht. Such nach echten Verkäufen von vielen Wallets.
+rug | Ein Fremder schreibt dir von „garantiert 10x“. | Bei Krypto ist nichts garantiert, und Fremde verschenken kein Geld.
+nah | Du stellst im Chat eine kritische Frage und bekommst eine klare Antwort. | Gutes Zeichen. In Betrüger-Chats fliegt raus, wer fragt. Mach trotzdem die anderen Prüfungen.
+rug | Zehn Wallets halten 70 % des Coins. | Verkaufen sie, ist der Preis in Minuten weg. Schon mehr als 20–30 % sind eine Warnung.
 
 === home
 title: Die heißesten Memecoins der Woche
@@ -93,7 +113,7 @@ Zehn Coins, über die alle posten, was dahintersteckt und was schiefgehen kann. 
 @hotlist
 ~ Ein Platz auf dieser Liste heißt, dass ein Coin Aufmerksamkeit bekommt. Es heißt nicht, dass er sicher oder ein guter Kauf ist.
 ## Lies das, bevor du etwas kaufst
-@guides-short
+@guides
 @telegram
 
 === new-launches
