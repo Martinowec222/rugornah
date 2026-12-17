@@ -356,8 +356,10 @@ class L:
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0912">
 <meta name="google-site-verification" content="rxxn27r5LNbdiCiz6tU83HRvaNuuXHoDpL6iGIIUjXU">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="preload" href="/assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v={VER}">{f"{chr(10)}<script src=/app.js?v={VER} defer></script>" if slug == "" else ""}
 </head>
