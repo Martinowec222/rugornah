@@ -1,0 +1,387 @@
+# Türkçe metinler. Kelimeleri değiştir, satır başındaki işaretlere dokunma.
+# Türkiye'de yabancı platformların tanıtımı izinsiz faaliyet sayılıyor. Bu yüzden borsa rehberinde
+# borsa bağlantısı yok. Hukuki görüş almadan ekleme.
+
+=== ui
+nav_home: Haftanın listesi
+nav_new: Yeni coin’ler
+nav_guides: Rehberler
+nav_advertise: Reklam ver
+nav_about: Hakkımda
+nav_disclaimer: Yasal uyarı
+nav_privacy: Gizlilik
+menu: Menü
+language: Dil
+skip: İçeriğe geç
+ad: Reklam
+sponsored: Sponsorlu
+your_ad: Reklamın burada
+affiliate: Ortaklık bağlantısı. Kaydolursan komisyon kazanabilirim.
+footer_risk: **Yatırım tavsiyesi değildir.** Memecoin’ler son derece risklidir ve çoğu sıfıra iner. Kaybetmeyi göze alamayacağın parayı asla harcama. Yalnızca 18 yaş ve üzeri için.
+footer_ads: Bu site reklamlardan, sponsorlu alanlardan ve ortaklık bağlantılarından para kazanır. Hepsi her zaman etiketlidir.
+months: Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık
+date: {d} {m} {y}
+date_short: {d} {m}
+percent: %{n}
+decimal: ,
+days7: 7 gün
+on_chain: {t}, {c} ağında
+see_coin: Coin’e bak
+more_guides: Diğer rehberler
+guide_rug: Rug pull nasıl anlaşılır? | Yaklaşık beş dakika süren on kontrol.
+guide_buy: Solana’da memecoin nasıl alınır? | Sıfırdan ilk takasına kadar adım adım.
+guide_wallets: Memecoin için en iyi cüzdanlar | Phantom, Solflare ve donanım cüzdanları karşılaştırması.
+guide_exchanges: Yeni başlayanlar için borsa seçimi | SPK listesi nasıl kontrol edilir ve nelere bakılır?
+tg_title: Liste Telegram’ına gelsin
+tg_text: Haftalık liste yayınlanınca tek mesaj, dolandırıcılık gibi görünen bir şey olunca da uyarı.
+tg_button: Telegram’a katıl
+tg_note: Sana asla ilk ben yazmam ve kurtarma ifadeni asla istemem.
+tiktok_button: TikTok’ta takip et
+contact_button: Telegram’dan yaz
+price_spot: Alan
+price_where: Nerede görünür
+price_week: Haftalık
+price_top: Üst banner | Reklam olan her sayfada, başlığın altında
+price_box: Dikdörtgen | Ana sayfa, yeni coin’ler, coin sayfaları ve rehberler
+price_featured: Öne çıkan coin | Ana sayfanın en üstü
+price_launch: Öne çıkan yeni coin, 2 alan | Yeni coin’ler sayfasının en üstü
+price_review: Sponsorlu inceleme, tek ödeme | Sponsorlu etiketiyle kendi sayfası
+back_home: Haftanın listesine dön
+coin_title: {n} ({t}) nedir ve nasıl alınır?
+coin_desc: {n} ({t}) nedir, hangi ağda, adım adım nasıl alınır ve almadan önce hangi tehlike işaretlerine bakmalısın?
+f_chain: Ağ
+f_price: Fiyat
+f_move: 7 günlük değişim
+f_cap: Piyasa değeri
+f_liquidity: Likidite
+f_launched: Çıkış tarihi
+f_address: Sözleşme adresi
+f_checked: Kontrol tarihi
+h_what: Bu ne?
+h_buy: Nasıl alınır?
+h_flags: Tehlike işaretleri
+h_take: Benim yorumum
+h_video: TikTok videosu
+h_related: Benzer coin’ler
+wallet_button: Cüzdan edin
+good: İyi
+warning: Dikkat
+unknown: Kontrol edilmedi
+c_mint: Ekip yeni coin üretemiyor
+c_freeze: Ekip cüzdanını donduramıyor
+c_liquidity: Likidite yakılmış veya kilitli
+c_holders: Çoğunluk küçük bir grubun elinde değil
+c_sell: İnsanlar gerçekten satabiliyor
+c_community: Topluluk gerçek görünüyor
+flags_link: Bunların hepsini kendin nasıl kontrol edersin?
+paid_note: Bu inceleme için ödeme aldım.
+hold: Bu coin bende var mı?
+paid: Bunu yazmam için ödeme aldım mı?
+soon: İlk liste yolda. Aşağıdan Telegram’a katıl, yayınlanınca hemen haberin olsun.
+price_ask: Bana sor
+yes: Evet
+no: Hayır
+no_video: Bu coin için henüz video yok
+more_tiktok: TikTok’ta daha fazlası
+
+=== home
+title: Haftanın en popüler memecoin’leri
+desc: Bu hafta en çok konuşulan on memecoin, her biri için sade bir yorum ve almadan önce bakman gereken riskler.
+# Haftanın en popüler memecoin’leri
+Herkesin paylaştığı on coin, ne oldukları ve neyin ters gidebileceği. Yeni misin? [Rehberlerle başla](/guides).
+@featured-home
+## Bu haftanın listesi
+~ Güncelleme: {{updated}}. Fiyatlar her dakika değişir, bir şey yapmadan önce canlı grafiğe bak.
+@hotlist
+~ Bu listede olmak, coin’in ilgi gördüğü anlamına gelir. Güvenli ya da iyi bir alım olduğu anlamına gelmez.
+## Bir şey almadan önce bunları oku
+@guides-short
+@telegram
+
+=== new-launches
+title: Yeni memecoin’ler
+desc: En yeni memecoin’ler: çıkış tarihi, ağ ve tek cümlelik özet. Ücretli alanlar açıkça işaretlidir.
+# Yeni coin’ler
+@lead Daha yeni çıkmış coin’ler. Kriptonun en riskli tarafı burası ve çoğu birkaç gün içinde ölür.
+@featured-new Öne çıkanlar | Bu alanlar ücretlidir. Reklamdır, tavsiye değildir.
+@ad
+## En yeniler
+~ Güncelleme: {{updated}}. Kimse para vererek bu listeye giremez.
+@newlist
+> **Yeni bir coin almadan önce.** [Rug pull kontrollerini](/guide-spot-a-rug-pull) yap. Coin bir günlük bile değilse ve bu sorulara cevap veremiyorsan geç. Yarın yenisi çıkar.
+@telegram
+
+=== coin-steps
+1. Bir cüzdan edin | {{chain}} ağında çalışan bir cüzdan kur ve kurtarma ifadeni kâğıda yaz. [Cüzdanları karşılaştır](/guide-best-wallets).
+1. Biraz {{gas}} al | {{chain}} ağında takasları ve ücretleri {{gas}} ile ödersin. Bir borsadan alıp cüzdanına gönder. Önce küçük bir deneme yap. [Borsa nasıl seçilir?](/guide-best-exchanges)
+1. Sözleşme adresini bu sayfadan kopyala | İsimle arama. Sahte kopyalar aynı adı ve aynı resmi kullanır. Adresi coin’in resmî sitesiyle de karşılaştır.
+1. Küçük bir miktar takas et | Adresi cüzdanının takas ekranına yapıştır. Onaylamadan önce fiyat etkisine bak ve ücretler için biraz {{gas}} bırak.
+1. Satabildiğini dene | Çok az bir miktarı tekrar {{gas}} yap. Olmuyorsa daha fazla para koyma.
+
+=== advertise
+title: Memecoin kitlesine reklam ver
+desc: {{name}} reklam alanları, boyutları ve fiyatları: telefondan okuyan bir kitle için banner’lar, öne çıkan coin’ler ve sponsorlu incelemeler.
+# {{name}} sitesinde reklam ver
+@lead Projeni, zaten memecoin içeriği izleyen insanların önüne koy.
+@contact
+## Kime ulaşırsın?
+- Haftada yaklaşık {{tiktok_views}} TikTok izlenmesi; ziyaretçilerin çoğu oradan geliyor
+- Kriptoya yeni başlayanlar ve aktif memecoin alıp satanlar
+- Çoğu telefonda, bu yüzden her alan önce küçük ekran için hazırlandı
+- İngilizce, İspanyolca, Portekizce, Türkçe ve Almanca sayfalar
+## Alanlar ve fiyatlar
+@prices
+## Kurallar
+- Her ücretli alanda görünür bir Reklam veya Sponsorlu etiketi olur. Kaldırılamaz.
+- İnceleme için ödeme yapmak iyi bir yorum satın almak değildir. Bulduğum tehlike işaretleri yazıda kalır.
+- Kazanç vaadi, “garantili” getiri ve sahte aciliyet yok.
+- Kurtarma ifadesi isteyen siteler ve satılamayan coin’ler yok.
+- İstediğim reklamı reddedebilir veya kaldırabilirim.
+- SPK’nın Faaliyette Bulunanlar Listesi’nde olmayan kripto platformlarının reklamı Türkçe sayfalarda yayınlanmaz.
+## Nasıl yer ayırtırsın?
+1. Mesaj gönder | Projenin bağlantısını, sözleşme adresini, istediğin alanı, dilleri ve tarihleri yaz.
+1. Projeyi kontrol ederim | Okuyuculara önerdiğim kontrollerin aynısını yaparım.
+1. Görseli gönderirsin | Tam boyutta PNG, JPG veya WebP ve bağlantı. Banner’lar 100 KB’ın altında olsun lütfen.
+@contact
+
+=== 404
+title: Sayfa bulunamadı
+desc: Böyle bir sayfa yok. Haftalık memecoin listesine dön.
+# Bu sayfa rug pull yedi
+@lead Bağlantı yanlış ya da sayfa kaldırılmış.
+@home-button Bu haftanın listesini gör
+
+=== guides
+title: Yeni başlayanlar için memecoin rehberleri
+desc: Solana’da memecoin almak, rug pull’u fark etmek, cüzdan ve borsa seçmek için sade dilde rehberler.
+# Rehberler
+@lead Karmaşık terim yok, abartı yok. Çok yeniysen önce rug pull rehberini oku. En çok parayı o kurtarır.
+@ad
+@guides
+## Her yerde göreceğin altı kelime
+= Degen | Bile bile çok riskli bahisler oynayan kişi.
+= Likidite | İşlem havuzunda duran para. Azsa küçük bir satış bile fiyatı düşürür.
+= Piyasa değeri | Fiyat çarpı coin sayısı. Çekilebilecek para miktarı değildir.
+= Slippage | Gördüğün fiyat ile aldığın fiyat arasındaki fark.
+= Rug pull | Ekip parayı alıp gider, coin’lerin değersiz kalır.
+= Kurtarma ifadesi | Cüzdanını yöneten 12 veya 24 kelime (seed phrase). Kimde varsa paran da ondadır.
+@telegram
+
+=== guide-spot-a-rug-pull
+title: Rug pull nasıl anlaşılır? 10 kontrol
+desc: Memecoin dolandırıcılığına karşı on hızlı kontrol: likidite, mint ve freeze yetkisi, büyük cüzdanlar, sahte kopyalar ve fazlası.
+# Rug pull nasıl anlaşılır?
+@lead Rug pull’da coin’in arkasındakiler parayı alıp gider, sana değersiz bir şey kalır. Hepsini yakalayamazsın ama çoğu aynı işaretleri verir.
+~ Son kontrol: Aralık 2026
+@ad
+## En sık görülen üç tür
+### Likiditeyi çekerler
+Coin’ler, SOL gibi gerçek paranın durduğu bir havuza karşı alınıp satılır. Havuz ekibin kontrolündeyse boşaltabilirler. Coin cüzdanında görünmeye devam eder ama karşılığında satabileceğin bir şey kalmaz.
+### Hepsini senin üzerine satarlar
+Ekip ve arkadaşları büyük bir pay tutar, normal görünsün diye bunu çoğu zaman birçok cüzdana böler. Yeterince kişi alınca hepsini bir anda satarlar.
+### Hiç satamazsın
+Buna honeypot denir. Coin, almak çalışsın ama satmak çalışmasın diye yapılmıştır. Grafik harika görünür, çünkü kimse satamıyordur.
+## On kontrol
+İlerledikçe işaretle. İşaretler kaydedilmez. Birini işaretleyemiyorsan bunu uyarı say.
+[] **Sözleşme adresi gerçek olan.** Adresi projenin resmî sitesinden veya hesabından aldın, bir yorumdan ya da isim aramasından değil.
+[] **Yeni coin üretme (mint) yetkisi kapalı.** Açıksa ekip sınırsız coin üretip fiyatı çökertebilir.
+[] **Dondurma (freeze) yetkisi kapalı.** Açıksa ekip cüzdanındaki coin’leri kilitleyebilir ve satamazsın.
+[] **Likidite yakılmış veya kilitli.** Yakılmışsa kimse çekemez. Kilitliyse belli bir tarihe kadar çekilemez, o tarihe bak.
+[] **Yeterli likidite var.** Havuzda yalnızca birkaç bin dolar varsa tek bir satıcı coin’i çökertebilir.
+[] **Küçük bir grubun elinde değil.** Havuzun kendi cüzdanını sayma. Sonraki on cüzdanın toplamı yaklaşık %20–30’u geçiyorsa dikkat et.
+[] **Cüzdanlar birbirine bağlı değil.** Aynı yerden para alan ve aynı saniyelerde alım yapan çok sayıda cüzdan genelde tek kişidir.
+[] **Normal insanlar satabiliyor.** İşlem listesinde birçok farklı cüzdandan alım ve satım görünmeli.
+[] **Coin’i çıkaranın geçmişi temiz.** O cüzdanın başka neler çıkardığına bak. On ölü coin, sırada ne olduğunu söyler.
+[] **Topluluk gerçek.** Sohbette zor bir soru sorduğunda atılmıyorsun.
+## Bunun için ücretsiz araçlar
+- **RugCheck**, Solana coin’lerinde mint ve freeze yetkisini, likiditeyi ve en büyük sahipleri tarar.
+- **DEX Screener** grafiği, likiditeyi, coin’in yaşını ve canlı işlemleri gösterir.
+- **Solscan**, coin’i çıkaranınki dahil Solana’daki her cüzdanı ve işlemi gösterir.
+- **Bubblemaps**, büyük sahipler arasındaki bağlantıları çizer.
+Temiz sonuç garanti değildir. Araçlar koddaki hileleri yakalar. Ekibin birazdan satacağını söyleyemezler.
+## Baskı da tehlike işaretidir
+- “Şimdi al, yoksa kaçırırsın.” Gerçek olan yarın da orada olur.
+- “Garantili 10x” veya “düşmesi imkânsız” gibi vaatler.
+- Daha bugün ortaya çıkmış bir ünlü paylaşımı. Coin tanıtmak için sürekli hesap çalınır.
+- Sana ilk kendisi yazıp tüyo veren ya da kaybettiğin parayı kurtarmayı teklif eden yabancı.
+## Rug pull yediğini düşünüyorsan
+1. Satmayı dene | Az bir miktar bile hiç yoktan iyidir. Coin’lerini “açmak” için para ekleme, o ikinci dolandırıcılıktır.
+1. Geri kalanı koru | Cüzdanını şüpheli bir siteye bağladıysan yeni kurtarma ifadesiyle yepyeni bir cüzdan aç ve kalan her şeyi oraya taşı.
+1. Kanıtları sakla ve şikâyet et | Sözleşme adresini, işlem bağlantılarını ve ekran görüntülerini sakla. Polise veya savcılığa başvur.
+Biri ücret karşılığında kriptonu geri getirmeyi teklif ederse bunu da dolandırıcılık say. Blokzincir işlemleri geri alınamaz.
+@more
+@telegram
+
+=== guide-buy-memecoins-solana
+title: Solana’da memecoin nasıl alınır? Adım adım
+desc: Sıfırdan Solana’da memecoin alma rehberi: cüzdan kur, SOL al, doğru sözleşme adresini bul, güvenle takas et ve sat.
+# Solana’da memecoin nasıl alınır?
+@lead Üç şeye ihtiyacın var: bir cüzdan, biraz SOL ve coin’in tam sözleşme adresi. İlk seferde yaklaşık 30 dakika sürer, borsanın kimliğini onaylaması da üstüne eklenir.
+~ Son kontrol: Aralık 2026
+@ad
+> **Önce sınırını belirle.** Bir daha hiç görmesen de olur dediğin bir tutar seç ve onu gitmiş say. İlk deneme için bir paket yemek parası yeter. Amaç adımları öğrenmek.
+## Adımlar
+1. Cüzdan kur | Solana cüzdanını resmî sitesinden veya uygulama mağazasındaki sayfasından indir. Sana 12 veya 24 gizli kelime verir, buna kurtarma ifadesi denir. Kâğıda yaz. Ekran görüntüsü alma, notlarına veya buluta kaydetme. [Cüzdanları karşılaştır](/guide-best-wallets).
+1. Borsadan SOL al | Solana’da hem takasları hem ağ ücretlerini SOL ile ödersin. Yaşadığın yerde yasal olarak faaliyet gösteren bir platforma kaydol, kimliğini doğrula ve küçük bir miktar al. [Borsa nasıl seçilir?](/guide-best-exchanges)
+1. SOL’u cüzdanına gönder | Cüzdanındaki adresi kopyala ve borsanın çekim sayfasına yapıştır. Ağ olarak **Solana** seç. İlk ve son birkaç karakteri karşılaştır. Önce çok küçük bir deneme gönder, ulaşınca kalanını yolla.
+1. Doğru sözleşme adresini bul | Her coin’in tek bir adresi vardır. İsimleri ve logoları herkes kopyalayabilir, bu yüzden onlarca sahtesi olabilir. Adresi projenin resmî sitesinden al, sonra DEX Screener’daki adresle aynı mı diye bak.
+1. Güvenlik kontrollerini yap | [Rug pull kontrol listesine](/guide-spot-a-rug-pull) beş dakika ayır. Bir şey tutmuyorsa vazgeç. En çok parayı bu adım kurtarır.
+1. Takası yap | Cüzdanının takas ekranını aç veya Solana’daki piyasaların fiyatlarını karşılaştıran Jupiter’i kullan. Ödeme için SOL seç, sözleşme adresini yapıştır ve küçük bir miktar gir. Onaylamadan önce bir sonraki bölümdeki sayıları oku.
+1. Hemen biraz sat | Çok küçük bir kısmı tekrar SOL yap. Böylece coin’in satılabildiğini ve bunun nasıl yapıldığını acelen yokken öğrenirsin.
+## Takas ekranı sana ne söylüyor?
+= Alacağın miktar | Aşağı yukarı kaç coin geleceği.
+= Fiyat etkisi | Kendi işleminin fiyatı ne kadar oynattığı. Yüzde birkaçı geçiyorsa işlemin bu havuz için fazla büyük.
+= Slippage | İşlem iptal olmadan önce fiyatın ne kadar kötüleşebileceği. Çok yüksek ayarlarsan berbat bir fiyat alabilirsin.
+= Ücretler | Ağ ücreti genelde çok küçüktür. Cüzdanın kendi takas ücretini ekleyebilir ve çoğu zaman büyük olan odur.
+Cüzdanda biraz SOL bırak. Hepsini takas edersen sonra satmak için ağ ücretini ödeyemezsin.
+## Parayı nasıl çekersin?
+Aynı yolu tersten git. Coin’i SOL yap, SOL’u borsadaki adresine gönder, kendi para birimine sat ve bankana çek. Birçok ülkede takaslar vergi açısından önemli olabilir, bu yüzden her işlemin kaydını tut.
+Almadan önce ne zaman satacağını planla. Basit bir kural: Coin ikiye katlanırsa koyduğun parayı çek. Ondan sonra yalnızca kârı riske atarsın.
+## Neredeyse herkesin yaptığı hatalar
+- Dev bir yükselişten sonra almak. Coin bütün TikTok’a yayıldığında erken alanlar ellerindekini satacak birini arıyordur.
+- Coin’i ismiyle arayıp sahtesini almak.
+- Cüzdanda beliren yabancı coin’lere veya NFT’lere tıklamak. Dokunma. Götürdükleri siteler cüzdanını boşaltmak için yapılmıştır.
+- Anlamadığı bir şeyi onaylamak. Açılan pencere net değilse reddet.
+- Kurtarma ifadesini bir siteye yazmak. Hiçbir gerçek uygulama veya destek görevlisi buna ihtiyaç duymaz.
+@more
+@telegram
+
+=== guide-best-wallets
+title: Memecoin için en iyi Solana cüzdanları
+desc: Memecoin’e yeni başlayanlar için Phantom, Solflare ve Ledger karşılaştırması, ayrıca kurtarma ifadeni ve cüzdanını koruma yolları.
+# Memecoin için en iyi cüzdanlar
+@lead Cüzdan, coin’lerinin anahtarlarını tutar. Bu sayfadaki cüzdanlarda o anahtarlar yalnızca sendedir. Kimse paranı donduramaz, ama kimse kurtaramaz da.
+~ Son kontrol: Aralık 2026
+@ad
+@affnote Bu sayfadaki düğmeler ortaklık bağlantısıdır, yani komisyon kazanabilirim. Sıralama benim fikrim ve kimse yeri için para ödemedi.
+## Hangisini seçmelisin?
+- **İlk cüzdanın:** Phantom
+- **Yalnızca Solana kullanıyorsan:** Solflare
+- **Üzerinde nakit taşımayacağın kadar paran varsa:** yanına bir donanım cüzdanı ekle
+## Cüzdanlar
+### Phantom
+En popüler ve öğrenmesi en kolay olan. Neredeyse her Solana uygulamasıyla çalışır. Kötü yanı, uygulama içindeki takas ücreti; sık işlem yaparsan birikir. Jupiter gibi ayrı bir sitede takas ederek bundan kaçınabilirsin.
+= Ağlar | Solana, Ethereum, Bitcoin, Base ve fazlası
+= Nerede çalışır | iPhone, Android, tarayıcı
+= Takas ücreti | Çoğu takasta %0,85
+@button wallet1 | Phantom’u edin
+### Solflare
+Yalnızca Solana için yapılmış ve yıllardır kullanılıyor. Staking araçları iyi, donanım cüzdanlarıyla da uyumlu. Ethereum veya Base’de de coin almak istiyorsan başka birini seç.
+= Ağlar | Yalnızca Solana
+= Nerede çalışır | iPhone, Android, tarayıcı
+= Takas ücreti | Takas ekranında yazar
+@button wallet2 | Solflare’i edin
+### Ledger (donanım cüzdanı)
+Her işlemi cihazın üzerinde onaylarsın, yani bilgisayarındaki bir virüs coin’lerini gönderemez. Yalnızca resmî mağazadan al. İkinci el veya kurtarma ifadesi önceden yazılmış bir cihazı asla kullanma.
+= Nedir | Anahtarlarını çevrimdışı tutan küçük bir cihaz
+= Uyumlu cüzdanlar | Phantom, Solflare
+@button hardware1 | Ledger cihazlarına bak
+~ Ücretler Aralık 2026’da kontrol edildi. Değişebilir, onaylamadan önce takas ekranına bak.
+## Güvenli kurulum
+1. Adresi kendin yaz | Arama sonuçlarında sahte cüzdan reklamları yaygındır. Sitenin yazılışına ve uygulamayı geliştirenin adına bak.
+1. Kurtarma ifadesini iki kez kâğıda yaz | İki kopyayı ayrı yerlerde sakla. Telefonun bozulursa geri girmenin tek yolu bu kelimelerdir.
+1. İki cüzdan kullan | Birinde coin’lerini sakla ve onu hiçbir yere bağlama. Diğerini az parayla yeni coin’ler ve bilmediğin siteler için kullan. Boşaltılırsa yalnızca içindekini kaybedersin.
+1. Onaylamadan önce oku | Cüzdanın hesabından ne çıkacağını gösterir. Beklediğinden fazlası ya da bir uyarı varsa reddet.
+## Tek kural
+Kurtarma ifadeni asla paylaşma. Destek ekibiyle, bir siteyle, bir arkadaşla ya da benimle. İsteyen kişi seni soyuyordur.
+@more
+@telegram
+
+=== guide-best-exchanges
+title: Yeni başlayanlar için kripto borsası seçimi
+desc: SOL almak için kripto borsası nasıl seçilir? SPK listesi, ücretler, çekim ve güvenlik, ayrıca sahte borsa işaretleri.
+# Yeni başlayanlar için borsa seçimi
+@lead Borsa, normal parayı kriptoya çevirdiğin yerdir. Memecoin için ona çoğunlukla tek bir iş için ihtiyacın var: ucuza SOL alıp kendi cüzdanına göndermek.
+~ Son kontrol: Aralık 2026
+@ad
+> Bu sayfada hiçbir borsaya bağlantı yok ve hiçbirinden ödeme almıyorum. Türkiye’de kripto platformları Sermaye Piyasası Kurulu’nun (SPK) iznine tabi, bu yüzden isim önermek yerine nasıl kontrol edeceğini anlatıyorum.
+## Nelere bakmalısın?
+- **Yaşadığın yerde faaliyet göstermesine izin var.** Her şeyden önce bu gelir.
+- **SOL’u Solana ağından çekebiliyorsun.** Bazı uygulamalar kripto aldırır ama dışarı göndermene izin vermez.
+- **Toplam maliyet düşük.** İşlem ücretini, alış ve satış fiyatı arasındaki farkı ve çekim ücretini topla.
+- **Banka havalesi veya FAST çalışıyor.** Parayı kendi adına kayıtlı banka hesabından gönder.
+## Türkiye’de yaşıyorsan
+Türkiye’de yaşayanlara kripto hizmeti vermek için SPK izni gerekiyor. Yurt dışındaki platformların Türkiye’deki kişilere yönelik tanıtım yapması izinsiz faaliyet sayılıyor.
+1. SPK’nın sitesini aç | Adresi kendin yaz, reklamdan veya sana gelen bir bağlantıdan girme.
+1. “Faaliyette Bulunanlar Listesi”ni bul | Kurumlar bölümünde, kripto varlık hizmet sağlayıcılar başlığı altındadır. Şirketin tam unvanını orada ara.
+1. Listenin anlamını bil | SPK, bu listede yer almanın yetki verildiği anlamına gelmediğini açıkça yazıyor. Şirket listede yoksa ya da “Tasfiye Sürecinde Olanlar Listesi”ndeyse uzak dur.
+1. Site adresini doğrula | Sahte siteler gerçek şirketlerin adını kullanır. Adresi harfi harfine kontrol et, bir harf bile farklıysa çık.
+## Başka bir ülkede yaşıyorsan
+AB’de 1 Temmuz 2026’dan beri kripto şirketlerinin MiCA denen kurallara göre lisans alması gerekiyor. AB kurumu ESMA, lisanslı şirketlerin listesini herkese açık yayınlıyor. Para yatırmadan önce şirketin adını orada ara. Diğer ülkelerde yerel finans kurumunun listesine bak.
+## Fazla ödemeden SOL almak
+1. Hesabını doğrula | Kimlik ve genelde bir selfie istenir. Platformlar bunu sormak zorundadır. İki adımlı girişi SMS ile değil, doğrulama uygulamasıyla aç.
+1. Bankadan para gönder | Kendi adına olan hesabı kullan. Başkasının hesabından gelen para genelde reddedilir.
+1. Daha ucuz ekranı kullan | Birçok platformda “hızlı al” düğmesi pahalıdır. Gelişmiş veya Pro ekranını aç, SOL’u bul ve küçük bir emir ver.
+1. Kendi cüzdanına çek | Solana ağını seç, adresini yapıştır ve önce küçük bir deneme gönder. İlk çekimden önce bekleme süresi olabilir.
+## Coin’lerini orada saklama
+Borsadaki coin’ler şirketin kontrolündedir. Şirket hacklenirse, batarsa veya hesabını kilitlerse uzun süre bekleyebilir ya da hepsini kaybedebilirsin. Yalnızca hemen işlem yapacağın kadarını bırak, kalanını [kendi cüzdanına](/guide-best-wallets) taşı.
+## Sahte borsa işaretleri
+- Bağlantıyı internette tanıştığın biri gönderdi.
+- Büyük kâr gösteriyor ama çekmeden önce “vergi” veya “ücret” istiyor.
+- Resmî listede yok ya da site adresi listedekinden biraz farklı.
+- Uygulama resmî mağazada yok, bir bağlantıdan kurman isteniyor.
+@more
+@telegram
+
+=== about
+title: Hakkımda
+desc: {{name}} sitesinin arkasında kim var, neden anonim, nasıl para kazanıyor ve resmî TikTok ile Telegram hesapları hangileri?
+# {{name}} hakkında
+@lead Ben o0o0i0o0o, memecoin içerikleri üreten anonim biriyim. Herkesin konuştuğu coin’ler hakkında TikTok videoları çekiyorum, ayrıntılar da bu sitede.
+## Bu site neden var?
+Kısa bir video sana sözleşme adresini, riskleri ve adımları gösteremez. Bir sayfa gösterebilir. Bu işe yeni başlayan ve abartısız bir anlatım isteyenler için yazıyorum.
+## Neden anonimim?
+Kripto dolandırıcıları ve daha kötülerini çekiyor, bu yüzden adımı işin dışında tutuyorum. Bu aynı zamanda bana körü körüne inanmaman gerektiği anlamına gelir. Kendin kontrol et, nasıl yapılacağını rehberlerden öğren.
+## Site nasıl para kazanıyor?
+Reklamlar, sponsorlu alanlar ve ortaklık bağlantılarıyla. Hepsi her zaman etiketlidir. Kimse para vererek haftalık listeye giremez. Ayrıntılar [yasal uyarı](/disclaimer) sayfasında.
+## Beni nerede bulursun?
+Yalnızca bu hesaplar benim. Bu adı kullanan diğer herkes sahtedir. Kimseye ilk ben yazmam.
+@tiktok
+@channel
+
+=== disclaimer
+title: Yasal uyarı ve risk bildirimi
+desc: Yatırım tavsiyesi değildir. Memecoin riskleri, ortaklık bağlantıları ve {{name}} sitesinde sponsorlu içeriğin nasıl işlediği.
+# Yasal uyarı
+@lead Kısacası: Burada yazanlar bilgi ve görüştür, tavsiye değildir. Bir memecoin’e koyduğun her şeyi kaybedebilirsin.
+~ Son güncelleme: {{legal_date}}
+## Yatırım tavsiyesi değildir
+Bu sitedeki, TikTok hesabımdaki veya Telegram kanalımdaki hiçbir şey finansal tavsiye, yatırım, hukuk veya vergi danışmanlığı değildir. Yetkili bir danışman değilim. Durumunu bilmiyorum ve buradaki hiçbir şey kişisel bir al ya da sat önerisi değildir. Tavsiyeye ihtiyacın varsa yetkili bir uzmana danış.
+## Risk bildirimi
+- Memecoin’lerin genelde bir ürünü, geliri veya fiyatını destekleyen bir şeyi yoktur.
+- Fiyatlar dakikalar içinde %90’dan fazla düşebilir. Memecoin’lerin çoğu sonunda değersiz kalır.
+- Gördüğün fiyattan satamayabilirsin ya da hiç satamayabilirsin.
+- Dolandırıcılık yaygındır ve bir coin’i dikkatle kontrol etmek onu güvenli yapmaz.
+- Coin’lerin kaybolur, çalınır veya yanlış adrese giderse kimse geri getiremez.
+- Kripto, genellikle banka mevduatını koruyan güvencelerin kapsamında değildir.
+Yalnızca tamamını kaybetmeyi göze alabileceğin parayı kullan. Kripto almak için asla borçlanma.
+## Ortaklık bağlantıları
+Bu sitedeki bazı bağlantılar **/go/** ile başlayan bir adresten geçer. Bunlar ortaklık bağlantısıdır. Tıkladıktan sonra kaydolur veya bir şey satın alırsan komisyon alabilirim. Bu, bağlantının yanında yazar.
+## Reklamlar ve sponsorlu içerik
+**Reklam** veya **Sponsorlu** etiketi taşıyan her şey için ödeme alınmıştır. Reklam verenlerin ne söylediğini veya sitelerinde ne olduğunu kontrol etmem. Buradaki bir reklam tavsiye değildir.
+## Bende olan coin’ler
+Hakkında yazdığım coin’lere sahip olabilirim. Her coin sayfasında, yazıyı yazarken o coin’in bende olup olmadığı belirtilir.
+## Doğruluk
+Fiyatlar ve bilgiler hızla değişir, ben de hata yaparım. Harekete geçmeden önce her şeyi kendin kontrol et.
+## Yaş ve yerel kurallar
+Bu site 18 yaş ve üzeri içindir. Kripto kuralları ve vergileri her ülkede farklıdır, kendi ülkendekilere uymak senin sorumluluğundur.
+
+=== privacy
+title: Gizlilik politikası
+desc: {{name}} hangi verileri işler, reklamlara, ortaklık bağlantılarına veya TikTok videolarına tıklayınca ne olur ve hakların neler?
+# Gizlilik
+@lead Bu site kendi çerezlerini kullanmaz, üyelik hesabı açmaz ve ziyaretçi analizi aracı çalıştırmaz.
+~ Son güncelleme: {{legal_date}}
+## Bu siteyi kim işletiyor?
+~ {{owner}}
+## Hangi veriler işleniyor?
+Site Render üzerinde barındırılıyor. Her barındırma hizmeti gibi Render de IP adresin, tarayıcı türün ve açtığın sayfa gibi teknik verileri işler. Bu, siteyi göstermek ve güvende tutmak için gereklidir. Yasal dayanak meşru menfaattir. Bu verileri seni tanımak için kullanmam.
+Telegram’dan yazarsan gönderdiğin mesajı ve Telegram adını görürüm.
+## Diğer siteler
+- **TikTok videoları.** Bazı coin sayfalarında TikTok oynatıcısı bulunur. Yüklendiğinde TikTok IP adresini alır ve kendi gizlilik politikasına göre çerez kullanabilir.
+- **Ortaklık bağlantıları.** Tıkladığında gittiğin şirket, buradan geldiğini kaydetmek için çerez kullanabilir.
+- **Reklamlar.** Buradaki reklamlar bağlantısı olan düz resimlerdir. Tıkladıktan sonra reklam verenin kendi politikası geçerlidir.
+## Veriler ne kadar saklanıyor?
+Sunucu kayıtları Render’ın sakladığı süre boyunca tutulur. Reklamlarla ilgili Telegram yazışmalarını kampanya bittikten {{keep_months}} ay sonra silerim.
+## Hakların
+AB’de veya Birleşik Krallık’ta yaşıyorsan hakkındaki verileri görmeyi, düzelttirmeyi veya sildirmeyi isteyebilir ve kullanımına itiraz edebilirsin. Ülkendeki veri koruma kurumuna da şikâyette bulunabilirsin. Türkiye’de bu kurum KVKK’dır. İstek için Telegram’dan yaz.

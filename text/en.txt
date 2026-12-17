@@ -1,0 +1,450 @@
+# English text for the whole site. Change the words, keep the symbols at the start of each line.
+# {{name}}, {{updated}} and so on are filled in from site.ini.
+
+=== ui
+nav_home: Hot list
+nav_new: New launches
+nav_guides: Guides
+nav_advertise: Advertise
+nav_about: About
+nav_disclaimer: Disclaimer
+nav_privacy: Privacy
+menu: Menu
+language: Language
+skip: Skip to content
+ad: Ad
+sponsored: Sponsored
+your_ad: Your ad here
+affiliate: Affiliate link. I may earn a commission if you sign up.
+footer_risk: **Not financial advice.** Memecoins are extremely risky and most of them go to zero. Never spend money you can’t afford to lose. For adults aged 18 and over.
+footer_ads: This site earns money from ads, sponsored spots and affiliate links. They are always labelled.
+months: January|February|March|April|May|June|July|August|September|October|November|December
+date: {d} {m} {y}
+date_short: {d} {m}
+percent: {n}%
+decimal: .
+days7: 7 days
+on_chain: {t} on {c}
+see_coin: See the coin
+more_guides: More guides
+guide_rug: How to spot a rug pull | Ten checks that take about five minutes.
+guide_buy: How to buy memecoins on Solana | From zero to your first swap, step by step.
+guide_wallets: Best wallets for memecoins | Phantom, Solflare, Backpack and hardware wallets compared.
+guide_exchanges: Best exchanges for beginners | Where to buy your first SOL, and how to check an exchange is legit.
+tg_title: Get the list on Telegram
+tg_text: One message when the weekly list goes up, plus warnings when something looks like a scam.
+tg_button: Join the Telegram
+tg_note: I will never message you first, and I will never ask for your seed phrase.
+tiktok_button: Follow on TikTok
+contact_button: Message me on Telegram
+price_spot: Spot
+price_where: Where it shows
+price_week: Per week
+price_top: Top banner | Under the header on every page that has ads
+price_box: Rectangle | Home, new launches, coin pages and guides
+price_featured: Featured coin | Top of the home page
+price_launch: Featured launch, 2 spots | Top of new launches
+price_review: Sponsored review, one-off price | Its own coin page, marked Sponsored
+back_home: Back to the hot list
+coin_title: {n} ({t}): what it is and how to buy
+coin_desc: What {n} ({t}) is, which chain it is on, how to buy it step by step, and the red flags to check first.
+f_chain: Chain
+f_price: Price
+f_move: 7-day move
+f_cap: Market cap
+f_liquidity: Liquidity
+f_launched: Launched
+f_address: Contract address
+f_checked: Checked on
+h_what: What it is
+h_buy: How to buy it
+h_flags: Red flags checklist
+h_take: My take
+h_video: The TikTok
+h_related: Related coins
+wallet_button: Get a wallet
+good: Good
+warning: Warning
+unknown: Not checked
+c_mint: The team can’t mint new coins
+c_freeze: The team can’t freeze your wallet
+c_liquidity: Liquidity is burned or locked
+c_holders: No small group holds most of it
+c_sell: People are able to sell it
+c_community: The community looks real
+flags_link: How to check each of these yourself
+paid_note: This review was paid for.
+hold: Do I hold this coin?
+paid: Was I paid to write this?
+soon: The first list is on its way. Join the Telegram below and you’ll get it as soon as it’s up.
+price_ask: Ask me
+yes: Yes
+no: No
+no_video: No video for this coin yet
+more_tiktok: Watch more on TikTok
+
+=== home
+title: Hottest memecoins this week
+desc: The ten memecoins getting the most attention this week, with a plain-English take on each one and the risks to check before you buy.
+# Hottest memecoins this week
+Ten coins everyone is posting about, what they are, and what could go wrong. New to this? [Start with the guides](/guides).
+@featured-home
+## This week’s list
+~ Updated {{updated}}. Prices move every minute, so check a live chart before you do anything.
+@hotlist
+~ Being on this list means a coin is getting attention. It does not mean it is safe or a good buy.
+## Read these before you buy anything
+@guides-short
+@telegram
+
+=== new-launches
+title: New memecoin launches
+desc: The newest memecoins, with launch date, chain and a one-line summary. Paid spots are clearly marked as sponsored.
+# New launches
+@lead Coins that only just went live. This is the riskiest part of crypto, and most new coins are dead within days.
+@featured-new Featured | These spots are paid for. They are ads, not picks.
+@ad
+## Newest coins
+~ Updated {{updated}}. Nobody can pay to be in this list.
+@newlist
+> **Before you buy a new coin.** Run the [rug pull checks](/guide-spot-a-rug-pull). If a coin is under a day old and you can’t answer them, skip it. There will be another one tomorrow.
+@telegram
+
+=== coin-steps
+1. Get a wallet | Install a wallet that works with {{chain}} and write your seed phrase on paper. [Compare wallets](/guide-best-wallets).
+1. Get some {{gas}} | You pay for swaps and fees on {{chain}} with {{gas}}. Buy it on an exchange and send it to your wallet. Do a small test first. [Compare exchanges](/guide-best-exchanges).
+1. Copy the contract address from this page | Don’t search by name. Fake copies use the same name and picture. Check the address against the coin’s official site too.
+1. Swap a small amount | Paste the address into your wallet’s swap screen. Look at the price impact before you confirm, and keep a little {{gas}} back for fees.
+1. Test that you can sell | Swap a tiny bit back to {{gas}}. If that fails, don’t put any more in.
+
+=== advertise
+title: Advertise to memecoin fans
+desc: Ad spots, sizes and prices on {{name}}: banners, featured coins and sponsored reviews for a phone-first memecoin audience.
+# Advertise on {{name}}
+@lead Put your project in front of people who already watch memecoin content.
+@contact
+## Who you’ll reach
+- About {{tiktok_views}} TikTok views a week, which is where most visitors come from
+- Crypto beginners and active memecoin traders
+- Mostly on phones, so every spot is built for a small screen first
+- Pages in English, Spanish, Portuguese, Turkish and German
+## Spots and prices
+@prices
+## The rules
+- Every paid spot carries a visible Ad or Sponsored label. This can’t be removed.
+- Paying for a review does not buy a good review. Red flags I find stay in.
+- No promises of profit, no “guaranteed” returns, and no fake urgency.
+- No sites that ask for a seed phrase, and no coins that can’t be sold.
+- I can turn down or remove any ad.
+## How to book
+1. Send a message | Include the project link, the contract address, the spot you want, the languages and your dates.
+1. I check the project | I run the same checks I tell readers to run.
+1. You send the artwork | PNG, JPG or WebP in the exact size, plus the link. Banners under 100 KB, please.
+@contact
+
+=== 404
+title: Page not found
+desc: This page doesn’t exist. Go back to the weekly memecoin list or read the guides.
+# This page got rugged
+@lead The link is wrong, or the page was removed. If you were looking for a coin, it may have dropped off the list.
+@home-button See this week’s list
+
+=== guides
+title: Memecoin guides for beginners
+desc: Plain-English guides to buying memecoins on Solana, spotting rug pulls, and choosing a wallet and an exchange.
+# Guides
+@lead No jargon and no hype. If you are brand new, read the rug pull guide first. It will save you the most money.
+@ad
+@guides
+
+## Six words you’ll see everywhere
+= Degen | Someone who knowingly makes very risky bets.
+= Liquidity | The money sitting in a trading pool. If it is low, selling even a little crashes the price.
+= Market cap | Price times the number of coins. It is not the amount of money you could cash out.
+= Slippage | The gap between the price you saw and the price you got.
+= Rug pull | The team takes the money and your coins become worthless.
+= Seed phrase | The 12 or 24 words that control your wallet. Anyone who has them has your money.
+@telegram
+
+=== guide-spot-a-rug-pull
+title: How to spot a rug pull: 10 checks
+desc: Ten quick checks for memecoin scams: liquidity, mint and freeze authority, top holders, fake copies and more, in plain English.
+# How to spot a rug pull
+@lead A rug pull is when the people behind a coin take the money and leave you holding something worthless. You can’t spot every one, but most share the same signs.
+~ Last checked December 2026
+@ad
+
+## The three common types
+
+### They pull the liquidity
+Coins trade against a pool of real money, such as SOL. If the team controls that pool, they can empty it. The coin still shows in your wallet, but there is nothing left to sell it for.
+
+### They dump on you
+The team and their friends hold a big share, often spread over many wallets so it looks normal. When enough people have bought, they sell everything at once.
+
+### You can’t sell at all
+This is called a honeypot. The coin is built so that buying works and selling doesn’t. The chart looks amazing, because nobody is able to sell.
+
+## The ten checks
+Tick them off as you go. Ticks aren’t saved. If you can’t tick one, treat it as a warning.
+[] **The contract address is the real one.** You got it from the project’s official site or account, not from a comment or a name search.
+[] **Mint authority is off.** If it’s on, the team can create unlimited new coins and crush the price.
+[] **Freeze authority is off.** If it’s on, the team can lock the coins in your wallet so you can’t sell.
+[] **Liquidity is burned or locked.** Burned means nobody can take it out. Locked means nobody can until a date, so check the date.
+[] **There is enough liquidity.** With only a few thousand dollars in the pool, one person selling can crash the coin.
+[] **No small group owns it.** Ignore the trading pool’s own wallet. If the next ten wallets hold more than about 20–30% together, be careful.
+[] **The wallets aren’t linked.** Lots of wallets funded from one place and buying in the same seconds are usually one person.
+[] **Normal people are selling.** The trade list should show buys and sells from many different wallets.
+[] **The creator has a clean history.** Look at what else that wallet launched. Ten dead coins tells you what happens next.
+[] **The community is real.** You can ask a hard question in the chat without getting banned.
+
+## Free tools for this
+- **RugCheck** scans a Solana coin for mint and freeze authority, liquidity and top holders.
+- **DEX Screener** shows the chart, liquidity, age and live trades.
+- **Solscan** shows every wallet and transaction on Solana, including the creator’s.
+- **Bubblemaps** draws the links between big holders.
+A clean scan is not a guarantee. Tools catch tricks in the code. They can’t tell you that the team is about to sell.
+
+## Pressure is a red flag too
+- “Buy now or miss it.” Real things are still there tomorrow.
+- Promises like “guaranteed 10x” or “can’t go down”.
+- A celebrity post that only appeared today. Accounts get hacked to push coins all the time.
+- A stranger who messages you first with a tip, or offers to recover money you already lost.
+
+## If you think you’ve been rugged
+1. Try to sell | Even a small amount back is better than nothing. Don’t add money to “unlock” your coins, because that is a second scam.
+1. Protect the rest | If you connected your wallet to a strange site, make a brand-new wallet with a new seed phrase and move everything else there.
+1. Save the evidence and report it | Keep the contract address, transaction links and screenshots. Report it to your local police or fraud reporting service.
+If someone offers to get your crypto back for a fee, assume it is a second scam. Blockchain transactions can’t be reversed.
+@more
+@telegram
+
+=== guide-buy-memecoins-solana
+title: How to buy memecoins on Solana, step by step
+desc: A beginner’s guide to buying memecoins on Solana: set up a wallet, get SOL, find the right contract address, swap safely and sell.
+# How to buy memecoins on Solana
+@lead You need three things: a wallet, some SOL and the coin’s exact contract address. The first time takes about 30 minutes, plus any wait for the exchange to check your ID.
+~ Last checked December 2026
+@ad
+> **Decide your limit first.** Pick an amount you’d be fine never seeing again, and treat it as already gone. For a first try, make it the price of a takeaway. The aim is to learn the steps.
+
+## The steps
+1. Set up a wallet | Install a Solana wallet from its official site or app store page. It gives you 12 or 24 secret words, called a seed phrase. Write them on paper. Don’t take a screenshot, and don’t save them in your notes or cloud. [Compare wallets](/guide-best-wallets).
+1. Buy SOL on an exchange | SOL is the coin you pay with on Solana, both for swaps and for network fees. Sign up with an exchange that is licensed where you live, verify your ID and buy a small amount. [Compare exchanges](/guide-best-exchanges).
+1. Send the SOL to your wallet | Copy your address from the wallet and paste it into the exchange’s withdraw page. Choose the **Solana** network. Check the first and last few characters. Send a tiny test first, and send the rest once it arrives.
+1. Find the right contract address | Every coin has one unique address. Names and logos can be copied by anyone, so there may be dozens of fakes. Get the address from the project’s official site, then check it matches on DEX Screener.
+1. Do the safety checks | Spend five minutes on the [rug pull checklist](/guide-spot-a-rug-pull). If something fails, walk away. This step saves more money than any other.
+1. Make the swap | Open the swap screen in your wallet, or use Jupiter, which compares prices across Solana’s exchanges. Choose SOL to pay with, paste the contract address and enter a small amount. Then read the numbers in the next section before you confirm.
+1. Sell a little straight away | Swap a tiny part back to SOL. Now you know the coin can be sold, and you know how to do it before you’re in a hurry.
+
+## What the swap screen is telling you
+= You receive | Roughly how many coins you’ll get.
+= Price impact | How much your own trade moves the price. Over a few percent means your trade is too big for the pool.
+= Slippage | How much worse the price may get before the trade cancels. Set it very high and you can get a terrible price.
+= Fees | The network fee is usually tiny. Your wallet may add its own swap fee, and that is often the bigger one.
+Keep some SOL in the wallet. If you swap all of it, you can’t pay the network fee to sell later.
+
+## How to take money out
+Do it in reverse. Swap the coin to SOL, send the SOL to your exchange address, sell it for your own currency and withdraw to your bank. In many countries each swap counts for tax, so save a record of every trade.
+Plan when you’ll sell before you buy. One simple rule is to take out what you put in if the coin doubles. After that you’re only risking profit.
+
+## Mistakes nearly everyone makes
+- Buying after a huge green candle. By the time it’s all over TikTok, early buyers are looking for someone to sell to.
+- Searching for a coin by name and buying a fake.
+- Clicking random coins or NFTs that appear in your wallet. Leave them alone. The sites they point to are built to drain you.
+- Signing something they don’t understand. If a pop-up isn’t clear, reject it.
+- Typing a seed phrase into a website. No real app or support person ever needs it.
+@more
+@telegram
+
+=== guide-best-wallets
+title: Best Solana wallets for memecoins
+desc: Phantom, Solflare, Backpack and Ledger compared for memecoin beginners, plus how to keep your seed phrase and wallet safe.
+# Best wallets for memecoins
+@lead A wallet holds the keys to your coins. With the ones below, only you control those keys. That means nobody can freeze your money, and nobody can rescue it either.
+~ Last checked December 2026
+@ad
+@affnote The wallet buttons on this page are affiliate links, so I may earn a commission. The order is my opinion and nobody paid for a position.
+
+## Which one should you pick?
+- **First wallet ever:** Phantom
+- **You swap a lot:** Backpack
+- **You only use Solana:** Solflare
+- **You hold more than you’d carry in cash:** add a hardware wallet
+
+## The wallets
+
+### Phantom
+The most popular choice, and the easiest to learn. Nearly every Solana app supports it. The downside is the swap fee inside the app, which adds up if you trade often. You can avoid it by swapping on a separate site such as Jupiter.
+= Chains | Solana, Ethereum, Bitcoin, Base and more
+= Works on | iPhone, Android, browser
+= Swap fee | 0.85% on most swaps
+@button wallet1 | Get Phantom
+
+### Solflare
+Built only for Solana and around for years. It has good staking tools and works well with hardware wallets. Pick something else if you also want to buy coins on Ethereum or Base.
+= Chains | Solana only
+= Works on | iPhone, Android, browser
+= Swap fee | Check the swap screen
+@button wallet2 | Get Solflare
+
+### Backpack
+Charges no wallet fee on swaps, which suits people who trade a lot. You still pay network fees, and the coin’s trading pool takes its cut. The same company runs an exchange, so make sure you’re using the wallet part.
+= Chains | Solana, Ethereum and more
+= Works on | iPhone, Android, browser
+= Swap fee | 0%
+@button wallet3 | Get Backpack
+
+### Ledger (hardware wallet)
+You approve each transaction on the device itself, so a virus on your laptop can’t send your coins. Buy it only from the official shop. Never use a second-hand one, or one that arrives with a seed phrase already filled in.
+= What it is | A small device that keeps your keys offline
+= Works with | Phantom, Solflare, Backpack
+@button hardware1 | See Ledger devices
+~ Fees checked December 2026. They change, so look at the swap screen before you confirm.
+
+## Set it up safely
+1. Type the address yourself | Fake wallet ads are common in search results. Check the spelling of the site and the name of the app’s developer.
+1. Write the seed phrase on paper, twice | Keep the two copies in different places. If your phone dies, those words are the only way back in.
+1. Use two wallets | Keep one for storing coins and never connect it to anything. Use the other, with small amounts, for new coins and unknown sites. If it gets drained, you only lose what was in it.
+1. Read before you approve | Your wallet shows what will leave your account. If it shows more than you expected, or a warning, press reject.
+
+## The one rule
+Never share your seed phrase. Not with support, not with a website, not with a friend and not with me. Anyone who asks for it is stealing from you.
+@more
+@telegram
+
+=== guide-best-exchanges
+title: Best crypto exchanges for beginners
+desc: How to choose a crypto exchange for buying SOL: licences, fees, withdrawals and safety, with Kraken, Coinbase and OKX compared.
+# Best exchanges for beginners
+@lead An exchange is where you swap normal money for crypto. For memecoins you mostly need it for one job: buying SOL cheaply and sending it to your own wallet.
+~ Last checked December 2026
+@ad
+@affnote The exchange buttons on this page are affiliate links, so I may earn a commission. The order is my opinion and nobody paid for a position.
+
+## What matters
+- **It’s licensed where you live.** This comes before everything else.
+- **You can withdraw SOL on the Solana network.** Some apps let you buy crypto but not move it.
+- **Total cost is low.** Add up the trading fee, the gap between the buy and sell price, the card fee and the withdrawal fee.
+- **Bank transfers work.** They are usually much cheaper than paying by card.
+
+## Three to compare
+
+### Kraken
+One of the oldest exchanges, with a strong security record. The normal app is simple but costs more. The Pro version uses the same account and has lower fees.
+= EU licence | Yes, through Ireland
+= Cheaper mode | Kraken Pro
+@button exchange1 | Visit Kraken
+
+### Coinbase
+The easiest app for a total beginner, and a company listed on the US stock market. The simple buy button is expensive. Switch to Advanced in the same app to pay less.
+= EU licence | Yes, through Luxembourg
+= Cheaper mode | Coinbase Advanced
+@button exchange2 | Visit Coinbase
+
+### OKX
+Lots of coins and competitive fees, but the app is busier and takes longer to learn. Ignore the leverage and futures sections. That is how beginners lose everything fastest.
+= EU licence | Yes, through Malta
+= Cheaper mode | The trading screen, not quick buy
+@button exchange3 | Visit OKX
+~ Licences checked December 2026. Availability depends on your country.
+
+## If you live in the EU
+Since 1 July 2026, crypto companies need a licence under EU rules called MiCA to serve people in the EU. The EU regulator, ESMA, publishes a public register of licensed companies. Search for the company name in it before you deposit.
+Binance, the world’s biggest exchange, missed that deadline and was not on the register when last reported in autumn 2026. Check the current status before you use it.
+
+## Buying SOL without overpaying
+1. Verify your account | You’ll need an ID and usually a selfie. Licensed exchanges have to ask. Turn on two-factor login with an authenticator app, not text messages.
+1. Deposit by bank transfer | It can take longer than a card, but the fee is often close to zero.
+1. Use the cheaper mode | Open the Pro or Advanced screen, find SOL with your currency and place a small order.
+1. Withdraw to your own wallet | Pick the Solana network, paste your address and send a small test first. New accounts sometimes have a waiting period before the first withdrawal.
+
+## Don’t store coins there
+Coins on an exchange are under the company’s control. If it gets hacked, goes bust or locks your account, you may wait a long time or lose them. Keep only what you’re about to trade, and move the rest to [your own wallet](/guide-best-wallets).
+
+## Signs of a fake exchange
+- Someone you met online sent you the link.
+- It shows big profits but asks for a “tax” or “fee” before you can withdraw.
+- It isn’t on your regulator’s register, or the web address is slightly different from the registered one.
+- The app isn’t in the official store and has to be installed from a link.
+@more
+@telegram
+
+=== about
+title: About
+desc: Who is behind {{name}}, why it is anonymous, how it makes money, and the only official TikTok and Telegram links.
+# About {{name}}
+@lead I’m o0o0i0o0o, an anonymous memecoin creator. I make TikToks about the coins everyone is talking about, and this site is where the details go.
+
+## Why this exists
+A short video can’t show you the contract address, the risks and the steps. A page can. I write for people who are new to this and want someone to explain it without the hype.
+
+## Why I’m anonymous
+Crypto attracts scammers and worse, so I keep my name out of it. That also means you shouldn’t take my word for anything. Check it yourself, and use the guides here to learn how.
+
+## How the site makes money
+Ads, sponsored spots and affiliate links. They are always labelled. Nobody can pay to get into the weekly list. The full details are in the [disclaimer](/disclaimer).
+
+## Find me
+These are my only accounts. Anyone else using this name is fake. I never message people first.
+@tiktok
+@channel
+
+=== disclaimer
+title: Disclaimer and risk warning
+desc: Not financial advice. Memecoin risk warning, affiliate disclosure and how sponsored content works on {{name}}.
+# Disclaimer
+@lead The short version: this is information and opinion, not advice. You can lose everything you put into a memecoin.
+~ Last updated {{legal_date}}
+
+## Not financial advice
+Nothing on this site, on my TikTok or in my Telegram is financial, investment, legal or tax advice. I am not a licensed adviser. I don’t know your situation, and nothing here is a personal recommendation to buy or sell anything. If you need advice, talk to a qualified professional.
+
+## Risk warning
+- Memecoins usually have no product, no income and nothing backing their price.
+- Prices can fall by more than 90% in minutes. Most memecoins end up worth nothing.
+- You may not be able to sell at the price you see, or at all.
+- Scams are common, and checking a coin carefully does not make it safe.
+- If your coins are lost, stolen or sent to the wrong address, nobody can get them back.
+- Crypto is generally not covered by the protections that cover bank deposits.
+Only use money you can afford to lose completely. Never borrow to buy crypto.
+
+## Affiliate links
+Some links on this site go through an address that starts with **/go/**. These are affiliate links. If you sign up or buy something after clicking one, I may be paid a commission. It is marked next to the link.
+
+## Ads and sponsored content
+Anything marked **Ad** or **Sponsored** was paid for. I don’t control what advertisers say or what happens on their sites, and an ad here is not a recommendation.
+
+## Coins I hold
+I may own coins that I write about. Each coin page says whether I held that coin when I wrote the page.
+
+## Accuracy
+Prices and facts change quickly, and I make mistakes. Check everything yourself before you act on it.
+
+## Age and local rules
+This site is for adults aged 18 and over. Crypto rules and taxes are different in every country, and it is up to you to follow yours.
+
+=== privacy
+title: Privacy policy
+desc: What data {{name}} handles, what happens when you click ads, affiliate links or TikTok videos, and your rights.
+# Privacy
+@lead This site sets no cookies of its own, has no accounts and doesn’t run any analytics.
+~ Last updated {{legal_date}}
+
+## Who runs this site
+~ {{owner}}
+
+## What is collected
+The site is hosted by Render. Like every web host, it handles technical data such as your IP address, browser type and the page you asked for. This is needed to show you the site and keep it secure. The legal basis is legitimate interest. I don’t use it to identify you.
+If you message me on Telegram, I see whatever you send and your Telegram name.
+
+## Other sites
+- **TikTok videos.** Some coin pages show a TikTok player. When it loads, TikTok receives your IP address and may set cookies under its own privacy policy.
+- **Affiliate links.** When you click one, the company you land on may use cookies to record that you came from here.
+- **Ads.** Ads here are plain images and links. Once you click, the advertiser’s own policy applies.
+
+## How long data is kept
+Server logs are kept for as long as Render keeps them. I delete Telegram conversations about ads {{keep_months}} months after the campaign ends.
+
+## Your rights
+If you are in the EU or UK, you can ask to see, correct or delete data about you, and object to how it is used. You can also complain to your local data protection authority. To ask, message me on Telegram.

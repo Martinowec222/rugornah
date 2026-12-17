@@ -1,0 +1,113 @@
+# Render Blueprint for Rug or Nah. Search for "EDIT" to find what to change.
+services:
+  - type: web
+    name: rugornah
+    runtime: static
+    buildCommand: python3 build.py
+    staticPublishPath: ./public
+
+    routes:
+      # ---- Affiliate links: change only the destination lines ----
+      - type: redirect
+        source: /go/exchange1
+        destination: https://example.com/REPLACE-exchange1   # EDIT: Kraken
+      - type: redirect
+        source: /go/exchange2
+        destination: https://example.com/REPLACE-exchange2   # EDIT: Coinbase
+      - type: redirect
+        source: /go/exchange3
+        destination: https://example.com/REPLACE-exchange3   # EDIT: OKX
+      - type: redirect
+        source: /go/wallet1
+        destination: https://example.com/REPLACE-wallet1   # EDIT: Phantom
+      - type: redirect
+        source: /go/wallet2
+        destination: https://example.com/REPLACE-wallet2   # EDIT: Solflare
+      - type: redirect
+        source: /go/wallet3
+        destination: https://example.com/REPLACE-wallet3   # EDIT: Backpack
+      - type: redirect
+        source: /go/hardware1
+        destination: https://example.com/REPLACE-hardware1   # EDIT: Ledger
+
+      # Clean addresses need no rules: the build writes about/index.html,
+      # and Render shows it at /about.
+
+    headers:
+      # ---- Security ----
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; frame-src https://www.tiktok.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=(), payment=()
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=31536000
+
+      # ---- Caching ----
+      # Pages: always check for a new version, so list updates show at once.
+      - path: /
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /new-launches
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /guides
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /guide-spot-a-rug-pull
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /guide-buy-memecoins-solana
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /guide-best-wallets
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /guide-best-exchanges
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /advertise
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /about
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /disclaimer
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /privacy
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /coin/*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /es/*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /pt/*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /tr/*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /de/*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /styles.css
+        name: Cache-Control
+        value: public, max-age=3600, stale-while-revalidate=86400
+      # Fonts and images: kept for 30 days. Rename a file when you change it.
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=2592000

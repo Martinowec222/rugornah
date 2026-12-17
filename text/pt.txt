@@ -1,0 +1,408 @@
+# Textos em português do Brasil. Mude as palavras, mantenha os símbolos no começo de cada linha.
+
+=== ui
+nav_home: Top da semana
+nav_new: Lançamentos
+nav_guides: Guias
+nav_advertise: Anuncie
+nav_about: Sobre
+nav_disclaimer: Aviso legal
+nav_privacy: Privacidade
+menu: Menu
+language: Idioma
+skip: Ir para o conteúdo
+ad: Anúncio
+sponsored: Patrocinado
+your_ad: Seu anúncio aqui
+affiliate: Link de afiliado. Posso ganhar uma comissão se você se cadastrar.
+footer_risk: **Isto não é recomendação de investimento.** Memecoins são extremamente arriscadas e a maioria acaba valendo zero. Nunca gaste dinheiro que você não pode perder. Só para maiores de 18 anos.
+footer_ads: Este site ganha dinheiro com anúncios, espaços patrocinados e links de afiliado. Eles são sempre identificados.
+months: janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro
+date: {d} de {m} de {y}
+date_short: {d} de {m}
+percent: {n}%
+decimal: ,
+days7: 7 dias
+on_chain: {t} na {c}
+see_coin: Ver a moeda
+more_guides: Mais guias
+guide_rug: Como identificar um rug pull | Dez verificações que levam uns cinco minutos.
+guide_buy: Como comprar memecoins na Solana | Do zero à sua primeira troca, passo a passo.
+guide_wallets: Melhores carteiras para memecoins | Phantom, Solflare, Backpack e carteiras físicas comparadas.
+guide_exchanges: Melhores corretoras para iniciantes | Onde comprar seu primeiro SOL e como saber se uma corretora é confiável.
+tg_title: Receba a lista no Telegram
+tg_text: Uma mensagem quando sai a lista da semana, e alertas quando algo tem cara de golpe.
+tg_button: Entrar no Telegram
+tg_note: Eu nunca chamo você primeiro e nunca vou pedir sua frase de recuperação.
+tiktok_button: Seguir no TikTok
+contact_button: Falar comigo no Telegram
+price_spot: Espaço
+price_where: Onde aparece
+price_week: Por semana
+price_top: Banner do topo | Abaixo do cabeçalho, em todas as páginas com anúncios
+price_box: Retângulo | Início, lançamentos, páginas de moedas e guias
+price_featured: Moeda em destaque | Topo da página inicial
+price_launch: Lançamento em destaque, 2 espaços | Topo da página de lançamentos
+price_review: Análise patrocinada, preço único | Página própria, marcada como Patrocinado
+back_home: Voltar ao top da semana
+coin_title: {n} ({t}): o que é e como comprar
+coin_desc: O que é {n} ({t}), em qual rede está, como comprar passo a passo e quais sinais de alerta verificar antes.
+f_chain: Rede
+f_price: Preço
+f_move: Variação em 7 dias
+f_cap: Valor de mercado
+f_liquidity: Liquidez
+f_launched: Lançamento
+f_address: Endereço do contrato
+f_checked: Verificado em
+h_what: O que é
+h_buy: Como comprar
+h_flags: Sinais de alerta
+h_take: Minha opinião
+h_video: O TikTok
+h_related: Moedas relacionadas
+wallet_button: Baixar uma carteira
+good: Ok
+warning: Cuidado
+unknown: Não verificado
+c_mint: A equipe não pode criar mais moedas
+c_freeze: A equipe não pode congelar sua carteira
+c_liquidity: A liquidez está queimada ou travada
+c_holders: Nenhum grupo pequeno tem a maior parte
+c_sell: As pessoas conseguem vender
+c_community: A comunidade parece real
+flags_link: Como verificar tudo isso por conta própria
+paid_note: Fui pago para fazer esta análise.
+hold: Eu tenho esta moeda?
+paid: Fui pago para escrever isto?
+soon: A primeira lista está a caminho. Entre no Telegram abaixo e receba assim que ela sair.
+price_ask: Consulte
+yes: Sim
+no: Não
+no_video: Esta moeda ainda não tem vídeo
+more_tiktok: Ver mais no TikTok
+
+=== home
+title: As memecoins mais quentes da semana
+desc: As dez memecoins que mais chamam atenção nesta semana, com uma opinião direta sobre cada uma e os riscos para verificar antes de comprar.
+# As memecoins mais quentes da semana
+Dez moedas de que todo mundo está falando, o que elas são e o que pode dar errado. É sua primeira vez? [Comece pelos guias](/guides).
+@featured-home
+## A lista desta semana
+~ Atualizada em {{updated}}. Os preços mudam a cada minuto, então confira um gráfico ao vivo antes de fazer qualquer coisa.
+@hotlist
+~ Estar nesta lista significa que a moeda está chamando atenção. Não significa que ela é segura nem uma boa compra.
+## Leia isto antes de comprar
+@guides-short
+@telegram
+
+=== new-launches
+title: Novas memecoins
+desc: As memecoins mais recentes, com data de lançamento, rede e um resumo de uma linha. Espaços pagos são claramente identificados.
+# Lançamentos
+@lead Moedas que acabaram de sair. É a parte mais arriscada do mundo cripto, e a maioria morre em poucos dias.
+@featured-new Em destaque | Estes espaços são pagos. São anúncios, não recomendações.
+@ad
+## As mais novas
+~ Atualizada em {{updated}}. Ninguém pode pagar para estar nesta lista.
+@newlist
+> **Antes de comprar uma moeda nova.** Faça as [verificações contra rug pull](/guide-spot-a-rug-pull). Se a moeda tem menos de um dia e você não consegue responder a elas, deixe passar. Amanhã tem outra.
+@telegram
+
+=== coin-steps
+1. Tenha uma carteira | Instale uma carteira compatível com {{chain}} e anote sua frase de recuperação em papel. [Comparar carteiras](/guide-best-wallets).
+1. Compre um pouco de {{gas}} | Na {{chain}}, as trocas e as taxas são pagas com {{gas}}. Compre em uma corretora e envie para sua carteira. Faça um teste pequeno antes. [Comparar corretoras](/guide-best-exchanges).
+1. Copie o endereço do contrato desta página | Não procure pelo nome. Cópias falsas usam o mesmo nome e a mesma imagem. Compare também com o endereço no site oficial da moeda.
+1. Troque um valor pequeno | Cole o endereço na tela de troca da sua carteira. Veja o impacto no preço antes de confirmar e guarde um pouco de {{gas}} para as taxas.
+1. Teste se dá para vender | Troque um pouquinho de volta para {{gas}}. Se não funcionar, não coloque mais dinheiro.
+
+=== advertise
+title: Anuncie para fãs de memecoins
+desc: Espaços, tamanhos e preços de anúncios no {{name}}: banners, moedas em destaque e análises patrocinadas para um público que usa o celular.
+# Anuncie no {{name}}
+@lead Coloque seu projeto na frente de quem já assiste a conteúdo sobre memecoins.
+@contact
+## Quem você vai alcançar
+- Cerca de {{tiktok_views}} visualizações no TikTok por semana, de onde vem a maior parte das visitas
+- Iniciantes em cripto e traders ativos de memecoins
+- Quase todos no celular, então cada espaço foi pensado primeiro para telas pequenas
+- Páginas em inglês, espanhol, português, turco e alemão
+## Espaços e preços
+@prices
+## As regras
+- Todo espaço pago tem uma etiqueta visível de Anúncio ou Patrocinado. Ela não pode ser removida.
+- Pagar por uma análise não compra uma análise positiva. Os sinais de alerta que eu encontrar ficam.
+- Nada de promessa de lucro, retorno “garantido” ou urgência falsa.
+- Nada de sites que pedem a frase de recuperação nem de moedas que não podem ser vendidas.
+- Posso recusar ou retirar qualquer anúncio.
+## Como reservar
+1. Mande uma mensagem | Inclua o link do projeto, o endereço do contrato, o espaço desejado, os idiomas e as datas.
+1. Eu verifico o projeto | Faço as mesmas verificações que recomendo aos leitores.
+1. Você envia a arte | PNG, JPG ou WebP no tamanho exato, mais o link. Banners com menos de 100 KB, por favor.
+@contact
+
+=== 404
+title: Página não encontrada
+desc: Esta página não existe. Volte para a lista semanal de memecoins.
+# Esta página levou um rug pull
+@lead O link está errado ou a página foi removida.
+@home-button Ver a lista desta semana
+
+=== guides
+title: Guias de memecoins para iniciantes
+desc: Guias em linguagem simples para comprar memecoins na Solana, identificar rug pulls e escolher carteira e corretora.
+# Guias
+@lead Sem jargão e sem exagero. Se você está começando agora, leia primeiro o guia sobre rug pull. É o que mais vai poupar seu dinheiro.
+@ad
+@guides
+## Seis palavras que você vai ver em todo lugar
+= Degen | Alguém que faz apostas muito arriscadas sabendo disso.
+= Liquidez | O dinheiro que está no fundo de negociação. Se for baixa, vender até um pouco derruba o preço.
+= Valor de mercado | Preço vezes a quantidade de moedas. Não é quanto dinheiro daria para sacar.
+= Slippage | A diferença entre o preço que você viu e o preço que pagou.
+= Rug pull | A equipe leva o dinheiro e suas moedas passam a não valer nada.
+= Frase de recuperação | As 12 ou 24 palavras que controlam sua carteira. Quem tem essas palavras tem o seu dinheiro.
+@telegram
+
+=== guide-spot-a-rug-pull
+title: Como identificar um rug pull: 10 verificações
+desc: Dez verificações rápidas contra golpes com memecoins: liquidez, permissões de emissão e congelamento, grandes carteiras, cópias falsas e mais.
+# Como identificar um rug pull
+@lead No rug pull, quem está por trás da moeda leva o dinheiro e deixa você com algo que não vale nada. Não dá para identificar todos, mas a maioria mostra os mesmos sinais.
+~ Última verificação: dezembro de 2026
+@ad
+## Os três tipos mais comuns
+### Eles tiram a liquidez
+As moedas são negociadas contra um fundo de dinheiro de verdade, como SOL. Se a equipe controla esse fundo, pode esvaziá-lo. A moeda continua aparecendo na sua carteira, mas não sobra nada pelo que trocá-la.
+### Eles despejam tudo em você
+A equipe e os amigos têm uma fatia grande, muitas vezes espalhada em várias carteiras para parecer normal. Quando bastante gente já comprou, eles vendem tudo de uma vez.
+### Você não consegue vender
+Isso se chama honeypot. A moeda é feita para que comprar funcione e vender não. O gráfico parece incrível, porque ninguém consegue vender.
+## As dez verificações
+Marque conforme avança. As marcações não ficam salvas. Se não der para marcar alguma, trate como um alerta.
+[] **O endereço do contrato é o verdadeiro.** Você pegou no site ou na conta oficial do projeto, não em um comentário nem em uma busca pelo nome.
+[] **A permissão de criar moedas (mint) está desligada.** Se estiver ligada, a equipe pode criar moedas sem limite e destruir o preço.
+[] **A permissão de congelar (freeze) está desligada.** Se estiver ligada, a equipe pode travar as moedas na sua carteira para você não vender.
+[] **A liquidez está queimada ou travada.** Queimada significa que ninguém pode tirar. Travada significa que ninguém pode até certa data, então veja qual é.
+[] **Há liquidez suficiente.** Com só alguns milhares de dólares no fundo, uma única pessoa vendendo pode derrubar a moeda.
+[] **Nenhum grupo pequeno controla a moeda.** Não conte a carteira do próprio fundo. Se as dez seguintes somam mais de uns 20–30%, tome cuidado.
+[] **As carteiras não estão ligadas entre si.** Muitas carteiras abastecidas pela mesma origem e comprando nos mesmos segundos costumam ser uma pessoa só.
+[] **Pessoas comuns estão vendendo.** A lista de negociações deve mostrar compras e vendas de muitas carteiras diferentes.
+[] **O criador tem um histórico limpo.** Veja o que mais essa carteira lançou. Dez moedas mortas mostram o que vem depois.
+[] **A comunidade é real.** Dá para fazer uma pergunta difícil no chat sem ser banido.
+## Ferramentas grátis para isso
+- **RugCheck** analisa uma moeda da Solana: permissões, liquidez e maiores carteiras.
+- **DEX Screener** mostra o gráfico, a liquidez, a idade e as negociações ao vivo.
+- **Solscan** mostra cada carteira e transação da Solana, inclusive as do criador.
+- **Bubblemaps** desenha as ligações entre os grandes donos.
+Uma análise limpa não é garantia. As ferramentas pegam truques no código. Elas não sabem dizer se a equipe está prestes a vender.
+## Pressão também é sinal de alerta
+- “Compre agora ou vai ficar de fora.” O que é de verdade continua lá amanhã.
+- Promessas como “10x garantido” ou “não tem como cair”.
+- Um post de famoso que só apareceu hoje. Contas são hackeadas o tempo todo para divulgar moedas.
+- Um desconhecido que chama você primeiro com uma dica, ou que se oferece para recuperar dinheiro perdido.
+## Se você acha que caiu em um rug pull
+1. Tente vender | Recuperar um pouco é melhor do que nada. Não coloque mais dinheiro para “desbloquear” suas moedas, porque isso é um segundo golpe.
+1. Proteja o resto | Se você conectou a carteira a um site estranho, crie uma carteira nova, com outra frase de recuperação, e passe todo o resto para lá.
+1. Guarde as provas e denuncie | Salve o endereço do contrato, os links das transações e prints. Registre um boletim de ocorrência.
+Se alguém se oferecer para recuperar suas criptomoedas em troca de uma taxa, parta do princípio de que é outro golpe. Transações em blockchain não podem ser desfeitas.
+@more
+@telegram
+
+=== guide-buy-memecoins-solana
+title: Como comprar memecoins na Solana, passo a passo
+desc: Guia para comprar memecoins na Solana do zero: crie uma carteira, compre SOL, ache o contrato certo, troque com segurança e venda.
+# Como comprar memecoins na Solana
+@lead Você precisa de três coisas: uma carteira, um pouco de SOL e o endereço exato do contrato da moeda. Na primeira vez leva uns 30 minutos, mais o tempo que a corretora demorar para verificar seu documento.
+~ Última verificação: dezembro de 2026
+@ad
+> **Primeiro, defina seu limite.** Escolha um valor que você não se importaria de nunca mais ver e considere que ele já se foi. Para começar, use o preço de um delivery. O objetivo é aprender os passos.
+## Os passos
+1. Crie uma carteira | Instale uma carteira de Solana pelo site oficial ou pela página dela na loja de apps. Ela vai mostrar 12 ou 24 palavras secretas, a frase de recuperação. Anote em papel. Não tire print e não salve nas notas nem na nuvem. [Comparar carteiras](/guide-best-wallets).
+1. Compre SOL em uma corretora | SOL é a moeda usada para pagar na Solana, tanto as trocas quanto as taxas de rede. Abra conta em uma corretora que atue legalmente no seu país, verifique seu documento e compre um valor pequeno. [Comparar corretoras](/guide-best-exchanges).
+1. Envie o SOL para sua carteira | Copie seu endereço na carteira e cole na página de saque da corretora. Escolha a rede **Solana**. Confira os primeiros e os últimos caracteres. Envie antes um teste mínimo e mande o resto quando ele chegar.
+1. Ache o endereço certo do contrato | Cada moeda tem um endereço único. Qualquer um pode copiar nomes e logos, então pode haver dezenas de falsas. Pegue o endereço no site oficial do projeto e confira se é o mesmo no DEX Screener.
+1. Faça as verificações de segurança | Gaste cinco minutos na [lista contra rug pull](/guide-spot-a-rug-pull). Se algo não passar, desista. Nenhum outro passo poupa tanto dinheiro.
+1. Faça a troca | Abra a tela de troca da carteira ou use o Jupiter, que compara preços entre os mercados da Solana. Escolha pagar com SOL, cole o endereço do contrato e coloque um valor pequeno. Antes de confirmar, leia os números da próxima seção.
+1. Venda um pouco logo em seguida | Troque uma parte mínima de volta para SOL. Assim você sabe que dá para vender a moeda, e como fazer isso antes de estar com pressa.
+## O que a tela de troca está dizendo
+= Você recebe | Mais ou menos quantas moedas vão chegar.
+= Impacto no preço | Quanto a sua própria compra mexe no preço. Acima de alguns por cento, ela é grande demais para aquele fundo.
+= Slippage | Quanto o preço pode piorar antes de a troca ser cancelada. Se você colocar muito alto, pode pagar um preço péssimo.
+= Taxas | A taxa de rede costuma ser mínima. A carteira pode cobrar a dela, e muitas vezes essa é a maior.
+Deixe um pouco de SOL na carteira. Se você trocar tudo, não vai conseguir pagar a taxa de rede para vender depois.
+## Como tirar o dinheiro
+Faça o caminho inverso. Troque a moeda por SOL, envie o SOL para seu endereço na corretora, venda pela sua moeda e saque para o banco. Em muitos países cada troca conta para o imposto, então guarde um registro de tudo.
+Decida quando vai vender antes de comprar. Uma regra simples é tirar o que você colocou se a moeda dobrar. Daí em diante você só arrisca o lucro.
+## Erros que quase todo mundo comete
+- Comprar depois de uma alta enorme. Quando já está em todo o TikTok, quem comprou cedo está procurando para quem vender.
+- Procurar a moeda pelo nome e comprar uma falsa.
+- Clicar em moedas ou NFTs desconhecidos que aparecem na carteira. Não mexa. Os sites para onde eles levam são feitos para esvaziar sua conta.
+- Assinar algo que não entendem. Se a janela não está clara, recuse.
+- Digitar a frase de recuperação em um site. Nenhum app nem suporte de verdade precisa dela.
+@more
+@telegram
+
+=== guide-best-wallets
+title: Melhores carteiras de Solana para memecoins
+desc: Phantom, Solflare, Backpack e Ledger comparadas para quem está começando com memecoins, e como proteger sua frase de recuperação.
+# Melhores carteiras para memecoins
+@lead Uma carteira guarda as chaves das suas moedas. Com as desta página, só você controla essas chaves. Ninguém pode congelar seu dinheiro, e ninguém pode resgatá-lo também.
+~ Última verificação: dezembro de 2026
+@ad
+@affnote Os botões desta página são links de afiliado, então posso ganhar uma comissão. A ordem é a minha opinião e ninguém pagou pela posição.
+## Qual escolher?
+- **Sua primeira carteira:** Phantom
+- **Você troca muito:** Backpack
+- **Você só usa Solana:** Solflare
+- **Você tem mais do que levaria em dinheiro vivo:** adicione uma carteira física
+## As carteiras
+### Phantom
+A mais popular e a mais fácil de aprender. Quase todo app da Solana funciona com ela. O ponto fraco é a taxa de troca dentro do app, que pesa se você negocia muito. Dá para evitar trocando em um site separado, como o Jupiter.
+= Redes | Solana, Ethereum, Bitcoin, Base e mais
+= Funciona em | iPhone, Android, navegador
+= Taxa de troca | 0,85% na maioria das trocas
+@button wallet1 | Baixar a Phantom
+### Solflare
+Feita só para a Solana e com anos de estrada. Tem boas ferramentas de staking e funciona bem com carteiras físicas. Escolha outra se você também quer comprar moedas na Ethereum ou na Base.
+= Redes | Só Solana
+= Funciona em | iPhone, Android, navegador
+= Taxa de troca | Veja na tela de troca
+@button wallet2 | Baixar a Solflare
+### Backpack
+Não cobra taxa própria nas trocas, o que é bom para quem negocia muito. Você ainda paga a taxa de rede e a parte que fica com o fundo da moeda. A mesma empresa tem uma corretora, então confira se está usando a parte da carteira.
+= Redes | Solana, Ethereum e mais
+= Funciona em | iPhone, Android, navegador
+= Taxa de troca | 0%
+@button wallet3 | Baixar a Backpack
+### Ledger (carteira física)
+Você aprova cada transação no próprio aparelho, então um vírus no computador não consegue enviar suas moedas. Compre só na loja oficial. Nunca use uma de segunda mão nem uma que já venha com a frase de recuperação preenchida.
+= O que é | Um aparelho pequeno que guarda suas chaves offline
+= Funciona com | Phantom, Solflare, Backpack
+@button hardware1 | Ver os aparelhos Ledger
+~ Taxas verificadas em dezembro de 2026. Elas mudam, então olhe a tela de troca antes de confirmar.
+## Configure com segurança
+1. Digite o endereço você mesmo | Anúncios de carteiras falsas são comuns nas buscas. Confira como o site está escrito e o nome do desenvolvedor do app.
+1. Escreva a frase de recuperação em papel, duas vezes | Guarde as duas cópias em lugares diferentes. Se o celular quebrar, essas palavras são o único jeito de voltar.
+1. Use duas carteiras | Uma para guardar moedas, que você nunca conecta a nada. Outra, com pouco dinheiro, para moedas novas e sites desconhecidos. Se ela for esvaziada, você só perde o que estava nela.
+1. Leia antes de aprovar | A carteira mostra o que vai sair da sua conta. Se aparecer mais do que você esperava, ou um aviso, recuse.
+## A única regra
+Nunca compartilhe sua frase de recuperação. Nem com o suporte, nem com um site, nem com um amigo, nem comigo. Quem pede está roubando você.
+@more
+@telegram
+
+=== guide-best-exchanges
+title: Melhores corretoras de criptomoedas para iniciantes
+desc: Como escolher uma corretora para comprar SOL: autorização, taxas, saques e segurança, com Kraken, Coinbase e OKX comparadas.
+# Melhores corretoras para iniciantes
+@lead Corretora, ou exchange, é onde você troca dinheiro comum por cripto. Para memecoins você precisa dela basicamente para uma coisa: comprar SOL barato e enviar para sua própria carteira.
+~ Última verificação: dezembro de 2026
+@ad
+@affnote Os botões desta página são links de afiliado, então posso ganhar uma comissão. A ordem é a minha opinião e ninguém pagou pela posição.
+## O que importa
+- **Ela atua legalmente onde você mora.** Isso vem antes de todo o resto.
+- **Dá para sacar SOL pela rede Solana.** Alguns apps deixam comprar cripto, mas não transferir.
+- **O custo total é baixo.** Some a taxa de negociação, a diferença entre o preço de compra e o de venda, a taxa do cartão e a taxa de saque.
+- **Aceita Pix ou transferência bancária.** Costuma sair bem mais barato do que pagar com cartão.
+## Três para comparar
+### Kraken
+Uma das corretoras mais antigas, com um bom histórico de segurança. O app normal é simples, mas mais caro. A versão Pro usa a mesma conta e tem taxas menores.
+= Brasil | Pediu autorização ao Banco Central
+= União Europeia | Licenciada, pela Irlanda
+= Modo mais barato | Kraken Pro
+@button exchange1 | Ir para a Kraken
+### Coinbase
+O app mais fácil para quem começa do zero, de uma empresa listada na bolsa dos Estados Unidos. O botão de compra simples é caro. Mude para o Advanced no mesmo app para pagar menos.
+= Brasil | Pediu autorização ao Banco Central
+= União Europeia | Licenciada, por Luxemburgo
+= Modo mais barato | Coinbase Advanced
+@button exchange2 | Ir para a Coinbase
+### OKX
+Muitas moedas e taxas competitivas, mas o app é mais cheio e demora mais para aprender. Ignore as seções de alavancagem e futuros. É assim que iniciantes perdem tudo mais rápido.
+= Brasil | Pediu autorização ao Banco Central
+= União Europeia | Licenciada, por Malta
+= Modo mais barato | A tela de trading, não a compra rápida
+@button exchange3 | Ir para a OKX
+~ Situação verificada em dezembro de 2026, com base em notícias. Pedir autorização não é o mesmo que já ter.
+## Se você mora no Brasil
+O Banco Central agora autoriza e fiscaliza as empresas de criptoativos. As que já atuavam no país tinham até 30 de outubro de 2026 para pedir autorização. Antes de depositar, confira no site do Banco Central a situação da empresa, porque ela pode ter mudado.
+## Se você mora em Portugal
+Desde 1º de julho de 2026, as empresas de cripto precisam de licença pelas regras europeias, chamadas MiCA, para atender pessoas na UE. O regulador europeu, a ESMA, publica um registro das empresas autorizadas. Procure o nome da empresa lá antes de depositar.
+A Binance, a maior corretora do mundo, perdeu esse prazo e não aparecia no registro segundo as últimas notícias, do outono europeu de 2026. Confira a situação atual antes de usar.
+## Comprar SOL sem pagar a mais
+1. Verifique sua conta | Você vai precisar de um documento e geralmente de uma selfie. Corretoras sérias são obrigadas a pedir. Ative a verificação em duas etapas com um app, não por SMS.
+1. Deposite por Pix ou transferência | A taxa costuma ser quase zero.
+1. Use o modo mais barato | Abra a tela Pro ou Advanced, procure SOL com a sua moeda e faça uma ordem pequena.
+1. Saque para sua própria carteira | Escolha a rede Solana, cole seu endereço e envie antes um teste pequeno. Contas novas às vezes precisam esperar para o primeiro saque.
+## Não guarde moedas lá
+As moedas que ficam na corretora estão sob o controle da empresa. Se ela for hackeada, quebrar ou bloquear sua conta, você pode esperar muito tempo ou perder tudo. Deixe só o que vai negociar e passe o resto para [sua própria carteira](/guide-best-wallets).
+## Sinais de uma corretora falsa
+- O link veio de alguém que você conheceu pela internet.
+- Ela mostra grandes lucros, mas pede um “imposto” ou uma “taxa” para liberar o saque.
+- Ela não aparece nas listas do regulador, ou o endereço do site é um pouco diferente do oficial.
+- O app não está na loja oficial e precisa ser instalado por um link.
+@more
+@telegram
+
+=== about
+title: Sobre
+desc: Quem está por trás do {{name}}, por que é anônimo, como ganha dinheiro e quais são os únicos TikTok e Telegram oficiais.
+# Sobre o {{name}}
+@lead Sou o0o0i0o0o, um criador anônimo de conteúdo sobre memecoins. Faço TikToks sobre as moedas de que todo mundo está falando, e os detalhes ficam neste site.
+## Por que ele existe
+Um vídeo curto não consegue mostrar o endereço do contrato, os riscos e os passos. Uma página consegue. Escrevo para quem está começando e quer uma explicação sem exagero.
+## Por que sou anônimo
+O mundo cripto atrai golpistas e coisa pior, então deixo meu nome de fora. Isso também quer dizer que você não deve acreditar em mim sem conferir. Verifique tudo, e use os guias para aprender como.
+## Como o site ganha dinheiro
+Com anúncios, espaços patrocinados e links de afiliado. Eles são sempre identificados. Ninguém pode pagar para entrar na lista da semana. Os detalhes estão no [aviso legal](/disclaimer).
+## Onde me encontrar
+Estas são minhas únicas contas. Qualquer outra com este nome é falsa. Eu nunca chamo ninguém primeiro.
+@tiktok
+@channel
+
+=== disclaimer
+title: Aviso legal e alerta de risco
+desc: Isto não é recomendação de investimento. Riscos das memecoins, links de afiliado e como funciona o conteúdo patrocinado no {{name}}.
+# Aviso legal
+@lead Resumindo: isto é informação e opinião, não aconselhamento. Você pode perder tudo o que colocar em uma memecoin.
+~ Última atualização: {{legal_date}}
+## Não é recomendação de investimento
+Nada neste site, no meu TikTok ou no meu Telegram é aconselhamento financeiro, de investimento, jurídico ou tributário. Não sou consultor autorizado. Não conheço a sua situação, e nada aqui é uma recomendação pessoal de compra ou venda. Se precisar de orientação, fale com um profissional qualificado.
+## Alerta de risco
+- Memecoins normalmente não têm produto, receita nem nada que sustente o preço.
+- Os preços podem cair mais de 90% em minutos. A maioria das memecoins acaba sem valor nenhum.
+- Talvez você não consiga vender pelo preço que vê, ou não consiga vender.
+- Golpes são comuns, e verificar bem uma moeda não a torna segura.
+- Se suas moedas forem perdidas, roubadas ou enviadas para o endereço errado, ninguém consegue recuperá-las.
+- Criptomoedas em geral não têm as proteções que cobrem depósitos bancários.
+Use só dinheiro que você pode perder por completo. Nunca pegue empréstimo para comprar cripto.
+## Links de afiliado
+Alguns links deste site passam por um endereço que começa com **/go/**. São links de afiliado. Se você se cadastrar ou comprar algo depois de clicar, posso receber uma comissão. Isso está indicado ao lado do link.
+## Anúncios e conteúdo patrocinado
+Tudo o que está marcado como **Anúncio** ou **Patrocinado** foi pago. Não controlo o que os anunciantes dizem nem o que acontece nos sites deles, e um anúncio aqui não é uma recomendação.
+## Moedas que eu tenho
+Posso ter moedas sobre as quais escrevo. Cada página de moeda diz se eu tinha aquela moeda quando escrevi a página.
+## Exatidão
+Preços e fatos mudam rápido, e eu cometo erros. Confira tudo por conta própria antes de agir.
+## Idade e regras locais
+Este site é para maiores de 18 anos. As regras e os impostos sobre cripto são diferentes em cada país, e seguir os do seu é responsabilidade sua.
+
+=== privacy
+title: Política de privacidade
+desc: Quais dados o {{name}} trata, o que acontece quando você clica em anúncios, links de afiliado ou vídeos do TikTok, e quais são seus direitos.
+# Privacidade
+@lead Este site não usa cookies próprios, não tem contas de usuário e não usa ferramentas de análise de acesso.
+~ Última atualização: {{legal_date}}
+## Quem administra este site
+~ {{owner}}
+## O que é coletado
+O site é hospedado na Render. Como toda hospedagem, ela trata dados técnicos como seu endereço IP, o tipo de navegador e a página que você pediu. Isso é necessário para mostrar o site e mantê-lo seguro. A base legal é o legítimo interesse. Não uso esses dados para identificar você.
+Se você me escrever no Telegram, vejo o que você enviar e o seu nome no Telegram.
+## Outros sites
+- **Vídeos do TikTok.** Algumas páginas de moedas mostram um player do TikTok. Quando ele carrega, o TikTok recebe seu endereço IP e pode usar cookies conforme a política de privacidade dele.
+- **Links de afiliado.** Quando você clica, a empresa de destino pode usar cookies para registrar que você veio daqui.
+- **Anúncios.** Os anúncios são só imagens com link. Depois do clique, vale a política do anunciante.
+## Por quanto tempo os dados ficam guardados
+Os registros do servidor ficam guardados pelo tempo que a Render os mantiver. Apago as conversas no Telegram sobre anúncios {{keep_months}} meses depois do fim da campanha.
+## Seus direitos
+Se você está no Brasil, na UE ou no Reino Unido, pode pedir para ver, corrigir ou apagar seus dados e se opor ao uso deles. Também pode reclamar à autoridade de proteção de dados do seu país, que no Brasil é a ANPD. Para pedir, fale comigo no Telegram.
