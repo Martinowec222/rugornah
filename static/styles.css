@@ -34,6 +34,7 @@ li+li{margin-top:.5rem}
 img{display:block}
 .wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 18px}
 .skip{position:absolute;left:-999px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip:focus{left:8px;top:8px;background:var(--accent);color:#000;padding:10px 14px;z-index:20}
 .soft{color:var(--soft)}
 .lead{font-size:1.2rem;line-height:1.5;max-width:40rem}
@@ -58,7 +59,7 @@ main{padding-bottom:4.5rem}
 @keyframes drop{from{opacity:0;transform:translateY(-8px)}}
 
 /* Coin icons */
-.ico{flex:none;width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--panel2);box-shadow:0 0 0 2px var(--line)}
+.ico{transition:transform .25s var(--pop);flex:none;width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--panel2);box-shadow:0 0 0 2px var(--line)}
 span.ico{display:grid;place-items:center;font:800 .95rem/1 var(--body);color:#0b0912;background:#c9b8ff}
 span.ico.k1{background:#8fe3ff}span.ico.k2{background:#ffb86b}span.ico.k3{background:#ff9ecb}
 
@@ -177,10 +178,9 @@ span.ico.k1{background:#8fe3ff}span.ico.k2{background:#ffb86b}span.ico.k3{backgr
 @media(hover:hover){
   a.coin:hover,div.coin:hover,.links a:hover{transform:translateY(-4px);background:var(--panel2);border-color:#51487a}
   a.tile:hover{background:var(--accent)}
-  .coin:hover img.ico{animation:spin .6s ease-out}
+  .coin:hover .ico{transform:scale(1.12) rotate(-8deg)}
   .links a:hover svg{animation:nudge .45s ease-in-out}
 }
-@keyframes spin{50%{transform:rotateY(180deg)}to{transform:rotateY(360deg)}}
 @keyframes nudge{30%{transform:rotate(-10deg) scale(1.08)}65%{transform:rotate(8deg) scale(1.08)}}
 
 /* Text pages */
@@ -294,4 +294,50 @@ iframe.video{padding:0}
   html{scroll-behavior:auto}
   .ticker{overflow-x:auto}
   .deck li.out-rug,.deck li.out-nah{visibility:hidden}
+}
+
+/* Phones: shorter cards, so more of the list fits on one screen */
+@media(max-width:639px){
+  .hero .wrap{padding-top:1.6rem;gap:1.8rem}
+  .hero h1{font-size:clamp(2.6rem,13vw,4rem)}
+  .hero-text>p{font-size:1.05rem}
+  .hero .btn{padding:13px 20px}
+  .deck{height:230px}
+  .deck li{padding:18px}
+  .deck .say{font-size:1.4rem}
+  .deck .why{font-size:.95rem}
+  .stamp{font-size:1.6rem;border-width:4px;padding:4px 10px 6px}
+  .game-btns{margin-top:22px}
+  .game-btns button{padding:12px 10px;font-size:1.35rem}
+  .coins{gap:10px}
+  .coin{padding:14px 15px;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
+  .coin-top{grid-column:1;gap:11px}
+  .coin .ico{width:40px;height:40px}
+  .coin b{font-size:1.08rem}
+  .coin .rank{display:none}
+  .coin .move{grid-column:2;grid-row:1;margin:0;align-self:center;text-align:right;font-size:1.75rem}
+  .coin .move small{display:block;margin:3px 0 0;font-size:.78rem}
+  .coin .bar{grid-column:1/-1;margin-top:11px;height:4px}
+  .coin .take{grid-column:1/-1;margin-top:9px;font-size:.97rem}
+  .tile{display:flex}
+  .tile svg{width:40px;height:40px}
+  .tile b{font-size:1.6rem}
+  .cta{padding:1.7rem 18px 1.8rem;margin-top:3rem}
+  .page{padding-top:1.6rem}
+  .doc>*,.side,.toc{min-width:0;max-width:100%}
+  .toc{background:none;border:0;padding:0}
+  .toc summary{padding:0 0 8px;font-size:.95rem;color:var(--soft)}
+  .toc ol{display:flex;gap:8px;overflow-x:auto;padding:0 0 4px;scrollbar-width:none}
+  .toc li{flex:none}
+  .toc a{padding:8px 14px;border-radius:999px;background:var(--panel2);color:var(--text);font-size:.92rem;white-space:nowrap}
+  .side{margin:1.3rem 0 1.6rem}
+  .scroll table,.scroll tbody,.scroll tr,.scroll td{display:block}
+  .scroll thead{display:none}
+  .scroll tr{padding:14px 16px;margin-bottom:10px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+  .scroll td{padding:0;border:0}
+  .scroll td+td{margin-top:4px;color:var(--soft)}
+  .scroll td.num{color:var(--accent);font-size:1.1rem;margin-top:8px}
+  .facts div{grid-template-columns:1fr;gap:2px}
+  .steps>li{padding-left:3.1rem}
+  h2{margin-top:2.4rem}
 }

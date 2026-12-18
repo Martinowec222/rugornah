@@ -28,6 +28,8 @@ _ry = open(os.path.join(ROOT, 'render.yaml'), encoding='utf-8').read()
 LIVE_GO = {k for k, d in re.findall(r'source: /go/(\S+)\s+destination: (\S+)', _ry) if 'REPLACE' not in d}
 import hashlib   # changes the ?v= number when the design changes, so visitors get the new one at once
 VER = hashlib.md5(b''.join(open(os.path.join(ROOT, 'static', f), 'rb').read() for f in ('styles.css', 'app.js'))).hexdigest()[:8]
+import json
+LD = '\n<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': [{'@type': 'Organization', 'name': SITE['name'], 'url': 'https://' + SITE['domain'].strip('/') + '/', 'logo': 'https://' + SITE['domain'].strip('/') + '/icon-512.png'}, {'@type': 'WebSite', 'name': SITE['name'], 'url': 'https://' + SITE['domain'].strip('/') + '/'}]}) + '</script>'
 NAME = SITE['name']; TT = SITE['tiktok']; TG = SITE['telegram']; CT = SITE['contact']
 
 # ---------- text files
@@ -180,7 +182,7 @@ class L:
         return (f'<section class="game" data-right="{t("g_right")}" data-wrong="{t("g_wrong")}" aria-labelledby="gt"><div class="game-top"><h2 id="gt">{t("g_title")}</h2><span class="count"></span></div>\n<ol class="deck">\n{li}'
                 f'<li class="end" data-score="{t("g_score")}"><p class="say"></p><p class="why">{t("g_end")} <a class="btn" href="{s.url("guide-spot-a-rug-pull")}">{t("g_learn")}</a></p></li></ol>\n'
                 f'<div class="game-btns"><button class="b-rug" type="button">{t("g_rug")}</button><button class="b-nah" type="button">{t("g_nah")}</button><button class="b-next" type="button" data-again="{t("g_again")}" hidden>{t("g_next")}</button></div>'
-                f'<p class="skip" aria-live="polite"></p></section>')
+                f'<p class="sr" aria-live="polite"></p></section>')
     def hero(s, head):
         fl = ''.join(f'<span class="float f{i}" aria-hidden="true">{icon(m[1])}</span>' for i, m in enumerate([m for m in s.moves() if icon(m[1]).startswith('<img')][1:5], 1))
         go = f'<a class="btn" href="#list">{s.t("see_list")}</a><a class="btn line" href="{s.url("guides")}">{s.t("nav_guides")}</a>' if s.moves() else ''
@@ -350,11 +352,11 @@ class L:
 <meta property="og:site_name" content="{esc(NAME)}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="{BASE}/assets/og-rugornah-2.png">
+<meta property="og:image" content="{BASE}/assets/og-rugornah-3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0912">
+<meta name="theme-color" content="#0b0912">{LD if slug == "" else ""}
 <meta name="google-site-verification" content="rxxn27r5LNbdiCiz6tU83HRvaNuuXHoDpL6iGIIUjXU">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
