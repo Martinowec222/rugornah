@@ -42,7 +42,9 @@ main{padding-bottom:4.5rem}
 /* Header */
 .top{position:sticky;top:0;z-index:10;background:rgb(11 9 18/.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;position:relative}
-.logo{font:1.75rem/1 var(--head);color:var(--accent);text-decoration:none;padding:8px 0}
+.logo{display:flex;align-items:center;gap:10px;font:1.75rem/1 var(--head);color:var(--accent);text-decoration:none;padding:8px 0}
+.logo img{transition:transform .3s var(--pop)}
+.logo:hover img{transform:rotate(-10deg) scale(1.08)}
 .nav-wide{display:none}
 .drops{display:flex;gap:8px}
 .menu summary{list-style:none;cursor:pointer;font-weight:650;padding:10px 16px;background:var(--panel2);border-radius:999px;line-height:1.2;transition:background .15s,color .15s}
@@ -89,16 +91,16 @@ span.ico.k1{background:#8fe3ff}span.ico.k2{background:#ffb86b}span.ico.k3{backgr
 .deck:after{background:#ff6f86;transform:rotate(-2.5deg) translate(-4px,8px);z-index:0}
 .deck li{position:absolute;inset:0;z-index:1;margin:0;padding:24px;border-radius:22px;background:var(--accent);color:var(--ink);display:flex;flex-direction:column;visibility:hidden}
 .deck li.on{visibility:visible;animation:deal .38s var(--pop)}
-.deck .say{margin:0;font-size:clamp(1.55rem,7vw,2rem);font-weight:800;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
-.deck .why{margin:auto 0 0;font-size:1.02rem;line-height:1.45;font-weight:500}
+.deck .say{margin:auto 0;text-align:center;font-size:clamp(1.55rem,7vw,2rem);font-weight:800;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
+.deck .why{margin:0;text-align:center;font-size:1.02rem;line-height:1.45;font-weight:500}
 .game.js .deck li:not(.done):not(.end) .why{visibility:hidden}
 .deck li.done .why{animation:drop .25s ease-out}
-.stamp{position:absolute;right:16px;top:44%;padding:6px 14px 8px;border:5px solid currentColor;border-radius:12px;font:2.1rem/1 var(--head);transform:rotate(-12deg);color:#c3123a;background:var(--accent);animation:stamp .28s cubic-bezier(.3,0,.2,1)}
+.stamp{position:absolute;right:14px;top:14px;padding:6px 14px 8px;border:5px solid currentColor;border-radius:12px;font:2.1rem/1 var(--head);transform:rotate(-12deg);color:#c3123a;background:var(--accent);animation:stamp .28s cubic-bezier(.3,0,.2,1)}
 .stamp.nah{color:#0a6b3a}
 .deck li.out-rug{visibility:visible;animation:rugged .5s ease-in forwards;z-index:2}
 .deck li.out-nah{visibility:visible;animation:gone .42s ease-in forwards;z-index:2}
-.deck .end{align-items:flex-start}
-.deck .end .btn{display:table;background:var(--ink);color:#fff;margin-top:.8rem}
+.deck .end{align-items:center}
+.deck .end .btn{display:table;margin-left:auto;margin-right:auto;background:var(--ink);color:#fff;margin-top:.8rem}
 .deck .end .say{font:3rem/1.05 var(--head)}
 .game-btns{display:flex;gap:12px;margin-top:30px;min-height:58px}
 .game-btns button{flex:1;border:0;border-radius:16px;padding:15px 10px;font:1.55rem/1.15 var(--head);color:var(--ink);cursor:pointer;transition:transform .16s var(--pop)}

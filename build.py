@@ -350,23 +350,24 @@ class L:
 <meta property="og:site_name" content="{esc(NAME)}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="{BASE}/assets/og-rugornah.png">
+<meta property="og:image" content="{BASE}/assets/og-rugornah-2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0912">
 <meta name="google-site-verification" content="rxxn27r5LNbdiCiz6tU83HRvaNuuXHoDpL6iGIIUjXU">
-<link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
-<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
-<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" sizes="any">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v={VER}">{f"{chr(10)}<script src=/app.js?v={VER} defer></script>" if slug == "" else ""}
 </head>
 <body>
 <a class="skip" href="#main">{t("skip")}</a>
 <header class="top"><div class="wrap">
-<a class="logo" href="{s.url("")}">{esc(NAME)}</a>
+<a class="logo" href="{s.url("")}"><img src="/favicon.svg?v=3" width="38" height="38" alt="">{esc(NAME)}</a>
 <nav class="nav-wide" aria-label="{t("menu")}">{nav}</nav>
 <div class="drops"><details class="menu lang" name="top"><summary aria-label="{t("language")}: {LANGS[s.c][1]}">{s.c.upper()}</summary><nav aria-label="{t("language")}">{lang}</nav></details>
 <details class="menu main" name="top"><summary>{t("menu")}</summary><nav aria-label="{t("menu")}">{nav}</nav></details></div>
