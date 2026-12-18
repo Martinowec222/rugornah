@@ -29,6 +29,9 @@ services:
       - type: redirect
         source: /go/hardware1
         destination: https://example.com/REPLACE-hardware1   # EDIT: Ledger
+      - type: redirect
+        source: /go/trezor
+        destination: https://example.com/REPLACE-trezor   # EDIT: your Trezor affiliate link
 
       # Clean addresses need no rules: the build writes about/index.html,
       # and Render shows it at /about.

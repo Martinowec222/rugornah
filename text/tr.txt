@@ -296,6 +296,12 @@ Her işlemi cihazın üzerinde onaylarsın, yani bilgisayarındaki bir virüs co
 = Nedir | Anahtarlarını çevrimdışı tutan küçük bir cihaz
 = Uyumlu cüzdanlar | Phantom, Solflare
 @button hardware1 | Ledger cihazlarına bak
+### Trezor (donanım cüzdanı)
+Donanım cüzdanlarındaki diğer büyük isim. Yazılımı açık kaynaklıdır, yani herkes kontrol edebilir. Solana için Safe 3, Safe 5, Safe 7 ya da eski Model T gerekir, çünkü en ucuz model olan Model One SOL desteklemez. Yalnızca resmî mağazadan al.
+= Nedir | Anahtarlarını çevrimdışı tutan küçük bir cihaz
+= Solana | Safe 3, Safe 5, Safe 7 ve Model T (Model One değil)
+= Uygulama | Trezor Suite, ücretsiz, SOL staking de yapılabilir
+@button trezor | Trezor cihazlarına bak
 ~ Ücretler Aralık 2026’da kontrol edildi. Değişebilir, onaylamadan önce takas ekranına bak.
 ## Güvenli kurulum
 1. Adresi kendin yaz | Arama sonuçlarında sahte cüzdan reklamları yaygındır. Sitenin yazılışına ve uygulamayı geliştirenin adına bak.

@@ -320,6 +320,12 @@ You approve each transaction on the device itself, so a virus on your laptop can
 = What it is | A small device that keeps your keys offline
 = Works with | Phantom, Solflare, Backpack
 @button hardware1 | See Ledger devices
+### Trezor (hardware wallet)
+The other big name in hardware wallets. Its software is open source, so anyone can check it. For Solana you need a Safe 3, Safe 5, Safe 7 or the older Model T, because the cheapest Model One can’t hold SOL. Buy it only from the official shop.
+= What it is | A small device that keeps your keys offline
+= Solana | Safe 3, Safe 5, Safe 7 and Model T (not Model One)
+= App | Trezor Suite, free, and you can stake SOL in it
+@button trezor | See Trezor devices
 ~ Fees checked December 2026. They change, so look at the swap screen before you confirm.
 
 ## Set it up safely

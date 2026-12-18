@@ -300,6 +300,12 @@ Du bestätigst jede Transaktion am Gerät selbst, ein Virus auf dem Laptop kann 
 = Was es ist | Ein kleines Gerät, das deine Schlüssel offline aufbewahrt
 = Passt zu | Phantom, Solflare, Backpack
 @button hardware1 | Ledger-Geräte ansehen
+### Trezor (Hardware-Wallet)
+Der andere große Name bei Hardware-Wallets. Die Software ist Open Source, jeder kann sie also prüfen. Für Solana brauchst du eine Safe 3, Safe 5, Safe 7 oder das ältere Model T, denn das günstigste Model One kann kein SOL. Kauf nur im offiziellen Shop.
+= Was es ist | Ein kleines Gerät, das deine Schlüssel offline aufbewahrt
+= Solana | Safe 3, Safe 5, Safe 7 und Model T (nicht Model One)
+= App | Trezor Suite, kostenlos, mit SOL-Staking
+@button trezor | Trezor-Geräte ansehen
 ~ Gebühren geprüft im Dezember 2026. Sie ändern sich, also schau vor dem Bestätigen in die Tauschansicht.
 ## Sicher einrichten
 1. Tipp die Adresse selbst ein | In Suchmaschinen gibt es oft Anzeigen für gefälschte Wallets. Prüf die Schreibweise der Seite und den Namen des App-Entwicklers.

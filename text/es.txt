@@ -300,6 +300,12 @@ Apruebas cada transacción en el propio aparato, así que un virus en tu ordenad
 = Qué es | Un aparato pequeño que guarda tus claves sin conexión
 = Compatible con | Phantom, Solflare, Backpack
 @button hardware1 | Ver los Ledger
+### Trezor (wallet física)
+El otro gran nombre de las wallets físicas. Su software es de código abierto, así que cualquiera puede revisarlo. Para Solana necesitas una Safe 3, Safe 5, Safe 7 o la antigua Model T, porque la Model One, la más barata, no admite SOL. Cómprala solo en la tienda oficial.
+= Qué es | Un aparato pequeño que guarda tus claves sin conexión
+= Solana | Safe 3, Safe 5, Safe 7 y Model T (no la Model One)
+= App | Trezor Suite, gratis, y puedes hacer staking de SOL en ella
+@button trezor | Ver los Trezor
 ~ Comisiones revisadas en diciembre de 2026. Cambian, así que mira la pantalla de intercambio antes de confirmar.
 ## Configúrala de forma segura
 1. Escribe tú la dirección | En los buscadores abundan los anuncios de wallets falsas. Revisa cómo está escrita la web y el nombre del desarrollador de la app.

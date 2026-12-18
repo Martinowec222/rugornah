@@ -300,6 +300,12 @@ Você aprova cada transação no próprio aparelho, então um vírus no computad
 = O que é | Um aparelho pequeno que guarda suas chaves offline
 = Funciona com | Phantom, Solflare, Backpack
 @button hardware1 | Ver os aparelhos Ledger
+### Trezor (carteira física)
+O outro grande nome das carteiras físicas. O software é de código aberto, então qualquer pessoa pode conferir. Para Solana você precisa de uma Safe 3, Safe 5, Safe 7 ou da antiga Model T, porque a Model One, a mais barata, não aceita SOL. Compre só na loja oficial.
+= O que é | Um aparelho pequeno que guarda suas chaves offline
+= Solana | Safe 3, Safe 5, Safe 7 e Model T (não a Model One)
+= App | Trezor Suite, grátis, e dá para fazer staking de SOL nele
+@button trezor | Ver os aparelhos Trezor
 ~ Taxas verificadas em dezembro de 2026. Elas mudam, então olhe a tela de troca antes de confirmar.
 ## Configure com segurança
 1. Digite o endereço você mesmo | Anúncios de carteiras falsas são comuns nas buscas. Confira como o site está escrito e o nome do desenvolvedor do app.
