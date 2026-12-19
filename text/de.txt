@@ -30,6 +30,7 @@ guide_rug: So erkennst du einen Rug Pull | Zehn Prüfungen, die etwa fünf Minut
 guide_buy: Memecoins auf Solana kaufen | Von null bis zum ersten Tausch, Schritt für Schritt.
 guide_wallets: Die besten Wallets für Memecoins | Phantom, Solflare, Backpack und Hardware-Wallets im Vergleich.
 guide_exchanges: Die besten Börsen für Einsteiger | Wo du deinen ersten SOL kaufst und woran du eine seriöse Börse erkennst.
+guide_ta: Technische Analyse: die Grundlagen | Wie du einen Chart liest, ohne dir etwas vorzumachen.
 tg_title: Hol dir die Liste auf Telegram
 tg_text: Eine Nachricht, wenn die neue Wochenliste da ist, und Warnungen, wenn etwas nach Betrug aussieht.
 tg_button: Telegram beitreten
@@ -365,6 +366,48 @@ Coins an einer Börse kontrolliert die Firma. Wird sie gehackt, geht pleite oder
 - Sie zeigt große Gewinne, will aber vor der Auszahlung eine „Steuer“ oder „Gebühr“.
 - Sie steht nicht im Register der Aufsicht, oder die Webadresse weicht leicht von der registrierten ab.
 - Die App gibt es nicht im offiziellen Store, sondern nur über einen Link.
+@more
+@telegram
+
+
+=== guide-technical-analysis
+title: Technische Analyse für Memecoins: die Grundlagen
+desc: Was Charts über Memecoins verraten und was nicht: Kerzen, Unterstützung und Widerstand, Volumen, gleitende Durchschnitte und RSI, einfach erklärt.
+# Technische Analyse: die Grundlagen
+@lead Technische Analyse heißt, aus einem Kurschart abzulesen, was die Masse als Nächstes tun könnte. Das hilft, Hype und Gefahr zu erkennen, funktioniert bei Memecoins aber viel schlechter, als es auf TikTok aussieht.
+~ Von [o0o0i0o0o](/about). Zuletzt geprüft: Dezember 2026.
+@ad
+> **Charts sagen die Zukunft nicht voraus.** Sie zeigen nur, was schon passiert ist. Einen kleinen Memecoin kann eine einzige große Wallet oder ein paar Bots bewegen, und dann taugen die meisten Chartmuster nichts.
+## So liest du eine Kerze
+Die meisten Charts bestehen aus Kerzen. Jede Kerze steht für einen Zeitraum, zum Beispiel 5 Minuten oder 1 Tag.
+= Körper | Der dicke Teil. Er reicht vom Eröffnungs- bis zum Schlusskurs.
+= Farbe | Grün heißt, sie hat höher geschlossen als eröffnet. Rot heißt, niedriger.
+= Dochte | Die dünnen Linien oben und unten. Sie zeigen den höchsten und den tiefsten Kurs im Zeitraum.
+Ein langer Docht oben heißt: Käufer haben den Kurs hochgetrieben, aber Verkäufer haben ihn vor dem Schluss wieder gedrückt.
+## Fünf Dinge, die du kennen solltest
+### Unterstützung und Widerstand
+Eine Unterstützung ist ein Kurs, an dem der Coin immer wieder nach oben abprallt, weil dort Käufer einsteigen. Ein Widerstand ist ein Kurs, an dem er immer wieder hängen bleibt, weil dort verkauft wird. Bricht der Kurs durch so eine Marke, geht es oft schnell.
+### Volumen
+Volumen ist, wie viel gehandelt wurde. Ein Anstieg mit viel Volumen heißt, dass viele kaufen. Ein Anstieg mit winzigem Volumen kann eine einzige Wallet sein und genauso schnell wieder verschwinden.
+### Gleitende Durchschnitte
+Ein gleitender Durchschnitt ist der Durchschnittskurs der letzten Zeiträume, als glatte Linie gezeichnet. Er zeigt den Trend ohne das Rauschen. Liegt der Kurs über einem steigenden Durchschnitt, zeigt der Trend nach oben. Beliebt sind die Durchschnitte über 50 und 200 Zeiträume.
+### RSI
+Der RSI (Relative-Stärke-Index) ist eine Zahl von 0 bis 100, die zeigt, wie schnell sich der Kurs bewegt hat. Über 70 gilt als überkauft, unter 30 als überverkauft. In einer Memecoin-Hypewelle kann der RSI tagelang über 90 bleiben, also nimm ihn nie allein als Verkaufssignal.
+### Zeiteinheiten
+Derselbe Coin kann im 5-Minuten-Chart super und im Tageschart furchtbar aussehen. Schau zuerst auf die größere Zeiteinheit und zoom dann hinein.
+## Warum es bei Memecoins schwieriger ist
+- **Wenig Liquidität.** Liegt wenig Geld im Pool, kann ein einziger Trade ein Muster zeichnen, das nichts bedeutet.
+- **Bots und Insider.** Sie täuschen Volumen und Ausbrüche vor, um Käufer anzulocken.
+- **Keine Vorgeschichte.** Ein drei Tage alter Coin hat kaum einen Chart, den man lesen könnte.
+- **News schlagen Charts.** Ein Promi-Post oder ein neues Börsenlisting bewegt den Kurs stärker als jede Linie, die du zeichnest.
+Bei ganz neuen Coins sind die [Rug-Pull-Prüfungen](/guide-spot-a-rug-pull) viel wichtiger als jeder Chart.
+## Probier es selbst
+1. Öffne einen Chart | Nimm TradingView für größere Coins oder DEX Screener für ganz neue auf Solana.
+1. Wähle den Tageschart | Schau dir die letzten Wochen an. Geht der Kurs eher nach oben, nach unten oder seitwärts?
+1. Markiere Unterstützung und Widerstand | Zieh eine Linie dort, wo der Kurs mehr als einmal abgeprallt oder hängen geblieben ist.
+1. Füge Volumen und einen gleitenden Durchschnitt hinzu | Lass die zehn Indikatoren weg. Zwei klare sind besser als ein voller Bildschirm.
+1. Schreib deinen Plan vor dem Kauf auf | Leg fest, bei welchem Kurs du Gewinn mitnimmst und bei welchem du aussteigst. Und halte dich daran.
+@button tradingview | TradingView öffnen
 @more
 @telegram
 

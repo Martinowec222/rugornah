@@ -278,7 +278,7 @@ iframe.video{padding:0}
   .big .take{grid-column:1/-1;font-size:1.15rem;max-width:38rem}
   .big .rank{position:absolute;left:14px;top:12px;display:none}
   .links{gap:18px}
-  .wide4{grid-template-columns:repeat(4,1fr)}
+  .wide4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
   .cta{padding:3.2rem 3.4rem;margin-top:5rem}
   .cta>svg{display:block;position:absolute;right:56px;top:50%;width:230px;height:230px;margin-top:-115px;animation:bob 6s ease-in-out infinite alternate}
   .doc{display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:80px}

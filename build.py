@@ -8,9 +8,9 @@ LANGS = {'en': ('en', 'English', 'en_US'), 'es': ('es', 'Español', 'es_ES'), 'p
          'tr': ('tr', 'Türkçe', 'tr_TR'), 'de': ('de', 'Deutsch', 'de_DE')}
 GAS = {'solana': 'SOL', 'ethereum': 'ETH', 'base': 'ETH', 'bnb chain': 'BNB'}
 PAGES = ['', 'new-launches', 'guides', 'guide-spot-a-rug-pull', 'guide-buy-memecoins-solana', 'guide-best-wallets',
-         'guide-best-exchanges', 'advertise', 'about', 'disclaimer', 'privacy']
+         'guide-best-exchanges', 'guide-technical-analysis', 'advertise', 'about', 'disclaimer', 'privacy']
 GUIDES = [('guide-spot-a-rug-pull', 'guide_rug'), ('guide-buy-memecoins-solana', 'guide_buy'),
-          ('guide-best-wallets', 'guide_wallets'), ('guide-best-exchanges', 'guide_exchanges')]
+          ('guide-best-wallets', 'guide_wallets'), ('guide-best-exchanges', 'guide_exchanges'), ('guide-technical-analysis', 'guide_ta')]
 NO_ADS = {'advertise', 'about', 'disclaimer', 'privacy'}
 notes = []
 sys.stdout.reconfigure(errors='replace')   # older Windows terminals
@@ -60,6 +60,7 @@ SVG = {  # simple line icons for the guide cards
  'guide_buy': '<path d="M6 15h28l-7-7M38 29H10l7 7"/>',
  'guide_wallets': '<rect x="5" y="11" width="34" height="25" rx="6"/><path d="M39 19H29a4.500 4.500 0 0 0 0 9h10M10 11l18-6v6"/>',
  'guide_exchanges': '<path d="M9 37V22M17.500 37V11M26 37V17M34.500 37V6"/><path d="M5 37h34"/>',
+ 'guide_ta': '<path d="M12 6v32M32 6v28M22 14v26"/><rect x="8" y="12" width="8" height="15" rx="2"/><rect x="28" y="10" width="8" height="11" rx="2"/><rect x="18" y="21" width="8" height="12" rx="2"/>',
  'plane': '<path d="M40 5L4 20l11 5 4 13 7-9 9 6z"/><path d="M40 5L15 25"/>'}
 def svg(k): return f'<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{SVG[k]}</svg>'
 def icon(c):

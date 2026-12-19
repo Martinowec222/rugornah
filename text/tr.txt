@@ -32,6 +32,7 @@ guide_rug: Rug pull nasıl anlaşılır? | Yaklaşık beş dakika süren on kont
 guide_buy: Solana’da memecoin nasıl alınır? | Sıfırdan ilk takasına kadar adım adım.
 guide_wallets: Memecoin için en iyi cüzdanlar | Phantom, Solflare ve donanım cüzdanları karşılaştırması.
 guide_exchanges: Yeni başlayanlar için borsa seçimi | SPK listesi nasıl kontrol edilir ve nelere bakılır?
+guide_ta: Teknik analizin temelleri | Kendini kandırmadan grafik nasıl okunur?
 tg_title: Liste Telegram’ına gelsin
 tg_text: Haftalık liste yayınlanınca tek mesaj, dolandırıcılık gibi görünen bir şey olunca da uyarı.
 tg_button: Telegram’a katıl
@@ -349,6 +350,48 @@ Borsadaki coin’ler şirketin kontrolündedir. Şirket hacklenirse, batarsa vey
 - Büyük kâr gösteriyor ama çekmeden önce “vergi” veya “ücret” istiyor.
 - Resmî listede yok ya da site adresi listedekinden biraz farklı.
 - Uygulama resmî mağazada yok, bir bağlantıdan kurman isteniyor.
+@more
+@telegram
+
+
+=== guide-technical-analysis
+title: Memecoin’ler için teknik analiz: temel bilgiler
+desc: Grafikler memecoin’ler hakkında neyi söyler, neyi söyleyemez: mumlar, destek ve direnç, hacim, hareketli ortalamalar ve RSI, sade bir dille.
+# Teknik analizin temelleri
+@lead Teknik analiz, fiyat grafiğine bakarak kalabalığın bundan sonra ne yapacağını tahmin etmeye çalışmaktır. Coşkuyu ve tehlikeyi fark etmene yardım eder, ama memecoin’lerde TikTok’ta göründüğünden çok daha kötü çalışır.
+~ Yazan: [o0o0i0o0o](/about). Son kontrol: Aralık 2026.
+@ad
+> **Grafikler geleceği tahmin etmez.** Yalnızca olmuş olanı gösterir. Küçük bir memecoin’i tek bir büyük cüzdan ya da botlar oynatabilir ve bu, çoğu grafik formasyonunu bozar.
+## Mum nasıl okunur?
+Grafiklerin çoğu mumlardan oluşur. Her mum, 5 dakika ya da 1 gün gibi bir zaman dilimini gösterir.
+= Gövde | Kalın kısım. Açılış fiyatından kapanış fiyatına kadar uzanır.
+= Renk | Yeşil, açılışın üstünde kapandığı anlamına gelir. Kırmızı, altında kapandığı.
+= Fitiller | Üstteki ve alttaki ince çizgiler. O dilimdeki en yüksek ve en düşük fiyatı gösterir.
+Üstte uzun bir fitil, alıcıların fiyatı yukarı ittiğini ama satıcıların mum kapanmadan geri bastırdığını gösterir.
+## Bilmeye değer beş şey
+### Destek ve direnç
+Destek, coin’in tekrar tekrar yukarı sektiği fiyattır, çünkü alıcılar orada devreye girer. Direnç ise fiyatın takılıp kaldığı yerdir, çünkü insanlar orada satar. Fiyat bu seviyelerden birini kırınca genelde hızlı hareket eder.
+### Hacim
+Hacim, ne kadar işlem yapıldığıdır. Yüksek hacimli bir yükseliş, çok kişinin aldığını gösterir. Çok düşük hacimli bir yükseliş tek bir cüzdan olabilir ve aynı hızla kaybolabilir.
+### Hareketli ortalamalar
+Hareketli ortalama, son birkaç dilimin ortalama fiyatıdır ve düzgün bir çizgi olarak çizilir. Gürültü olmadan trendi gösterir. Fiyat yükselen bir ortalamanın üstündeyse trend yukarıdır. En çok kullanılanlar 50 ve 200 dilimlik ortalamalardır.
+### RSI
+RSI (Göreceli Güç Endeksi), fiyatın ne kadar hızlı hareket ettiğini gösteren 0 ile 100 arasında bir sayıdır. 70’in üstüne aşırı alım, 30’un altına aşırı satım denir. Bir memecoin coşkusunda RSI günlerce 90’ın üstünde kalabilir, bu yüzden onu tek başına satış sinyali sayma.
+### Zaman dilimleri
+Aynı coin 5 dakikalık grafikte harika, günlük grafikte berbat görünebilir. Önce büyük zaman dilimine bak, sonra yakınlaş.
+## Memecoin’lerde neden daha zor?
+- **Düşük likidite.** Havuzda az para varsa tek bir işlem hiçbir anlamı olmayan bir formasyon çizebilir.
+- **Botlar ve içeridekiler.** Alıcı çekmek için sahte hacim ve sahte kırılımlar yaratırlar.
+- **Geçmiş yok.** Üç günlük bir coin’in okunacak neredeyse hiç grafiği yoktur.
+- **Haberler grafiği yener.** Bir ünlünün paylaşımı ya da bir borsada listelenme, çizebileceğin her çizgiden daha çok fiyatı oynatır.
+Yepyeni coin’lerde [rug pull kontrolleri](/guide-spot-a-rug-pull) her grafikten çok daha önemlidir.
+## Kendin dene
+1. Bir grafik aç | Büyük coin’ler için TradingView’i, Solana’daki yepyeni coin’ler için DEX Screener’ı kullan.
+1. Günlük zaman dilimini seç | Son birkaç haftaya bak. Fiyat çoğunlukla yukarı mı gidiyor, aşağı mı, yatay mı?
+1. Destek ve direnci işaretle | Fiyatın birden fazla kez sektiği ya da takıldığı yere bir çizgi çek.
+1. Hacmi ve bir hareketli ortalamayı ekle | On göstergeyi unut. İki net gösterge, dolu bir ekrandan iyidir.
+1. Almadan önce planını yaz | Hangi fiyattan kâr alacağına ve hangi fiyattan çıkacağına karar ver. Sonra buna uy.
+@button tradingview | TradingView’i aç
 @more
 @telegram
 

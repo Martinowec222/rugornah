@@ -30,6 +30,7 @@ guide_rug: Cómo detectar un rug pull | Diez comprobaciones que llevan unos cinc
 guide_buy: Cómo comprar memecoins en Solana | De cero a tu primer intercambio, paso a paso.
 guide_wallets: Las mejores wallets para memecoins | Phantom, Solflare, Backpack y wallets físicas, comparadas.
 guide_exchanges: Los mejores exchanges para empezar | Dónde comprar tu primer SOL y cómo saber si un exchange es de fiar.
+guide_ta: Análisis técnico básico | Cómo leer un gráfico sin engañarte.
 tg_title: Recibe la lista en Telegram
 tg_text: Un mensaje cuando sale la lista semanal, y avisos cuando algo huele a estafa.
 tg_button: Unirme al Telegram
@@ -367,6 +368,48 @@ Las monedas que tienes en un exchange las controla la empresa. Si la hackean, qu
 - Muestra grandes ganancias, pero te pide un «impuesto» o una «comisión» para poder retirar.
 - No está en el registro de tu regulador, o la dirección web es un poco distinta de la registrada.
 - La app no está en la tienda oficial y hay que instalarla desde un enlace.
+@more
+@telegram
+
+
+=== guide-technical-analysis
+title: Análisis técnico para memecoins: lo básico
+desc: Qué te pueden decir los gráficos sobre las memecoins y qué no: velas, soportes y resistencias, volumen, medias móviles y RSI, en lenguaje claro.
+# Análisis técnico básico
+@lead El análisis técnico consiste en leer un gráfico de precios para intuir qué hará la gente después. Sirve para detectar euforia y peligro, pero con las memecoins funciona mucho peor de lo que parece en TikTok.
+~ Por [o0o0i0o0o](/about). Última revisión: diciembre de 2026.
+@ad
+> **Los gráficos no predicen el futuro.** Solo muestran lo que ya pasó. Una memecoin pequeña puede moverla una sola wallet grande o un grupo de bots, y eso rompe casi todos los patrones.
+## Cómo leer una vela
+Casi todos los gráficos están hechos de velas. Cada vela cubre un periodo, por ejemplo 5 minutos o 1 día.
+= Cuerpo | La parte gruesa. Va del precio de apertura al de cierre.
+= Color | Verde significa que cerró por encima de la apertura. Rojo, que cerró por debajo.
+= Mechas | Las líneas finas de arriba y abajo. Marcan el precio más alto y el más bajo del periodo.
+Una mecha larga arriba significa que los compradores subieron el precio, pero los vendedores lo bajaron antes del cierre.
+## Cinco cosas que vale la pena saber
+### Soportes y resistencias
+Un soporte es un precio en el que la moneda rebota una y otra vez, porque ahí entran compradores. Una resistencia es un precio en el que se atasca, porque ahí la gente vende. Cuando el precio rompe uno de estos niveles, suele moverse rápido.
+### Volumen
+El volumen es cuánto se ha negociado. Una subida con mucho volumen significa que compra mucha gente. Una subida con muy poco volumen puede ser una sola wallet, y puede desaparecer igual de rápido.
+### Medias móviles
+Una media móvil es el precio medio de los últimos periodos, dibujado como una línea suave. Muestra la tendencia sin el ruido. Si el precio está por encima de una media que sube, la tendencia es alcista. Las más usadas son las de 50 y 200 periodos.
+### RSI
+El RSI (índice de fuerza relativa) es un número del 0 al 100 que indica lo rápido que se ha movido el precio. Por encima de 70 se habla de sobrecompra, y por debajo de 30, de sobreventa. En plena euforia de una memecoin, el RSI puede pasar días por encima de 90, así que nunca lo tomes como señal de venta por sí solo.
+### Temporalidades
+La misma moneda puede verse genial en un gráfico de 5 minutos y fatal en uno diario. Mira primero la temporalidad grande y luego acércate.
+## Por qué es más difícil con memecoins
+- **Poca liquidez.** Con poco dinero en el fondo, una sola operación puede dibujar un patrón que no significa nada.
+- **Bots e insiders.** Fingen volumen y rupturas para atraer compradores.
+- **Sin historial.** Una moneda de tres días casi no tiene gráfico que leer.
+- **Las noticias ganan a los gráficos.** Un post de un famoso o una nueva cotización en un exchange mueven el precio más que cualquier línea que dibujes.
+Con monedas recién salidas, las [comprobaciones contra rug pulls](/guide-spot-a-rug-pull) importan mucho más que cualquier gráfico.
+## Pruébalo tú
+1. Abre un gráfico | Usa TradingView para monedas grandes, o DEX Screener para las recién salidas en Solana.
+1. Elige la temporalidad diaria | Mira las últimas semanas. ¿El precio sube, baja o va de lado?
+1. Marca soportes y resistencias | Dibuja una línea donde el precio haya rebotado o se haya atascado más de una vez.
+1. Añade el volumen y una media móvil | Olvida los diez indicadores. Dos claros valen más que una pantalla llena.
+1. Escribe tu plan antes de comprar | Decide a qué precio recoges ganancias y a qué precio sales. Y cúmplelo.
+@button tradingview | Abrir TradingView
 @more
 @telegram
 

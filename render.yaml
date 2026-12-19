@@ -34,7 +34,7 @@ services:
         destination: https://example.com/REPLACE-trezor   # EDIT: your Trezor affiliate link
       - type: redirect
         source: /go/tradingview
-        destination: https://www.tradingview.com/pricing/?share_your_love=Martinowec
+        destination: https://www.tradingview.com/?aff_id=1178010   # TradingView partner link
 
       # Clean addresses need no rules: the build writes about/index.html,
       # and Render shows it at /about.
@@ -81,6 +81,9 @@ services:
         name: Cache-Control
         value: public, max-age=0, must-revalidate
       - path: /guide-best-exchanges
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /guide-technical-analysis
         name: Cache-Control
         value: public, max-age=0, must-revalidate
       - path: /advertise

@@ -31,6 +31,7 @@ guide_rug: How to spot a rug pull | Ten checks that take about five minutes.
 guide_buy: How to buy memecoins on Solana | From zero to your first swap, step by step.
 guide_wallets: Best wallets for memecoins | Phantom, Solflare, Backpack and hardware wallets compared.
 guide_exchanges: Best exchanges for beginners | Where to buy your first SOL, and how to check an exchange is legit.
+guide_ta: Technical analysis basics | How to read a chart without fooling yourself.
 tg_title: Get the list on Telegram
 tg_text: One message when the weekly list goes up, plus warnings when something looks like a scam.
 tg_button: Join the Telegram
@@ -396,6 +397,48 @@ Coins on an exchange are under the company’s control. If it gets hacked, goes 
 - It shows big profits but asks for a “tax” or “fee” before you can withdraw.
 - It isn’t on your regulator’s register, or the web address is slightly different from the registered one.
 - The app isn’t in the official store and has to be installed from a link.
+@more
+@telegram
+
+
+=== guide-technical-analysis
+title: Technical analysis for memecoins: the basics
+desc: What charts can and can’t tell you about memecoins: candles, support and resistance, volume, moving averages and RSI, in plain English.
+# Technical analysis basics
+@lead Technical analysis means reading a price chart to guess what the crowd might do next. It helps you spot hype and danger, but with memecoins it works far worse than TikTok makes it look.
+~ By [o0o0i0o0o](/about). Last checked December 2026.
+@ad
+> **Charts don’t predict the future.** They only show what already happened. A small memecoin can be pushed around by one big wallet or by bots, and that breaks most chart patterns.
+## How to read a candle
+Most charts are made of candles. Each candle covers one period, such as 5 minutes or 1 day.
+= Body | The thick part. It runs from the opening price to the closing price.
+= Colour | Green means it closed higher than it opened. Red means it closed lower.
+= Wicks | The thin lines above and below. They show the highest and lowest price in that period.
+A long wick on top means buyers pushed the price up, but sellers pushed it back down before the candle closed.
+## Five things worth knowing
+### Support and resistance
+Support is a price where the coin keeps bouncing back up, because buyers step in there. Resistance is a price where it keeps getting stuck, because people sell there. When the price breaks through one of these levels, it often moves fast.
+### Volume
+Volume is how much was traded. A jump on high volume means lots of people are buying. A jump on tiny volume can be a single wallet, and it can vanish just as fast.
+### Moving averages
+A moving average is the average price over the last few periods, drawn as a smooth line. It shows the trend without the noise. If the price sits above a rising average, the trend is up. Popular settings are the 50- and 200-period averages.
+### RSI
+RSI (Relative Strength Index) is a number from 0 to 100 that shows how fast the price has moved. Above 70 is called overbought and below 30 oversold. During a memecoin hype wave, RSI can stay above 90 for days, so never treat it as a sell signal on its own.
+### Timeframes
+The same coin can look great on a 5-minute chart and terrible on a daily one. Check the bigger timeframe first, then zoom in.
+## Why it’s harder with memecoins
+- **Thin liquidity.** With little money in the pool, one trade can draw a pattern that means nothing.
+- **Bots and insiders.** They fake volume and breakouts to pull buyers in.
+- **No history.** A coin that is three days old has almost no chart to read.
+- **News beats charts.** A celebrity post or an exchange listing moves the price more than any line you draw.
+For brand-new coins, the [rug pull checks](/guide-spot-a-rug-pull) matter much more than any chart.
+## Try it yourself
+1. Open a chart | Use TradingView for bigger coins, or DEX Screener for brand-new coins on Solana.
+1. Pick the daily timeframe | Look at the last few weeks. Is the price mostly going up, down or sideways?
+1. Mark support and resistance | Draw a line wherever the price bounced or got stuck more than once.
+1. Add volume and one moving average | Skip the ten indicators. Two clear ones beat a messy screen.
+1. Write your plan before you buy | Decide at what price you take profit and at what price you get out. Then stick to it.
+@button tradingview | Open TradingView
 @more
 @telegram
 
