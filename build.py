@@ -331,6 +331,16 @@ class L:
 {s.telegram()}'''
 
     # ---------- page shell
+    def ld(s, slug, title):
+        """Structured data for the guides: who wrote it, and where it sits on the site."""
+        if not slug.startswith('guide-'): return ''
+        home = BASE + s.url(''); h = re.sub(r' \| .*', '', html.unescape(title))
+        d = {'@context': 'https://schema.org', '@graph': [
+            {'@type': 'Article', 'headline': h, 'inLanguage': LANGS[s.c][0], 'url': BASE + s.url(slug), 'image': BASE + '/assets/og-rugornah-3.png',
+             'author': {'@type': 'Person', 'name': 'o0o0i0o0o', 'url': BASE + s.url('about')}, 'publisher': {'@type': 'Organization', 'name': NAME, 'logo': BASE + '/icon-512.png'}},
+            {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': n, 'name': a, 'item': u} for n, (a, u) in enumerate(
+                [(NAME, home), (s.t('nav_guides'), BASE + s.url('guides')), (h, BASE + s.url(slug))], 1)]}]}
+        return '\n<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>'
     def shell(s, slug, title, desc, body, index=True, ads=True, og='website', alts=True):
         t = s.t; hl, _, loc = LANGS[s.c]; url = BASE + s.url(slug)
         links = [('', 'nav_home'), ('new-launches', 'nav_new'), ('guides', 'nav_guides'), ('advertise', 'nav_advertise'), ('about', 'nav_about')]
@@ -355,8 +365,9 @@ class L:
 <meta property="og:image" content="{BASE}/assets/og-rugornah-3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(NAME)} logo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0912">{LD if slug == "" else ""}
+<meta name="theme-color" content="#0b0912">{LD if slug == "" else s.ld(slug, title)}
 <meta name="google-site-verification" content="rxxn27r5LNbdiCiz6tU83HRvaNuuXHoDpL6iGIIUjXU">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -416,7 +427,8 @@ def main():
     open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(en.shell('404', en.meta_text('404', 'title'), en.meta_text('404', 'desc'),
         f'<div class="wrap page">\n{en.render("404")}\n<ul class="links">{homes}</ul></div>', index=False, ads=False, alts=False))
     slugs = PAGES + ['coin/' + k for k, c in COINS.items() if c.get('draft') != 'yes']
-    sm = ''.join(f'<url><loc>{BASE}{l.url(p)}</loc></url>\n' for p in slugs for l in langs.values())
+    upd = S['lists']['updated'].strip()
+    sm = ''.join(f'<url><loc>{BASE}{l.url(p)}</loc>{"<lastmod>" + upd + "</lastmod>" if p == "" else ""}</url>\n' for p in slugs for l in langs.values())
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}</urlset>\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nDisallow: /go/\n\nSitemap: {BASE}/sitemap.xml\n')
     left = [k for k, bad in (('name', 'MEMESITE'), ('domain', 'YOURDOMAIN'), ('tiktok', 'YOURHANDLE'), ('telegram', 'YOURCHANNEL'), ('contact', 'YOURCONTACT'), ('owner', 'Name or company')) if bad in SITE[k]]

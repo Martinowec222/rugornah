@@ -113,6 +113,7 @@ Ten coins everyone is posting about, what they are, and what could go wrong. New
 ~ Updated {{updated}}. Prices move every minute, so check a live chart before you do anything.
 @hotlist
 ~ Being on this list means a coin is getting attention. It does not mean it is safe or a good buy.
+> **How this list is made:** I pick ten memecoins from public market data on [CoinGecko](https://www.coingecko.com/en/categories/meme-token), based on trading volume, 7-day moves and news. The figures and short takes are put together with the help of AI, and every number is checked against that data.
 ## Read these before you buy anything
 @guides
 @telegram
@@ -191,7 +192,7 @@ title: How to spot a rug pull: 10 checks
 desc: Ten quick checks for memecoin scams: liquidity, mint and freeze authority, top holders, fake copies and more, in plain English.
 # How to spot a rug pull
 @lead A rug pull is when the people behind a coin take the money and leave you holding something worthless. You can’t spot every one, but most share the same signs.
-~ Last checked December 2026
+~ By [o0o0i0o0o](/about). Last checked December 2026.
 @ad
 
 ## The three common types
@@ -219,10 +220,10 @@ Tick them off as you go. Ticks aren’t saved. If you can’t tick one, treat it
 [] **The community is real.** You can ask a hard question in the chat without getting banned.
 
 ## Free tools for this
-- **RugCheck** scans a Solana coin for mint and freeze authority, liquidity and top holders.
-- **DEX Screener** shows the chart, liquidity, age and live trades.
-- **Solscan** shows every wallet and transaction on Solana, including the creator’s.
-- **Bubblemaps** draws the links between big holders.
+- **[RugCheck](https://rugcheck.xyz)** scans a Solana coin for mint and freeze authority, liquidity and top holders.
+- **[DEX Screener](https://dexscreener.com)** shows the chart, liquidity, age and live trades.
+- **[Solscan](https://solscan.io)** shows every wallet and transaction on Solana, including the creator’s.
+- **[Bubblemaps](https://bubblemaps.io)** draws the links between big holders.
 A clean scan is not a guarantee. Tools catch tricks in the code. They can’t tell you that the team is about to sell.
 
 ## Pressure is a red flag too
@@ -244,7 +245,7 @@ title: How to buy memecoins on Solana, step by step
 desc: A beginner’s guide to buying memecoins on Solana: set up a wallet, get SOL, find the right contract address, swap safely and sell.
 # How to buy memecoins on Solana
 @lead You need three things: a wallet, some SOL and the coin’s exact contract address. The first time takes about 30 minutes, plus any wait for the exchange to check your ID.
-~ Last checked December 2026
+~ By [o0o0i0o0o](/about). Last checked December 2026.
 @ad
 > **Decide your limit first.** Pick an amount you’d be fine never seeing again, and treat it as already gone. For a first try, make it the price of a takeaway. The aim is to learn the steps.
 
@@ -282,7 +283,7 @@ title: Best Solana wallets for memecoins
 desc: Phantom, Solflare, Backpack and Ledger compared for memecoin beginners, plus how to keep your seed phrase and wallet safe.
 # Best wallets for memecoins
 @lead A wallet holds the keys to your coins. With the ones below, only you control those keys. That means nobody can freeze your money, and nobody can rescue it either.
-~ Last checked December 2026
+~ By [o0o0i0o0o](/about). Last checked December 2026.
 @ad
 @affnote The wallet buttons on this page are affiliate links, so I may earn a commission. The order is my opinion and nobody paid for a position.
 
@@ -344,7 +345,7 @@ title: Best crypto exchanges for beginners
 desc: How to choose a crypto exchange for buying SOL: licences, fees, withdrawals and safety, with Kraken, Coinbase and OKX compared.
 # Best exchanges for beginners
 @lead An exchange is where you swap normal money for crypto. For memecoins you mostly need it for one job: buying SOL cheaply and sending it to your own wallet.
-~ Last checked December 2026
+~ By [o0o0i0o0o](/about). Last checked December 2026.
 @ad
 @affnote The exchange buttons on this page are affiliate links, so I may earn a commission. The order is my opinion and nobody paid for a position.
 
@@ -376,7 +377,7 @@ Lots of coins and competitive fees, but the app is busier and takes longer to le
 ~ Licences checked December 2026. Availability depends on your country.
 
 ## If you live in the EU
-Since 1 July 2026, crypto companies need a licence under EU rules called MiCA to serve people in the EU. The EU regulator, ESMA, publishes a public register of licensed companies. Search for the company name in it before you deposit.
+Since 1 July 2026, crypto companies need a licence under EU rules called MiCA to serve people in the EU. The EU regulator, [ESMA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica), publishes a public register of licensed companies. Search for the company name in it before you deposit.
 Binance, the world’s biggest exchange, missed that deadline and was not on the register when last reported in autumn 2026. Check the current status before you use it.
 
 ## Buying SOL without overpaying
@@ -408,6 +409,8 @@ A short video can’t show you the contract address, the risks and the steps. A 
 ## Why I’m anonymous
 Crypto attracts scammers and worse, so I keep my name out of it. That also means you shouldn’t take my word for anything. Check it yourself, and use the guides here to learn how.
 
+## How the weekly list is made
+I pick ten memecoins from public market data on [CoinGecko](https://www.coingecko.com/en/categories/meme-token), based on trading volume, 7-day moves and news that week. The figures and the short takes are put together with the help of AI, and every number is checked against that data before the list goes up. Nobody can pay to be on it.
 ## How the site makes money
 Ads, sponsored spots and affiliate links. They are always labelled. Nobody can pay to get into the weekly list. The full details are in the [disclaimer](/disclaimer).
 

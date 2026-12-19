@@ -112,6 +112,7 @@ Zehn Coins, über die alle posten, was dahintersteckt und was schiefgehen kann. 
 ~ Stand: {{updated}}. Preise ändern sich jede Minute, also schau dir einen Live-Chart an, bevor du etwas machst.
 @hotlist
 ~ Ein Platz auf dieser Liste heißt, dass ein Coin Aufmerksamkeit bekommt. Es heißt nicht, dass er sicher oder ein guter Kauf ist.
+> **So entsteht diese Liste:** Ich wähle zehn Memecoins aus öffentlichen Marktdaten von [CoinGecko](https://www.coingecko.com/en/categories/meme-token) aus, nach Handelsvolumen, 7-Tage-Änderung und Nachrichten. Zahlen und Kurzeinschätzungen entstehen mit Hilfe von KI, und jede Zahl wird mit diesen Daten abgeglichen.
 ## Lies das, bevor du etwas kaufst
 @guides
 @telegram
@@ -189,7 +190,7 @@ title: Rug Pull erkennen: 10 Prüfungen
 desc: Zehn schnelle Prüfungen gegen Memecoin-Betrug: Liquidität, Mint- und Freeze-Rechte, große Wallets, Fälschungen und mehr.
 # So erkennst du einen Rug Pull
 @lead Bei einem Rug Pull nehmen die Leute hinter einem Coin das Geld und lassen dich mit etwas Wertlosem sitzen. Alle wirst du nicht erkennen, aber die meisten haben dieselben Anzeichen.
-~ Zuletzt geprüft: Dezember 2026
+~ Von [o0o0i0o0o](/about). Zuletzt geprüft: Dezember 2026.
 @ad
 ## Die drei häufigsten Arten
 ### Sie ziehen die Liquidität ab
@@ -211,10 +212,10 @@ Hak sie nacheinander ab. Die Häkchen werden nicht gespeichert. Kannst du eins n
 [] **Der Ersteller hat eine saubere Vorgeschichte.** Schau, was diese Wallet sonst gestartet hat. Zehn tote Coins zeigen dir, was als Nächstes passiert.
 [] **Die Community ist echt.** Du kannst im Chat eine kritische Frage stellen, ohne rauszufliegen.
 ## Kostenlose Werkzeuge dafür
-- **RugCheck** prüft einen Solana-Coin auf Mint- und Freeze-Rechte, Liquidität und große Halter.
-- **DEX Screener** zeigt Chart, Liquidität, Alter und laufende Trades.
-- **Solscan** zeigt jede Wallet und jede Transaktion auf Solana, auch die des Erstellers.
-- **Bubblemaps** zeichnet Verbindungen zwischen großen Haltern.
+- **[RugCheck](https://rugcheck.xyz)** prüft einen Solana-Coin auf Mint- und Freeze-Rechte, Liquidität und große Halter.
+- **[DEX Screener](https://dexscreener.com)** zeigt Chart, Liquidität, Alter und laufende Trades.
+- **[Solscan](https://solscan.io)** zeigt jede Wallet und jede Transaktion auf Solana, auch die des Erstellers.
+- **[Bubblemaps](https://bubblemaps.io)** zeichnet Verbindungen zwischen großen Haltern.
 Ein sauberes Ergebnis ist keine Garantie. Die Werkzeuge finden Tricks im Code. Sie können dir nicht sagen, dass das Team gleich verkauft.
 ## Auch Druck ist ein Warnzeichen
 - „Kauf jetzt, sonst verpasst du es.“ Was echt ist, gibt es morgen auch noch.
@@ -234,7 +235,7 @@ title: Memecoins auf Solana kaufen: Schritt für Schritt
 desc: Memecoins auf Solana kaufen für Einsteiger: Wallet einrichten, SOL besorgen, richtige Contract-Adresse finden, sicher tauschen und verkaufen.
 # Memecoins auf Solana kaufen
 @lead Du brauchst drei Dinge: eine Wallet, etwas SOL und die genaue Contract-Adresse des Coins. Beim ersten Mal dauert es etwa 30 Minuten, dazu kommt die Zeit, bis die Börse deinen Ausweis geprüft hat.
-~ Zuletzt geprüft: Dezember 2026
+~ Von [o0o0i0o0o](/about). Zuletzt geprüft: Dezember 2026.
 @ad
 > **Leg zuerst dein Limit fest.** Nimm einen Betrag, den du nie wiedersehen müsstest, und betrachte ihn als weg. Für den Anfang reicht der Preis einer Pizzabestellung. Es geht darum, die Schritte zu lernen.
 ## Die Schritte
@@ -268,7 +269,7 @@ title: Die besten Solana-Wallets für Memecoins
 desc: Phantom, Solflare, Backpack und Ledger im Vergleich für Memecoin-Einsteiger, und wie du Seed-Phrase und Wallet schützt.
 # Die besten Wallets für Memecoins
 @lead Eine Wallet bewahrt die Schlüssel zu deinen Coins auf. Bei den Wallets auf dieser Seite hast nur du diese Schlüssel. Niemand kann dein Geld einfrieren, aber es kann dir auch niemand zurückholen.
-~ Zuletzt geprüft: Dezember 2026
+~ Von [o0o0i0o0o](/about). Zuletzt geprüft: Dezember 2026.
 @ad
 @affnote Die Buttons auf dieser Seite sind Affiliate-Links, ich bekomme also eventuell eine Provision. Die Reihenfolge ist meine Meinung, und niemand hat für einen Platz bezahlt.
 ## Welche passt zu dir?
@@ -322,7 +323,7 @@ title: Die besten Krypto-Börsen für Einsteiger
 desc: So findest du eine Krypto-Börse, um SOL zu kaufen: Lizenz, Gebühren, Auszahlung und Sicherheit, mit Kraken, Coinbase und OKX im Vergleich.
 # Die besten Börsen für Einsteiger
 @lead An einer Börse tauschst du normales Geld in Krypto. Für Memecoins brauchst du sie vor allem für eins: günstig SOL kaufen und an deine eigene Wallet schicken.
-~ Zuletzt geprüft: Dezember 2026
+~ Von [o0o0i0o0o](/about). Zuletzt geprüft: Dezember 2026.
 @ad
 @affnote Die Buttons auf dieser Seite sind Affiliate-Links, ich bekomme also eventuell eine Provision. Die Reihenfolge ist meine Meinung, und niemand hat für einen Platz bezahlt.
 ## Worauf es ankommt
@@ -348,7 +349,7 @@ Viele Coins und günstige Gebühren, aber die App ist voller und braucht mehr Ei
 @button exchange3 | Zu OKX
 ~ Lizenzen geprüft im Dezember 2026. Was verfügbar ist, hängt von deinem Land ab.
 ## Wenn du in der EU lebst
-Seit dem 1. Juli 2026 brauchen Kryptofirmen eine Lizenz nach den EU-Regeln namens MiCA, um Menschen in der EU zu bedienen. Die EU-Aufsicht ESMA führt ein öffentliches Register der zugelassenen Firmen. Such die Firma dort, bevor du Geld einzahlst. In der Schweiz gelten eigene Regeln.
+Seit dem 1. Juli 2026 brauchen Kryptofirmen eine Lizenz nach den EU-Regeln namens MiCA, um Menschen in der EU zu bedienen. Die EU-Aufsicht [ESMA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica) führt ein öffentliches Register der zugelassenen Firmen. Such die Firma dort, bevor du Geld einzahlst. In der Schweiz gelten eigene Regeln.
 Binance, die größte Börse der Welt, hat diese Frist verpasst und stand laut Berichten vom Herbst 2026 nicht im Register. Prüf den aktuellen Stand, bevor du sie nutzt.
 ## SOL kaufen, ohne zu viel zu zahlen
 1. Bestätige deine Identität | Du brauchst einen Ausweis und meist ein Selfie. Zugelassene Börsen müssen danach fragen. Schalte die Zwei-Faktor-Anmeldung mit einer Authenticator-App ein, nicht per SMS.
@@ -374,6 +375,8 @@ desc: Wer hinter {{name}} steckt, warum das anonym ist, wie die Seite Geld verdi
 Ein kurzes Video kann dir nicht die Contract-Adresse, die Risiken und alle Schritte zeigen. Eine Seite schon. Ich schreibe für Leute, die neu sind und eine Erklärung ohne Hype wollen.
 ## Warum ich anonym bin
 Krypto zieht Betrüger und Schlimmeres an, deshalb halte ich meinen Namen heraus. Das heißt auch, dass du mir nicht einfach glauben solltest. Prüf alles selbst. Wie das geht, steht in den Anleitungen.
+## So entsteht die Wochenliste
+Ich wähle zehn Memecoins aus öffentlichen Marktdaten von [CoinGecko](https://www.coingecko.com/en/categories/meme-token) aus, nach Handelsvolumen, 7-Tage-Änderung und den Nachrichten der Woche. Zahlen und Kurzeinschätzungen entstehen mit Hilfe von KI, und jede Zahl wird mit diesen Daten abgeglichen, bevor die Liste online geht. Niemand kann sich in die Liste einkaufen.
 ## Womit die Seite Geld verdient
 Mit Anzeigen, gesponserten Plätzen und Affiliate-Links. Sie sind immer gekennzeichnet. Niemand kann sich in die Wochenliste einkaufen. Alle Details stehen im [Haftungsausschluss](/disclaimer).
 ## Hier findest du mich

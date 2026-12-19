@@ -114,6 +114,7 @@ Herkesin paylaştığı on coin, ne oldukları ve neyin ters gidebileceği. Yeni
 ~ Güncelleme: {{updated}}. Fiyatlar her dakika değişir, bir şey yapmadan önce canlı grafiğe bak.
 @hotlist
 ~ Bu listede olmak, coin’in ilgi gördüğü anlamına gelir. Güvenli ya da iyi bir alım olduğu anlamına gelmez.
+> **Bu liste nasıl hazırlanıyor:** [CoinGecko](https://www.coingecko.com/en/categories/meme-token) üzerindeki herkese açık piyasa verilerinden işlem hacmine, 7 günlük değişime ve haberlere bakarak on memecoin seçiyorum. Rakamlar ve kısa yorumlar yapay zekâ yardımıyla hazırlanıyor ve her sayı bu verilerle karşılaştırılıyor.
 ## Bir şey almadan önce bunları oku
 @guides
 @telegram
@@ -192,7 +193,7 @@ title: Rug pull nasıl anlaşılır? 10 kontrol
 desc: Memecoin dolandırıcılığına karşı on hızlı kontrol: likidite, mint ve freeze yetkisi, büyük cüzdanlar, sahte kopyalar ve fazlası.
 # Rug pull nasıl anlaşılır?
 @lead Rug pull’da coin’in arkasındakiler parayı alıp gider, sana değersiz bir şey kalır. Hepsini yakalayamazsın ama çoğu aynı işaretleri verir.
-~ Son kontrol: Aralık 2026
+~ Yazan: [o0o0i0o0o](/about). Son kontrol: Aralık 2026.
 @ad
 ## En sık görülen üç tür
 ### Likiditeyi çekerler
@@ -214,10 +215,10 @@ Buna honeypot denir. Coin, almak çalışsın ama satmak çalışmasın diye yap
 [] **Coin’i çıkaranın geçmişi temiz.** O cüzdanın başka neler çıkardığına bak. On ölü coin, sırada ne olduğunu söyler.
 [] **Topluluk gerçek.** Sohbette zor bir soru sorduğunda atılmıyorsun.
 ## Bunun için ücretsiz araçlar
-- **RugCheck**, Solana coin’lerinde mint ve freeze yetkisini, likiditeyi ve en büyük sahipleri tarar.
-- **DEX Screener** grafiği, likiditeyi, coin’in yaşını ve canlı işlemleri gösterir.
-- **Solscan**, coin’i çıkaranınki dahil Solana’daki her cüzdanı ve işlemi gösterir.
-- **Bubblemaps**, büyük sahipler arasındaki bağlantıları çizer.
+- **[RugCheck](https://rugcheck.xyz)**, Solana coin’lerinde mint ve freeze yetkisini, likiditeyi ve en büyük sahipleri tarar.
+- **[DEX Screener](https://dexscreener.com)** grafiği, likiditeyi, coin’in yaşını ve canlı işlemleri gösterir.
+- **[Solscan](https://solscan.io)**, coin’i çıkaranınki dahil Solana’daki her cüzdanı ve işlemi gösterir.
+- **[Bubblemaps](https://bubblemaps.io)**, büyük sahipler arasındaki bağlantıları çizer.
 Temiz sonuç garanti değildir. Araçlar koddaki hileleri yakalar. Ekibin birazdan satacağını söyleyemezler.
 ## Baskı da tehlike işaretidir
 - “Şimdi al, yoksa kaçırırsın.” Gerçek olan yarın da orada olur.
@@ -237,7 +238,7 @@ title: Solana’da memecoin nasıl alınır? Adım adım
 desc: Sıfırdan Solana’da memecoin alma rehberi: cüzdan kur, SOL al, doğru sözleşme adresini bul, güvenle takas et ve sat.
 # Solana’da memecoin nasıl alınır?
 @lead Üç şeye ihtiyacın var: bir cüzdan, biraz SOL ve coin’in tam sözleşme adresi. İlk seferde yaklaşık 30 dakika sürer, borsanın kimliğini onaylaması da üstüne eklenir.
-~ Son kontrol: Aralık 2026
+~ Yazan: [o0o0i0o0o](/about). Son kontrol: Aralık 2026.
 @ad
 > **Önce sınırını belirle.** Bir daha hiç görmesen de olur dediğin bir tutar seç ve onu gitmiş say. İlk deneme için bir paket yemek parası yeter. Amaç adımları öğrenmek.
 ## Adımlar
@@ -271,7 +272,7 @@ title: Memecoin için en iyi Solana cüzdanları
 desc: Memecoin’e yeni başlayanlar için Phantom, Solflare ve Ledger karşılaştırması, ayrıca kurtarma ifadeni ve cüzdanını koruma yolları.
 # Memecoin için en iyi cüzdanlar
 @lead Cüzdan, coin’lerinin anahtarlarını tutar. Bu sayfadaki cüzdanlarda o anahtarlar yalnızca sendedir. Kimse paranı donduramaz, ama kimse kurtaramaz da.
-~ Son kontrol: Aralık 2026
+~ Yazan: [o0o0i0o0o](/about). Son kontrol: Aralık 2026.
 @ad
 @affnote Bu sayfadaki düğmeler ortaklık bağlantısıdır, yani komisyon kazanabilirim. Sıralama benim fikrim ve kimse yeri için para ödemedi.
 ## Hangisini seçmelisin?
@@ -318,7 +319,7 @@ title: Yeni başlayanlar için kripto borsası seçimi
 desc: SOL almak için kripto borsası nasıl seçilir? SPK listesi, ücretler, çekim ve güvenlik, ayrıca sahte borsa işaretleri.
 # Yeni başlayanlar için borsa seçimi
 @lead Borsa, normal parayı kriptoya çevirdiğin yerdir. Memecoin için ona çoğunlukla tek bir iş için ihtiyacın var: ucuza SOL alıp kendi cüzdanına göndermek.
-~ Son kontrol: Aralık 2026
+~ Yazan: [o0o0i0o0o](/about). Son kontrol: Aralık 2026.
 @ad
 > Bu sayfada hiçbir borsaya bağlantı yok ve hiçbirinden ödeme almıyorum. Türkiye’de kripto platformları Sermaye Piyasası Kurulu’nun (SPK) iznine tabi, bu yüzden isim önermek yerine nasıl kontrol edeceğini anlatıyorum.
 ## Nelere bakmalısın?
@@ -333,7 +334,7 @@ Türkiye’de yaşayanlara kripto hizmeti vermek için SPK izni gerekiyor. Yurt 
 1. Listenin anlamını bil | SPK, bu listede yer almanın yetki verildiği anlamına gelmediğini açıkça yazıyor. Şirket listede yoksa ya da “Tasfiye Sürecinde Olanlar Listesi”ndeyse uzak dur.
 1. Site adresini doğrula | Sahte siteler gerçek şirketlerin adını kullanır. Adresi harfi harfine kontrol et, bir harf bile farklıysa çık.
 ## Başka bir ülkede yaşıyorsan
-AB’de 1 Temmuz 2026’dan beri kripto şirketlerinin MiCA denen kurallara göre lisans alması gerekiyor. AB kurumu ESMA, lisanslı şirketlerin listesini herkese açık yayınlıyor. Para yatırmadan önce şirketin adını orada ara. Diğer ülkelerde yerel finans kurumunun listesine bak.
+AB’de 1 Temmuz 2026’dan beri kripto şirketlerinin MiCA denen kurallara göre lisans alması gerekiyor. AB kurumu [ESMA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica), lisanslı şirketlerin listesini herkese açık yayınlıyor. Para yatırmadan önce şirketin adını orada ara. Diğer ülkelerde yerel finans kurumunun listesine bak.
 ## Fazla ödemeden SOL almak
 1. Hesabını doğrula | Kimlik ve genelde bir selfie istenir. Platformlar bunu sormak zorundadır. İki adımlı girişi SMS ile değil, doğrulama uygulamasıyla aç.
 1. Bankadan para gönder | Kendi adına olan hesabı kullan. Başkasının hesabından gelen para genelde reddedilir.
@@ -358,6 +359,8 @@ desc: {{name}} sitesinin arkasında kim var, neden anonim, nasıl para kazanıyo
 Kısa bir video sana sözleşme adresini, riskleri ve adımları gösteremez. Bir sayfa gösterebilir. Bu işe yeni başlayan ve abartısız bir anlatım isteyenler için yazıyorum.
 ## Neden anonimim?
 Kripto dolandırıcıları ve daha kötülerini çekiyor, bu yüzden adımı işin dışında tutuyorum. Bu aynı zamanda bana körü körüne inanmaman gerektiği anlamına gelir. Kendin kontrol et, nasıl yapılacağını rehberlerden öğren.
+## Haftalık liste nasıl hazırlanıyor
+[CoinGecko](https://www.coingecko.com/en/categories/meme-token) üzerindeki herkese açık piyasa verilerinden işlem hacmine, 7 günlük değişime ve o haftanın haberlerine bakarak on memecoin seçiyorum. Rakamlar ve kısa yorumlar yapay zekâ yardımıyla hazırlanıyor ve liste yayınlanmadan önce her sayı bu verilerle karşılaştırılıyor. Kimse para vererek listeye giremez.
 ## Site nasıl para kazanıyor?
 Reklamlar, sponsorlu alanlar ve ortaklık bağlantılarıyla. Hepsi her zaman etiketlidir. Kimse para vererek haftalık listeye giremez. Ayrıntılar [yasal uyarı](/disclaimer) sayfasında.
 ## Beni nerede bulursun?

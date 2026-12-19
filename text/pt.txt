@@ -112,6 +112,7 @@ Dez moedas de que todo mundo está falando, o que elas são e o que pode dar err
 ~ Atualizada em {{updated}}. Os preços mudam a cada minuto, então confira um gráfico ao vivo antes de fazer qualquer coisa.
 @hotlist
 ~ Estar nesta lista significa que a moeda está chamando atenção. Não significa que ela é segura nem uma boa compra.
+> **Como esta lista é feita:** escolho dez memecoins com base em dados públicos do [CoinGecko](https://www.coingecko.com/en/categories/meme-token), considerando volume de negociação, variação em 7 dias e notícias. Os números e os comentários são preparados com ajuda de IA, e cada número é conferido com esses dados.
 ## Leia isto antes de comprar
 @guides
 @telegram
@@ -189,7 +190,7 @@ title: Como identificar um rug pull: 10 verificações
 desc: Dez verificações rápidas contra golpes com memecoins: liquidez, permissões de emissão e congelamento, grandes carteiras, cópias falsas e mais.
 # Como identificar um rug pull
 @lead No rug pull, quem está por trás da moeda leva o dinheiro e deixa você com algo que não vale nada. Não dá para identificar todos, mas a maioria mostra os mesmos sinais.
-~ Última verificação: dezembro de 2026
+~ Por [o0o0i0o0o](/about). Última verificação: dezembro de 2026.
 @ad
 ## Os três tipos mais comuns
 ### Eles tiram a liquidez
@@ -211,10 +212,10 @@ Marque conforme avança. As marcações não ficam salvas. Se não der para marc
 [] **O criador tem um histórico limpo.** Veja o que mais essa carteira lançou. Dez moedas mortas mostram o que vem depois.
 [] **A comunidade é real.** Dá para fazer uma pergunta difícil no chat sem ser banido.
 ## Ferramentas grátis para isso
-- **RugCheck** analisa uma moeda da Solana: permissões, liquidez e maiores carteiras.
-- **DEX Screener** mostra o gráfico, a liquidez, a idade e as negociações ao vivo.
-- **Solscan** mostra cada carteira e transação da Solana, inclusive as do criador.
-- **Bubblemaps** desenha as ligações entre os grandes donos.
+- **[RugCheck](https://rugcheck.xyz)** analisa uma moeda da Solana: permissões, liquidez e maiores carteiras.
+- **[DEX Screener](https://dexscreener.com)** mostra o gráfico, a liquidez, a idade e as negociações ao vivo.
+- **[Solscan](https://solscan.io)** mostra cada carteira e transação da Solana, inclusive as do criador.
+- **[Bubblemaps](https://bubblemaps.io)** desenha as ligações entre os grandes donos.
 Uma análise limpa não é garantia. As ferramentas pegam truques no código. Elas não sabem dizer se a equipe está prestes a vender.
 ## Pressão também é sinal de alerta
 - “Compre agora ou vai ficar de fora.” O que é de verdade continua lá amanhã.
@@ -234,7 +235,7 @@ title: Como comprar memecoins na Solana, passo a passo
 desc: Guia para comprar memecoins na Solana do zero: crie uma carteira, compre SOL, ache o contrato certo, troque com segurança e venda.
 # Como comprar memecoins na Solana
 @lead Você precisa de três coisas: uma carteira, um pouco de SOL e o endereço exato do contrato da moeda. Na primeira vez leva uns 30 minutos, mais o tempo que a corretora demorar para verificar seu documento.
-~ Última verificação: dezembro de 2026
+~ Por [o0o0i0o0o](/about). Última verificação: dezembro de 2026.
 @ad
 > **Primeiro, defina seu limite.** Escolha um valor que você não se importaria de nunca mais ver e considere que ele já se foi. Para começar, use o preço de um delivery. O objetivo é aprender os passos.
 ## Os passos
@@ -268,7 +269,7 @@ title: Melhores carteiras de Solana para memecoins
 desc: Phantom, Solflare, Backpack e Ledger comparadas para quem está começando com memecoins, e como proteger sua frase de recuperação.
 # Melhores carteiras para memecoins
 @lead Uma carteira guarda as chaves das suas moedas. Com as desta página, só você controla essas chaves. Ninguém pode congelar seu dinheiro, e ninguém pode resgatá-lo também.
-~ Última verificação: dezembro de 2026
+~ Por [o0o0i0o0o](/about). Última verificação: dezembro de 2026.
 @ad
 @affnote Os botões desta página são links de afiliado, então posso ganhar uma comissão. A ordem é a minha opinião e ninguém pagou pela posição.
 ## Qual escolher?
@@ -322,7 +323,7 @@ title: Melhores corretoras de criptomoedas para iniciantes
 desc: Como escolher uma corretora para comprar SOL: autorização, taxas, saques e segurança, com Kraken, Coinbase e OKX comparadas.
 # Melhores corretoras para iniciantes
 @lead Corretora, ou exchange, é onde você troca dinheiro comum por cripto. Para memecoins você precisa dela basicamente para uma coisa: comprar SOL barato e enviar para sua própria carteira.
-~ Última verificação: dezembro de 2026
+~ Por [o0o0i0o0o](/about). Última verificação: dezembro de 2026.
 @ad
 @affnote Os botões desta página são links de afiliado, então posso ganhar uma comissão. A ordem é a minha opinião e ninguém pagou pela posição.
 ## O que importa
@@ -353,7 +354,7 @@ Muitas moedas e taxas competitivas, mas o app é mais cheio e demora mais para a
 ## Se você mora no Brasil
 O Banco Central agora autoriza e fiscaliza as empresas de criptoativos. As que já atuavam no país tinham até 30 de outubro de 2026 para pedir autorização. Antes de depositar, confira no site do Banco Central a situação da empresa, porque ela pode ter mudado.
 ## Se você mora em Portugal
-Desde 1º de julho de 2026, as empresas de cripto precisam de licença pelas regras europeias, chamadas MiCA, para atender pessoas na UE. O regulador europeu, a ESMA, publica um registro das empresas autorizadas. Procure o nome da empresa lá antes de depositar.
+Desde 1º de julho de 2026, as empresas de cripto precisam de licença pelas regras europeias, chamadas MiCA, para atender pessoas na UE. O regulador europeu, a [ESMA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica), publica um registro das empresas autorizadas. Procure o nome da empresa lá antes de depositar.
 A Binance, a maior corretora do mundo, perdeu esse prazo e não aparecia no registro segundo as últimas notícias, do outono europeu de 2026. Confira a situação atual antes de usar.
 ## Comprar SOL sem pagar a mais
 1. Verifique sua conta | Você vai precisar de um documento e geralmente de uma selfie. Corretoras sérias são obrigadas a pedir. Ative a verificação em duas etapas com um app, não por SMS.
@@ -379,6 +380,8 @@ desc: Quem está por trás do {{name}}, por que é anônimo, como ganha dinheiro
 Um vídeo curto não consegue mostrar o endereço do contrato, os riscos e os passos. Uma página consegue. Escrevo para quem está começando e quer uma explicação sem exagero.
 ## Por que sou anônimo
 O mundo cripto atrai golpistas e coisa pior, então deixo meu nome de fora. Isso também quer dizer que você não deve acreditar em mim sem conferir. Verifique tudo, e use os guias para aprender como.
+## Como a lista da semana é feita
+Escolho dez memecoins com base em dados públicos do [CoinGecko](https://www.coingecko.com/en/categories/meme-token), considerando o volume de negociação, a variação em 7 dias e as notícias da semana. Os números e os comentários são preparados com ajuda de IA, e cada número é conferido com esses dados antes de a lista sair. Ninguém pode pagar para entrar nela.
 ## Como o site ganha dinheiro
 Com anúncios, espaços patrocinados e links de afiliado. Eles são sempre identificados. Ninguém pode pagar para entrar na lista da semana. Os detalhes estão no [aviso legal](/disclaimer).
 ## Onde me encontrar
