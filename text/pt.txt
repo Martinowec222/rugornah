@@ -31,6 +31,7 @@ guide_buy: Como comprar memecoins na Solana | Do zero à sua primeira troca, pas
 guide_wallets: Melhores carteiras para memecoins | Phantom, Solflare, Backpack e carteiras físicas comparadas.
 guide_exchanges: Melhores corretoras para iniciantes | Onde comprar seu primeiro SOL e como saber se uma corretora é confiável.
 guide_ta: Análise técnica básica | Como ler um gráfico sem se enganar.
+guide_mistakes: Meus 3 maiores erros | Ganância, liquidez não queimada e apostar demais, para você não repetir.
 tg_title: Receba a lista no Telegram
 tg_text: Uma mensagem quando sai a lista da semana, e alertas quando algo tem cara de golpe.
 tg_button: Entrar no Telegram
@@ -406,6 +407,8 @@ A mesma moeda pode parecer ótima no gráfico de 5 minutos e péssima no diário
 - **Sem histórico.** Uma moeda com três dias quase não tem gráfico para ler.
 - **Notícia vale mais que gráfico.** Um post de famoso ou uma listagem em corretora mexe mais no preço do que qualquer linha que você desenhe.
 Em moedas recém-lançadas, as [verificações contra rug pull](/guide-spot-a-rug-pull) importam muito mais do que qualquer gráfico.
+## Como eu uso
+Mantenho tudo simples. Primeiro marco suporte e resistência e olho a tendência. O RSI é o indicador que mais uso, para ver quando um movimento está esticado demais. Também uso **perfis de volume ancorados**. Essa ferramenta mostra quanto foi negociado em cada preço, contando a partir do ponto que você escolher, como o dia do lançamento ou uma grande queda. Os preços com muito volume costumam funcionar depois como suporte ou resistência.
 ## Teste você mesmo
 1. Abra um gráfico | Use o TradingView para moedas maiores, ou o DEX Screener para as recém-lançadas na Solana.
 1. Escolha o tempo gráfico diário | Olhe as últimas semanas. O preço está mais subindo, caindo ou de lado?
@@ -416,13 +419,42 @@ Em moedas recém-lançadas, as [verificações contra rug pull](/guide-spot-a-ru
 @more
 @telegram
 
+
+=== guide-my-mistakes
+title: Meus 3 maiores erros com memecoins
+desc: Os três erros com memecoins que mais me custaram dinheiro: ganância, não checar se a liquidez está queimada e arriscar demais em uma operação, e o que fazer no lugar.
+# Meus 3 maiores erros
+@lead Perdi dinheiro de verdade com memecoins antes de aprender isso. Nenhum deles é sofisticado. São os erros chatos que quase todo mundo comete no começo.
+~ Por [o0o0i0o0o](/about). Última verificação: dezembro de 2026.
+@ad
+## 1. Ser ganancioso
+Minha maior perda. Uma moeda que eu tinha estava subindo e eu queria que subisse ainda mais, então não vendi. Depois ela despencou e eu perdi tudo o que tinha colocado. Uma memecoin pode cair 80% ou mais em poucas horas, e ninguém avisa quando ela chegou ao topo.
+> **O que fazer no lugar:** antes de comprar, decida em que preço você realiza o lucro. Quando chegar lá, venda pelo menos uma parte. Realizar lucro cedo nunca dói tanto quanto ver ele sumir.
+## 2. Não checar se a liquidez está queimada
+Liquidez é o dinheiro no fundo de negociação. Se ela não estiver queimada nem travada, o criador pode tirar a qualquer momento, e aí ninguém consegue vender. É o rug pull clássico, e leva segundos.
+> **O que fazer no lugar:** confira a liquidez no RugCheck ou no DEX Screener antes de cada compra. O [guia de rug pull](/guide-spot-a-rug-pull) mostra como em cinco minutos.
+## 3. Arriscar demais em uma operação
+Quando você coloca uma grande parte do seu dinheiro em uma moeda só, um dia ruim pode te zerar. Isso também dá pânico, e você começa a quebrar suas próprias regras.
+> **O que fazer no lugar:** coloque só o que você aceita perder inteiro e divida em algumas operações. Muitos traders arriscam só uma pequena parte do dinheiro em cada operação.
+## A lição
+Não seja ganancioso, siga sua estratégia e tenha paciência. Parece chato. Também foi o que me manteve no jogo.
+@more
+@telegram
+
 === about
 title: Sobre
 desc: Quem está por trás do {{name}}, por que é anônimo, como ganha dinheiro e quais são os únicos TikTok e Telegram oficiais.
 # Sobre o {{name}}
 @lead Sou o0o0i0o0o, um criador anônimo de conteúdo sobre memecoins. Faço TikToks sobre as moedas de que todo mundo está falando, e os detalhes ficam neste site.
+
+## Minha história
+Um amigo me apresentou às memecoins e eu adorei na hora aquela sensação de velho oeste. Minha maior perda veio da ganância. Uma moeda que eu tinha não parava de subir, eu queria ainda mais, então não vendi. Ela despencou e eu perdi tudo o que tinha colocado. Isso me ensinou três coisas: não ser ganancioso, seguir minha estratégia e ter paciência. Hoje invisto principalmente em ações na NYSE e guardo cripto no longo prazo. Ainda amo memecoins e cripto em geral, e fiz este site para você aprender essas lições sem pagar por elas como eu paguei. Aqui estão [meus 3 maiores erros](/guide-my-mistakes).
 ## Por que ele existe
 Um vídeo curto não consegue mostrar o endereço do contrato, os riscos e os passos. Uma página consegue. Escrevo para quem está começando e quer uma explicação sem exagero.
+
+## Como escolho as moedas para o TikTok
+Escolho moedas que estão em alta agora e moedas com uma comunidade grande por trás, porque é disso que a galera quer saber. Ser popular não torna uma moeda segura, então confiro cada uma com a [lista contra rug pull](/guide-spot-a-rug-pull).
+
 ## Por que sou anônimo
 O mundo cripto atrai golpistas e coisa pior, então deixo meu nome de fora. Isso também quer dizer que você não deve acreditar em mim sem conferir. Verifique tudo, e use os guias para aprender como.
 ## Como a lista da semana é feita

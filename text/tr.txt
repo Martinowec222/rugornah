@@ -33,6 +33,7 @@ guide_buy: Solana’da memecoin nasıl alınır? | Sıfırdan ilk takasına kada
 guide_wallets: Memecoin için en iyi cüzdanlar | Phantom, Solflare ve donanım cüzdanları karşılaştırması.
 guide_exchanges: Yeni başlayanlar için borsa seçimi | SPK listesi nasıl kontrol edilir ve nelere bakılır?
 guide_ta: Teknik analizin temelleri | Kendini kandırmadan grafik nasıl okunur?
+guide_mistakes: En büyük 3 hatam | Açgözlülük, yakılmamış likidite ve fazla risk; sen tekrarlama diye.
 tg_title: Liste Telegram’ına gelsin
 tg_text: Haftalık liste yayınlanınca tek mesaj, dolandırıcılık gibi görünen bir şey olunca da uyarı.
 tg_button: Telegram’a katıl
@@ -385,6 +386,8 @@ Aynı coin 5 dakikalık grafikte harika, günlük grafikte berbat görünebilir.
 - **Geçmiş yok.** Üç günlük bir coin’in okunacak neredeyse hiç grafiği yoktur.
 - **Haberler grafiği yener.** Bir ünlünün paylaşımı ya da bir borsada listelenme, çizebileceğin her çizgiden daha çok fiyatı oynatır.
 Yepyeni coin’lerde [rug pull kontrolleri](/guide-spot-a-rug-pull) her grafikten çok daha önemlidir.
+## Ben nasıl kullanıyorum?
+Basit tutuyorum. Önce destek ve direnç çizip trende bakıyorum. En çok kullandığım gösterge RSI; bir hareketin fazla gerilip gerilmediğini görmek için. Ayrıca **çapalı hacim profili** (anchored volume profile) kullanıyorum. Bu araç, seçtiğin bir noktadan, örneğin coin’in çıktığı günden ya da büyük bir düşüşten itibaren, her fiyatta ne kadar işlem yapıldığını gösterir. Çok hacim dönen fiyatlar daha sonra çoğu zaman destek ya da direnç gibi çalışır.
 ## Kendin dene
 1. Bir grafik aç | Büyük coin’ler için TradingView’i, Solana’daki yepyeni coin’ler için DEX Screener’ı kullan.
 1. Günlük zaman dilimini seç | Son birkaç haftaya bak. Fiyat çoğunlukla yukarı mı gidiyor, aşağı mı, yatay mı?
@@ -395,13 +398,42 @@ Yepyeni coin’lerde [rug pull kontrolleri](/guide-spot-a-rug-pull) her grafikte
 @more
 @telegram
 
+
+=== guide-my-mistakes
+title: Memecoin’lerde en büyük 3 hatam
+desc: Bana en çok paraya mal olan üç memecoin hatası: açgözlülük, likiditenin yakılıp yakılmadığını kontrol etmemek ve tek işlemde fazla risk almak; yerine ne yapmalı.
+# En büyük 3 hatam
+@lead Bunları öğrenmeden önce memecoin’lerde gerçek para kaybettim. Hiçbiri karmaşık değil. Neredeyse herkesin başta yaptığı sıkıcı hatalar.
+~ Yazan: [o0o0i0o0o](/about). Son kontrol: Aralık 2026.
+@ad
+## 1. Açgözlü olmak
+En büyük kaybım. Elimdeki bir coin yükseliyordu ve daha da yükselmesini istedim, bu yüzden satmadım. Sonra çöktü ve yatırdığım her şeyi kaybettim. Bir memecoin birkaç saatte %80 ya da daha fazla düşebilir ve zirvede kimse seni uyarmaz.
+> **Yerine ne yapmalı:** almadan önce hangi fiyattan kâr alacağına karar ver. Oraya gelince en azından bir kısmını sat. Erken kâr almak, kârın yok olmasını izlemek kadar acıtmaz.
+## 2. Likiditenin yakılıp yakılmadığını kontrol etmemek
+Likidite, işlem havuzundaki paradır. Yakılmamış ya da kilitlenmemişse, coin’i çıkaran kişi onu istediği an çekebilir ve sonra kimse satamaz. Bu klasik bir rug pull’dur ve saniyeler sürer.
+> **Yerine ne yapmalı:** her alımdan önce likiditeyi RugCheck ya da DEX Screener’da kontrol et. [Rug pull rehberi](/guide-spot-a-rug-pull) bunun beş dakikada nasıl yapılacağını gösteriyor.
+## 3. Tek bir işlemde fazla risk almak
+Paranın büyük bir kısmını tek bir coin’e koyarsan, tek bir kötü gün seni sıfırlayabilir. Ayrıca paniğe kapılır ve kendi kurallarını çiğnemeye başlarsın.
+> **Yerine ne yapmalı:** sadece tamamen kaybetmeyi göze aldığın kadarını koy ve birkaç işleme böl. Birçok trader her işlemde parasının yalnızca küçük bir kısmını riske atar.
+## Ders
+Açgözlü olma, stratejine sadık kal ve sabırlı ol. Kulağa sıkıcı geliyor. Ama beni oyunda tutan da bu oldu.
+@more
+@telegram
+
 === about
 title: Hakkımda
 desc: {{name}} sitesinin arkasında kim var, neden anonim, nasıl para kazanıyor ve resmî TikTok ile Telegram hesapları hangileri?
 # {{name}} hakkında
 @lead Ben o0o0i0o0o, memecoin içerikleri üreten anonim biriyim. Herkesin konuştuğu coin’ler hakkında TikTok videoları çekiyorum, ayrıntılar da bu sitede.
+
+## Hikayem
+Memecoin’lerle bir arkadaşım sayesinde tanıştım ve o vahşi batı havasını hemen sevdim. En büyük kaybım açgözlülükten geldi. Elimdeki bir coin yükselmeye devam ediyordu, daha fazlasını istedim ve satmadım. Coin çöktü ve yatırdığım her şeyi kaybettim. Bu bana üç şey öğretti: açgözlü olma, stratejine sadık kal ve sabırlı ol. Bugün çoğunlukla NYSE’de hisse senedine yatırım yapıyorum ve kriptoyu uzun vadeli tutuyorum. Memecoin’leri ve genel olarak kriptoyu hâlâ çok seviyorum. Bu siteyi, bu dersleri benim gibi bedel ödemeden öğrenebilmen için yaptım. [En büyük 3 hatam](/guide-my-mistakes) burada.
 ## Bu site neden var?
 Kısa bir video sana sözleşme adresini, riskleri ve adımları gösteremez. Bir sayfa gösterebilir. Bu işe yeni başlayan ve abartısız bir anlatım isteyenler için yazıyorum.
+
+## TikTok için coin’leri nasıl seçiyorum?
+Şu an trend olan coin’leri ve arkasında büyük bir topluluk olanları seçiyorum, çünkü insanlar bunları duymak istiyor. Popüler olmak bir coin’i güvenli yapmaz, bu yüzden her birini [rug pull kontrol listesiyle](/guide-spot-a-rug-pull) kontrol ediyorum.
+
 ## Neden anonimim?
 Kripto dolandırıcıları ve daha kötülerini çekiyor, bu yüzden adımı işin dışında tutuyorum. Bu aynı zamanda bana körü körüne inanmaman gerektiği anlamına gelir. Kendin kontrol et, nasıl yapılacağını rehberlerden öğren.
 ## Haftalık liste nasıl hazırlanıyor

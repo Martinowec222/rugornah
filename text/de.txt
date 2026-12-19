@@ -31,6 +31,7 @@ guide_buy: Memecoins auf Solana kaufen | Von null bis zum ersten Tausch, Schritt
 guide_wallets: Die besten Wallets für Memecoins | Phantom, Solflare, Backpack und Hardware-Wallets im Vergleich.
 guide_exchanges: Die besten Börsen für Einsteiger | Wo du deinen ersten SOL kaufst und woran du eine seriöse Börse erkennst.
 guide_ta: Technische Analyse: die Grundlagen | Wie du einen Chart liest, ohne dir etwas vorzumachen.
+guide_mistakes: Meine 3 größten Fehler | Gier, nicht verbrannte Liquidität und zu viel Einsatz, damit du sie nicht wiederholst.
 tg_title: Hol dir die Liste auf Telegram
 tg_text: Eine Nachricht, wenn die neue Wochenliste da ist, und Warnungen, wenn etwas nach Betrug aussieht.
 tg_button: Telegram beitreten
@@ -401,6 +402,8 @@ Derselbe Coin kann im 5-Minuten-Chart super und im Tageschart furchtbar aussehen
 - **Keine Vorgeschichte.** Ein drei Tage alter Coin hat kaum einen Chart, den man lesen könnte.
 - **News schlagen Charts.** Ein Promi-Post oder ein neues Börsenlisting bewegt den Kurs stärker als jede Linie, die du zeichnest.
 Bei ganz neuen Coins sind die [Rug-Pull-Prüfungen](/guide-spot-a-rug-pull) viel wichtiger als jeder Chart.
+## So nutze ich es
+Ich halte es einfach. Zuerst zeichne ich Unterstützung und Widerstand ein und schaue auf den Trend. Der RSI ist der Indikator, den ich am meisten nutze, um zu sehen, wann eine Bewegung überdehnt ist. Außerdem nutze ich **verankerte Volumenprofile** (Anchored Volume Profile). Sie zeigen, wie viel zu jedem Kurs gehandelt wurde, gezählt ab einem Punkt, den du wählst, etwa dem Starttag eines Coins oder einem großen Absturz. Kurse mit viel Volumen wirken später oft wie Unterstützung oder Widerstand.
 ## Probier es selbst
 1. Öffne einen Chart | Nimm TradingView für größere Coins oder DEX Screener für ganz neue auf Solana.
 1. Wähle den Tageschart | Schau dir die letzten Wochen an. Geht der Kurs eher nach oben, nach unten oder seitwärts?
@@ -411,13 +414,42 @@ Bei ganz neuen Coins sind die [Rug-Pull-Prüfungen](/guide-spot-a-rug-pull) viel
 @more
 @telegram
 
+
+=== guide-my-mistakes
+title: Meine 3 größten Fehler mit Memecoins
+desc: Die drei Memecoin-Fehler, die mich am meisten Geld gekostet haben: Gier, nicht prüfen, ob die Liquidität verbrannt ist, und zu viel Risiko in einem Trade, und was du stattdessen tun solltest.
+# Meine 3 größten Fehler
+@lead Ich habe mit Memecoins echtes Geld verloren, bevor ich das gelernt habe. Keiner davon ist raffiniert. Es sind die langweiligen Fehler, die fast alle am Anfang machen.
+~ Von [o0o0i0o0o](/about). Zuletzt geprüft: Dezember 2026.
+@ad
+## 1. Gierig sein
+Mein größter Verlust. Ein Coin, den ich hielt, stieg, und ich wollte, dass er noch weiter steigt, also habe ich nicht verkauft. Dann ist er abgestürzt, und ich habe alles verloren, was ich reingesteckt hatte. Memecoins können in wenigen Stunden 80 % oder mehr fallen, und am Hoch klingelt keine Glocke.
+> **Was du stattdessen tun solltest:** Leg vor dem Kauf fest, bei welchem Kurs du Gewinne mitnimmst. Wenn er erreicht ist, verkauf zumindest einen Teil. Früh Gewinne mitzunehmen tut nie so weh, wie zuzusehen, wie sie verschwinden.
+## 2. Nicht prüfen, ob die Liquidität verbrannt ist
+Liquidität ist das Geld im Handelspool. Ist sie weder verbrannt noch gesperrt, kann der Ersteller sie jederzeit abziehen, und dann kann niemand mehr verkaufen. Das ist der klassische Rug Pull, und er dauert Sekunden.
+> **Was du stattdessen tun solltest:** Prüf vor jedem Kauf die Liquidität auf RugCheck oder DEX Screener. Der [Rug-Pull-Guide](/guide-spot-a-rug-pull) zeigt dir in fünf Minuten, wie es geht.
+## 3. Zu viel auf einen Trade setzen
+Wenn du einen großen Teil deines Geldes in einen einzigen Coin steckst, kann dich ein schlechter Tag auslöschen. Dazu kommt Panik, und du fängst an, deine eigenen Regeln zu brechen.
+> **Was du stattdessen tun solltest:** Steck nur rein, was du komplett verlieren kannst, und verteil es auf mehrere Trades. Viele Trader riskieren pro Trade nur einen kleinen Teil ihres Geldes.
+## Die Lektion
+Sei nicht gierig, folge deiner Strategie und sei geduldig. Klingt langweilig. Genau das hat mich aber im Spiel gehalten.
+@more
+@telegram
+
 === about
 title: Über mich
 desc: Wer hinter {{name}} steckt, warum das anonym ist, wie die Seite Geld verdient und welche TikTok- und Telegram-Accounts echt sind.
 # Über {{name}}
 @lead Ich bin o0o0i0o0o und mache anonym Videos über Memecoins. Auf TikTok geht es um die Coins, über die alle reden, und hier stehen die Details dazu.
+
+## Meine Geschichte
+Ein Freund hat mich zu Memecoins gebracht, und ich habe das Wilder-Westen-Gefühl sofort geliebt. Meinen größten Verlust hat mir die Gier eingebracht. Ein Coin, den ich hielt, stieg immer weiter, ich wollte noch mehr und habe nicht verkauft. Dann ist er abgestürzt, und ich habe alles verloren, was ich reingesteckt hatte. Daraus habe ich drei Dinge gelernt: nicht gierig sein, meiner Strategie folgen und geduldig bleiben. Heute investiere ich vor allem in Aktien an der NYSE und halte Krypto langfristig. Memecoins und Krypto liebe ich immer noch, und ich habe diese Seite gemacht, damit du die Lektionen lernst, ohne dafür so zu zahlen wie ich. Hier sind [meine 3 größten Fehler](/guide-my-mistakes).
 ## Warum es diese Seite gibt
 Ein kurzes Video kann dir nicht die Contract-Adresse, die Risiken und alle Schritte zeigen. Eine Seite schon. Ich schreibe für Leute, die neu sind und eine Erklärung ohne Hype wollen.
+
+## Wie ich die Coins für TikTok auswähle
+Ich nehme Coins, die gerade im Trend sind, und Coins mit einer großen Community dahinter, weil die Leute genau davon hören wollen. Beliebt heißt nicht sicher, deshalb prüfe ich jeden mit der [Rug-Pull-Checkliste](/guide-spot-a-rug-pull).
+
 ## Warum ich anonym bin
 Krypto zieht Betrüger und Schlimmeres an, deshalb halte ich meinen Namen heraus. Das heißt auch, dass du mir nicht einfach glauben solltest. Prüf alles selbst. Wie das geht, steht in den Anleitungen.
 ## So entsteht die Wochenliste

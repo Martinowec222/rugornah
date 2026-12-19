@@ -32,6 +32,7 @@ guide_buy: How to buy memecoins on Solana | From zero to your first swap, step b
 guide_wallets: Best wallets for memecoins | Phantom, Solflare, Backpack and hardware wallets compared.
 guide_exchanges: Best exchanges for beginners | Where to buy your first SOL, and how to check an exchange is legit.
 guide_ta: Technical analysis basics | How to read a chart without fooling yourself.
+guide_mistakes: My 3 biggest mistakes | Greed, burned liquidity and betting too much, so you don’t repeat them.
 tg_title: Get the list on Telegram
 tg_text: One message when the weekly list goes up, plus warnings when something looks like a scam.
 tg_button: Join the Telegram
@@ -432,6 +433,8 @@ The same coin can look great on a 5-minute chart and terrible on a daily one. Ch
 - **No history.** A coin that is three days old has almost no chart to read.
 - **News beats charts.** A celebrity post or an exchange listing moves the price more than any line you draw.
 For brand-new coins, the [rug pull checks](/guide-spot-a-rug-pull) matter much more than any chart.
+## How I use it
+I keep it simple. I draw support and resistance and look at the trend first. RSI is the indicator I use the most, to see when a move is getting stretched. I also use **anchored volume profiles**. That tool shows how much was traded at each price, counted from a point you choose, such as the day a coin launched or a big crash. The prices where lots of volume traded often act like support or resistance later.
 ## Try it yourself
 1. Open a chart | Use TradingView for bigger coins, or DEX Screener for brand-new coins on Solana.
 1. Pick the daily timeframe | Look at the last few weeks. Is the price mostly going up, down or sideways?
@@ -442,14 +445,43 @@ For brand-new coins, the [rug pull checks](/guide-spot-a-rug-pull) matter much m
 @more
 @telegram
 
+
+=== guide-my-mistakes
+title: My 3 biggest memecoin mistakes
+desc: The three memecoin mistakes that cost me the most money: being greedy, not checking burned liquidity and risking too much on one trade, and what to do instead.
+# My 3 biggest mistakes
+@lead I lost real money on memecoins before I learned these. None of them are clever. They are the boring mistakes almost everyone makes at the start.
+~ By [o0o0i0o0o](/about). Last checked December 2026.
+@ad
+## 1. Being greedy
+My biggest loss. A coin I held was rising, and I wanted it to rise even more, so I didn’t sell. Then it crashed and I lost everything I had put in. Memecoins can fall 80% or more in hours, and nobody rings a bell at the top.
+> **What to do instead:** decide before you buy at what price you take profit. When it gets there, sell at least part of it. Taking a profit early never hurts as much as watching it disappear.
+## 2. Not checking if the liquidity is burned
+Liquidity is the money in the trading pool. If it isn’t burned or locked, the creator can pull it out at any moment, and then nobody can sell. That’s a classic rug pull, and it takes seconds.
+> **What to do instead:** check the liquidity on RugCheck or DEX Screener before every buy. The [rug pull guide](/guide-spot-a-rug-pull) shows how in five minutes.
+## 3. Risking too much on one trade
+When you put a big part of your money into one coin, one bad day can wipe you out. It also makes you panic, and you start breaking your own rules.
+> **What to do instead:** only put in what you’re fine losing completely, and spread it over a few trades. Many traders risk only a small slice of their money on each trade.
+## The lesson
+Don’t be greedy, follow your strategy and be patient. It sounds boring. It’s also what kept me in the game.
+@more
+@telegram
+
 === about
 title: About
 desc: Who is behind {{name}}, why it is anonymous, how it makes money, and the only official TikTok and Telegram links.
 # About {{name}}
 @lead I’m o0o0i0o0o, an anonymous memecoin creator. I make TikToks about the coins everyone is talking about, and this site is where the details go.
 
+## My story
+A friend got me into memecoins, and I loved the wild west feeling straight away. My biggest loss came from greed. A coin I held kept rising, I wanted even more, so I didn’t sell. It crashed and I lost everything I had put in. That taught me three things: don’t be greedy, follow your strategy and be patient. These days I mostly invest in stocks on the NYSE and hold crypto long term. I still love memecoins and crypto in general, and I made this site so you can learn the lessons without paying for them like I did. My [3 biggest mistakes](/guide-my-mistakes) are written up here.
+
 ## Why this exists
 A short video can’t show you the contract address, the risks and the steps. A page can. I write for people who are new to this and want someone to explain it without the hype.
+
+
+## How I pick coins for TikTok
+I go for coins that are trending right now and coins with a big community behind them, because that’s what people want to hear about. Being popular doesn’t make a coin safe, so I check every one with the [rug pull checklist](/guide-spot-a-rug-pull).
 
 ## Why I’m anonymous
 Crypto attracts scammers and worse, so I keep my name out of it. That also means you shouldn’t take my word for anything. Check it yourself, and use the guides here to learn how.
