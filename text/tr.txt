@@ -219,6 +219,8 @@ Buna honeypot denir. Coin, almak çalışsın ama satmak çalışmasın diye yap
 - **[DEX Screener](https://dexscreener.com)** grafiği, likiditeyi, coin’in yaşını ve canlı işlemleri gösterir.
 - **[Solscan](https://solscan.io)**, coin’i çıkaranınki dahil Solana’daki her cüzdanı ve işlemi gösterir.
 - **[Bubblemaps](https://bubblemaps.io)**, büyük sahipler arasındaki bağlantıları çizer.
+- **TradingView** çizim araçları ve alarmlarla net fiyat grafikleri gösterir. Büyük coin’lerde en iyi sonucu verir. Yepyeni coin’ler için DEX Screener’ı kullan.
+@button tradingview | TradingView’i dene
 Temiz sonuç garanti değildir. Araçlar koddaki hileleri yakalar. Ekibin birazdan satacağını söyleyemezler.
 ## Baskı da tehlike işaretidir
 - “Şimdi al, yoksa kaçırırsın.” Gerçek olan yarın da orada olur.

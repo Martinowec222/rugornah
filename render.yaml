@@ -32,6 +32,9 @@ services:
       - type: redirect
         source: /go/trezor
         destination: https://example.com/REPLACE-trezor   # EDIT: your Trezor affiliate link
+      - type: redirect
+        source: /go/tradingview
+        destination: https://www.tradingview.com/pricing/?share_your_love=Martinowec
 
       # Clean addresses need no rules: the build writes about/index.html,
       # and Render shows it at /about.

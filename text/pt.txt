@@ -216,6 +216,8 @@ Marque conforme avança. As marcações não ficam salvas. Se não der para marc
 - **[DEX Screener](https://dexscreener.com)** mostra o gráfico, a liquidez, a idade e as negociações ao vivo.
 - **[Solscan](https://solscan.io)** mostra cada carteira e transação da Solana, inclusive as do criador.
 - **[Bubblemaps](https://bubblemaps.io)** desenha as ligações entre os grandes donos.
+- **TradingView** mostra gráficos de preço claros, com ferramentas de desenho e alertas. Funciona melhor para moedas maiores. Para as recém-lançadas, use o DEX Screener.
+@button tradingview | Testar o TradingView
 Uma análise limpa não é garantia. As ferramentas pegam truques no código. Elas não sabem dizer se a equipe está prestes a vender.
 ## Pressão também é sinal de alerta
 - “Compre agora ou vai ficar de fora.” O que é de verdade continua lá amanhã.

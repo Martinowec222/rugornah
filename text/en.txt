@@ -224,6 +224,8 @@ Tick them off as you go. Ticks aren’t saved. If you can’t tick one, treat it
 - **[DEX Screener](https://dexscreener.com)** shows the chart, liquidity, age and live trades.
 - **[Solscan](https://solscan.io)** shows every wallet and transaction on Solana, including the creator’s.
 - **[Bubblemaps](https://bubblemaps.io)** draws the links between big holders.
+- **TradingView** shows clear price charts with drawing tools and alerts. It works best for bigger coins. For brand-new ones, use DEX Screener.
+@button tradingview | Try TradingView
 A clean scan is not a guarantee. Tools catch tricks in the code. They can’t tell you that the team is about to sell.
 
 ## Pressure is a red flag too

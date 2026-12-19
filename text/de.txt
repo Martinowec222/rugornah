@@ -216,6 +216,8 @@ Hak sie nacheinander ab. Die Häkchen werden nicht gespeichert. Kannst du eins n
 - **[DEX Screener](https://dexscreener.com)** zeigt Chart, Liquidität, Alter und laufende Trades.
 - **[Solscan](https://solscan.io)** zeigt jede Wallet und jede Transaktion auf Solana, auch die des Erstellers.
 - **[Bubblemaps](https://bubblemaps.io)** zeichnet Verbindungen zwischen großen Haltern.
+- **TradingView** zeigt übersichtliche Kurscharts mit Zeichenwerkzeugen und Alarmen. Am besten für größere Coins. Für ganz neue nimm DEX Screener.
+@button tradingview | TradingView testen
 Ein sauberes Ergebnis ist keine Garantie. Die Werkzeuge finden Tricks im Code. Sie können dir nicht sagen, dass das Team gleich verkauft.
 ## Auch Druck ist ein Warnzeichen
 - „Kauf jetzt, sonst verpasst du es.“ Was echt ist, gibt es morgen auch noch.
