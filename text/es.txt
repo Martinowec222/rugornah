@@ -188,10 +188,10 @@ desc: Guías en lenguaje claro para comprar memecoins en Solana, detectar rug pu
 @telegram
 
 === guide-spot-a-rug-pull
-title: Cómo detectar un rug pull: 10 comprobaciones
-desc: Diez comprobaciones rápidas contra estafas con memecoins: liquidez, permisos de creación y congelación, grandes carteras, copias falsas y más.
+title: Rug pull en cripto: qué es y 10 comprobaciones para detectarlo
+desc: Qué es un rug pull, rug pulls duros y suaves, un caso famoso y diez comprobaciones rápidas para detectarlo antes de comprar una memecoin. En lenguaje claro.
 # Cómo detectar un rug pull
-@lead En un rug pull, quienes están detrás de una moneda se llevan el dinero y te dejan con algo que no vale nada. No podrás detectarlos todos, pero la mayoría muestra las mismas señales.
+@lead Un rug pull es una estafa cripto en la que los que están detrás de una moneda se llevan el dinero y te dejan con algo que no vale nada. El nombre viene de «tirar de la alfombra» bajo los pies de alguien. No puedes detectarlos todos, pero la mayoría tiene las mismas señales.
 ~ Por [o0o0i0o0o](/about). Última revisión: diciembre de 2026.
 @ad
 ## Los tres tipos más comunes
@@ -201,6 +201,10 @@ Las monedas se negocian contra un fondo de dinero real, como SOL. Si el equipo c
 El equipo y sus amigos tienen una parte grande, a menudo repartida entre muchas wallets para que parezca normal. Cuando ha comprado suficiente gente, lo venden todo de golpe.
 ### No puedes vender
 Esto se llama honeypot. La moneda está hecha para que comprar funcione y vender no. El gráfico se ve increíble, porque nadie puede vender.
+
+### Rug pulls duros y suaves
+Un **rug pull duro** está preparado desde el principio: código oculto, un fondo que el equipo puede vaciar o una moneda que no puedes vender. Un **rug pull suave** es más lento. El equipo simplemente vende sus monedas durante días o semanas, o deja de trabajar en el proyecto sin avisar. El código puede parecer limpio, por eso las comprobaciones de abajo también miran quién tiene las monedas.
+
 ## Las diez comprobaciones
 Márcalas según avances. Las marcas no se guardan. Si no puedes marcar una, tómalo como un aviso.
 [] **La dirección del contrato es la auténtica.** La sacaste de la web o la cuenta oficial del proyecto, no de un comentario ni de una búsqueda por nombre.
@@ -231,6 +235,18 @@ Que el análisis salga limpio no garantiza nada. Estas herramientas detectan tra
 1. Protege el resto | Si conectaste tu wallet a una web rara, crea una wallet totalmente nueva, con otra frase semilla, y pasa ahí todo lo demás.
 1. Guarda las pruebas y denuncia | Conserva la dirección del contrato, los enlaces a las transacciones y capturas de pantalla. Denúncialo a la policía o al servicio antifraude de tu país.
 Si alguien se ofrece a recuperar tus criptomonedas a cambio de un pago, da por hecho que es otra estafa. Las transacciones en blockchain no se pueden revertir.
+
+## Un caso famoso
+A finales de 2021, un token con el nombre de la serie Squid Game subió miles por ciento en pocos días, sobre todo por el hype. Luego los compradores descubrieron que no podían vender. Los desarrolladores se llevaron millones de dólares, el precio cayó casi a cero en minutos y su web y sus redes desaparecieron. Tenía casi todas las señales de alarma de esta página: un nombre de moda, ninguna forma de vender y un equipo que nadie podía comprobar.
+## Preguntas frecuentes sobre rug pulls
+### ¿Un rug pull es ilegal?
+A menudo, sí. En muchos países quedarse así con el dinero de los inversores puede considerarse fraude. Pero las leyes cambian según el país y a los equipos anónimos es difícil pillarlos. No soy abogado.
+### ¿Puedo recuperar mi dinero?
+Casi nunca. Las transacciones en blockchain no se pueden revertir. Denúncialo igualmente, porque la policía y los exchanges a veces congelan fondos robados. Ignora a cualquiera que te ofrezca recuperarlo a cambio de una comisión.
+### ¿Todas las memecoins son rug pulls?
+No. Pero la mayoría de las memecoins nuevas mueren en semanas, y muchas están hechas para fracasar. Por eso se comprueba antes de comprar, no después.
+### ¿Qué significa «rugged»?
+Es jerga para decir que has sido víctima de un rug pull, como en «me hicieron rug».
 @more
 @telegram
 

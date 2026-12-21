@@ -188,10 +188,10 @@ desc: Guias em linguagem simples para comprar memecoins na Solana, identificar r
 @telegram
 
 === guide-spot-a-rug-pull
-title: Como identificar um rug pull: 10 verificações
-desc: Dez verificações rápidas contra golpes com memecoins: liquidez, permissões de emissão e congelamento, grandes carteiras, cópias falsas e mais.
+title: Rug pull em cripto: o que é e 10 verificações para identificar
+desc: O que é um rug pull, rug pulls duros e suaves, um caso famoso e dez verificações rápidas para identificar um antes de comprar uma memecoin. Em linguagem simples.
 # Como identificar um rug pull
-@lead No rug pull, quem está por trás da moeda leva o dinheiro e deixa você com algo que não vale nada. Não dá para identificar todos, mas a maioria mostra os mesmos sinais.
+@lead Rug pull é um golpe cripto em que os responsáveis por uma moeda pegam o dinheiro e deixam você com algo sem valor. O nome vem de «puxar o tapete» de alguém. Não dá para identificar todos, mas a maioria tem os mesmos sinais.
 ~ Por [o0o0i0o0o](/about). Última verificação: dezembro de 2026.
 @ad
 ## Os três tipos mais comuns
@@ -201,6 +201,10 @@ As moedas são negociadas contra um fundo de dinheiro de verdade, como SOL. Se a
 A equipe e os amigos têm uma fatia grande, muitas vezes espalhada em várias carteiras para parecer normal. Quando bastante gente já comprou, eles vendem tudo de uma vez.
 ### Você não consegue vender
 Isso se chama honeypot. A moeda é feita para que comprar funcione e vender não. O gráfico parece incrível, porque ninguém consegue vender.
+
+### Rug pulls duros e suaves
+Um **rug pull duro** é armado desde o início: código escondido, um fundo que a equipe consegue esvaziar ou uma moeda que você não consegue vender. Um **rug pull suave** é mais lento. A equipe simplesmente vende suas moedas ao longo de dias ou semanas, ou para de trabalhar no projeto sem avisar. O código pode parecer limpo, por isso as verificações abaixo também olham quem tem as moedas.
+
 ## As dez verificações
 Marque conforme avança. As marcações não ficam salvas. Se não der para marcar alguma, trate como um alerta.
 [] **O endereço do contrato é o verdadeiro.** Você pegou no site ou na conta oficial do projeto, não em um comentário nem em uma busca pelo nome.
@@ -231,6 +235,18 @@ Uma análise limpa não é garantia. As ferramentas pegam truques no código. El
 1. Proteja o resto | Se você conectou a carteira a um site estranho, crie uma carteira nova, com outra frase de recuperação, e passe todo o resto para lá.
 1. Guarde as provas e denuncie | Salve o endereço do contrato, os links das transações e prints. Registre um boletim de ocorrência.
 Se alguém se oferecer para recuperar suas criptomoedas em troca de uma taxa, parta do princípio de que é outro golpe. Transações em blockchain não podem ser desfeitas.
+
+## Um caso famoso
+No fim de 2021, um token com o nome da série Round 6 (Squid Game) subiu milhares por cento em poucos dias, quase só por hype. Depois os compradores descobriram que não conseguiam vender. Os desenvolvedores sacaram milhões de dólares, o preço caiu para quase zero em minutos e o site e as redes deles sumiram. Tinha quase todos os sinais de alerta desta página: nome da moda, nenhuma forma de vender e uma equipe que ninguém conseguia verificar.
+## Perguntas frequentes sobre rug pull
+### Rug pull é crime?
+Muitas vezes, sim. Em muitos países, ficar com o dinheiro de investidores desse jeito pode ser considerado fraude. Mas as leis mudam de país para país, e equipes anônimas são difíceis de pegar. Não sou advogado.
+### Consigo meu dinheiro de volta?
+Raramente. Transações em blockchain não podem ser revertidas. Denuncie mesmo assim, porque a polícia e as corretoras às vezes congelam fundos roubados. Ignore quem oferecer recuperar o dinheiro cobrando uma taxa.
+### Toda memecoin é rug pull?
+Não. Mas a maioria das memecoins novas morre em semanas, e muitas são feitas para dar errado. Por isso você confere antes de comprar, não depois.
+### O que quer dizer «rugged»?
+É gíria para quem foi vítima de um rug pull, como em «levei rug».
 @more
 @telegram
 

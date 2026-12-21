@@ -442,6 +442,11 @@ def main():
     off = sorted(set(re.findall(r'source: /go/(\S+)', _ry)) - LIVE_GO)
     if off: notes.append('affiliate buttons hidden until their link is added in render.yaml: ' + ', '.join(off))
     for n in dict.fromkeys(notes): print('note:', n)
+    import glob as _g
+    for _f in _g.glob('public/**/guide-spot-a-rug-pull/index.html', recursive=True):
+        _t = open(_f, encoding='utf-8').read().lower()
+        for _w in ('100x', 'airdrop', 'giveaway', 'presale'):
+            if _w in _t: print(f'WARNING: "{_w}" in {_f} (keeps the rug pull guide out of some searches)')
     print(f'Done: {len(slugs) * len(LANGS)} pages in {len(LANGS)} languages.')
 
 if __name__ == '__main__':

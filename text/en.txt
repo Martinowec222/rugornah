@@ -190,10 +190,10 @@ desc: Plain-English guides to buying memecoins on Solana, spotting rug pulls, an
 @telegram
 
 === guide-spot-a-rug-pull
-title: How to spot a rug pull: 10 checks
-desc: Ten quick checks for memecoin scams: liquidity, mint and freeze authority, top holders, fake copies and more, in plain English.
+title: Rug pull in crypto: what it is and 10 checks to spot one
+desc: What a rug pull is, hard vs soft rug pulls, a famous example, and ten quick checks to spot one before you buy a memecoin. In plain English.
 # How to spot a rug pull
-@lead A rug pull is when the people behind a coin take the money and leave you holding something worthless. You can’t spot every one, but most share the same signs.
+@lead A rug pull is a crypto scam where the people behind a coin take the money and leave you holding something worthless. The name comes from pulling the rug out from under someone. You can’t spot every one, but most share the same signs.
 ~ By [o0o0i0o0o](/about). Last checked December 2026.
 @ad
 
@@ -207,6 +207,10 @@ The team and their friends hold a big share, often spread over many wallets so i
 
 ### You can’t sell at all
 This is called a honeypot. The coin is built so that buying works and selling doesn’t. The chart looks amazing, because nobody is able to sell.
+
+
+### Hard and soft rug pulls
+A **hard rug pull** is built in from the start: hidden code, a pool the team can drain, or a coin you can’t sell. A **soft rug pull** is slower. The team simply sells its coins over days or weeks, or quietly stops working on the project. The code can look clean, which is why the checks below also look at who holds the coins.
 
 ## The ten checks
 Tick them off as you go. Ticks aren’t saved. If you can’t tick one, treat it as a warning.
@@ -241,6 +245,18 @@ A clean scan is not a guarantee. Tools catch tricks in the code. They can’t te
 1. Protect the rest | If you connected your wallet to a strange site, make a brand-new wallet with a new seed phrase and move everything else there.
 1. Save the evidence and report it | Keep the contract address, transaction links and screenshots. Report it to your local police or fraud reporting service.
 If someone offers to get your crypto back for a fee, assume it is a second scam. Blockchain transactions can’t be reversed.
+
+## A famous example
+In late 2021, a token named after the show Squid Game shot up thousands of percent in a few days, mostly on hype. Buyers then found out they couldn’t sell. The developers cashed out millions of dollars, the price fell to almost zero in minutes, and their website and social accounts disappeared. It had almost every red flag on this page: a hot name, no way to sell and a team nobody could check.
+## Rug pull FAQ
+### Is a rug pull illegal?
+Often, yes. In many countries taking investors’ money this way can count as fraud. The rules differ by country, though, and anonymous teams are hard to catch. I’m not a lawyer.
+### Can I get my money back?
+Rarely. Blockchain transactions can’t be reversed. Report it anyway, because police and exchanges sometimes freeze stolen funds. Ignore anyone who offers to recover it for a fee.
+### Is every memecoin a rug pull?
+No. But most new memecoins die within weeks, and a lot of them are built to fail. That’s why you check before you buy, not after.
+### What does “rugged” mean?
+It’s slang for being the victim of a rug pull, as in “I got rugged”.
 @more
 @telegram
 

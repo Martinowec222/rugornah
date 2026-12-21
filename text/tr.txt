@@ -191,10 +191,10 @@ desc: Solana’da memecoin almak, rug pull’u fark etmek, cüzdan ve borsa seç
 @telegram
 
 === guide-spot-a-rug-pull
-title: Rug pull nasıl anlaşılır? 10 kontrol
-desc: Memecoin dolandırıcılığına karşı on hızlı kontrol: likidite, mint ve freeze yetkisi, büyük cüzdanlar, sahte kopyalar ve fazlası.
+title: Kriptoda rug pull nedir? Anlamak için 10 kontrol
+desc: Rug pull nedir, sert ve yumuşak rug pull farkı, ünlü bir örnek ve bir memecoin almadan önce rug pull’u fark etmek için on hızlı kontrol. Sade bir dille.
 # Rug pull nasıl anlaşılır?
-@lead Rug pull’da coin’in arkasındakiler parayı alıp gider, sana değersiz bir şey kalır. Hepsini yakalayamazsın ama çoğu aynı işaretleri verir.
+@lead Rug pull, bir coin’in arkasındakilerin parayı alıp seni değersiz bir şeyle bıraktığı bir kripto dolandırıcılığıdır. Adı, birinin ayağının altından «halıyı çekmek» deyiminden gelir. Hepsini yakalayamazsın, ama çoğunun işaretleri aynıdır.
 ~ Yazan: [o0o0i0o0o](/about). Son kontrol: Aralık 2026.
 @ad
 ## En sık görülen üç tür
@@ -204,6 +204,10 @@ Coin’ler, SOL gibi gerçek paranın durduğu bir havuza karşı alınıp satı
 Ekip ve arkadaşları büyük bir pay tutar, normal görünsün diye bunu çoğu zaman birçok cüzdana böler. Yeterince kişi alınca hepsini bir anda satarlar.
 ### Hiç satamazsın
 Buna honeypot denir. Coin, almak çalışsın ama satmak çalışmasın diye yapılmıştır. Grafik harika görünür, çünkü kimse satamıyordur.
+
+### Sert ve yumuşak rug pull
+**Sert rug pull** baştan kurulur: gizli kod, ekibin boşaltabileceği bir havuz ya da satamadığın bir coin. **Yumuşak rug pull** daha yavaştır. Ekip coin’lerini günler ya da haftalar içinde satar veya projeyi sessizce bırakır. Kod temiz görünebilir; bu yüzden aşağıdaki kontroller coin’leri kimin tuttuğuna da bakar.
+
 ## On kontrol
 İlerledikçe işaretle. İşaretler kaydedilmez. Birini işaretleyemiyorsan bunu uyarı say.
 [] **Sözleşme adresi gerçek olan.** Adresi projenin resmî sitesinden veya hesabından aldın, bir yorumdan ya da isim aramasından değil.
@@ -234,6 +238,18 @@ Temiz sonuç garanti değildir. Araçlar koddaki hileleri yakalar. Ekibin birazd
 1. Geri kalanı koru | Cüzdanını şüpheli bir siteye bağladıysan yeni kurtarma ifadesiyle yepyeni bir cüzdan aç ve kalan her şeyi oraya taşı.
 1. Kanıtları sakla ve şikâyet et | Sözleşme adresini, işlem bağlantılarını ve ekran görüntülerini sakla. Polise veya savcılığa başvur.
 Biri ücret karşılığında kriptonu geri getirmeyi teklif ederse bunu da dolandırıcılık say. Blokzincir işlemleri geri alınamaz.
+
+## Ünlü bir örnek
+2021’in sonlarında Squid Game dizisinin adını taşıyan bir token, çoğunlukla hype sayesinde birkaç günde binlerce yüzde yükseldi. Sonra alıcılar satamadıklarını fark etti. Geliştiriciler milyonlarca doları çekti, fiyat dakikalar içinde neredeyse sıfıra düştü ve web siteleriyle sosyal medya hesapları ortadan kayboldu. Bu sayfadaki uyarı işaretlerinin neredeyse hepsi vardı: popüler bir isim, satmanın imkânsız olması ve kimsenin kontrol edemediği bir ekip.
+## Rug pull hakkında sık sorulanlar
+### Rug pull yasa dışı mı?
+Çoğu zaman evet. Birçok ülkede yatırımcıların parasını bu şekilde almak dolandırıcılık sayılabilir. Ama kurallar ülkeye göre değişir ve anonim ekipleri yakalamak zordur. Ben avukat değilim.
+### Paramı geri alabilir miyim?
+Nadiren. Blokzincir işlemleri geri alınamaz. Yine de şikâyet et, çünkü polis ve borsalar bazen çalınan fonları dondurur. Parayı ücret karşılığında geri getirmeyi teklif eden herkesi görmezden gel.
+### Her memecoin rug pull mu?
+Hayır. Ama yeni memecoin’lerin çoğu birkaç hafta içinde ölür ve birçoğu batmak için yapılır. Bu yüzden kontrolü almadan önce yaparsın, sonra değil.
+### «Rugged» ne demek?
+Rug pull kurbanı olmak için kullanılan argo bir ifade; «rug yedim» gibi.
 @more
 @telegram
 

@@ -188,10 +188,10 @@ desc: Einfache Anleitungen: Memecoins auf Solana kaufen, Rug Pulls erkennen und 
 @telegram
 
 === guide-spot-a-rug-pull
-title: Rug Pull erkennen: 10 Prüfungen
-desc: Zehn schnelle Prüfungen gegen Memecoin-Betrug: Liquidität, Mint- und Freeze-Rechte, große Wallets, Fälschungen und mehr.
+title: Rug Pull bei Krypto: was es ist und 10 Checks, um ihn zu erkennen
+desc: Was ein Rug Pull ist, harte und weiche Rug Pulls, ein berühmtes Beispiel und zehn schnelle Checks, um einen vor dem Memecoin-Kauf zu erkennen. Einfach erklärt.
 # So erkennst du einen Rug Pull
-@lead Bei einem Rug Pull nehmen die Leute hinter einem Coin das Geld und lassen dich mit etwas Wertlosem sitzen. Alle wirst du nicht erkennen, aber die meisten haben dieselben Anzeichen.
+@lead Ein Rug Pull ist ein Krypto-Betrug, bei dem die Leute hinter einem Coin das Geld nehmen und dich mit etwas Wertlosem sitzen lassen. Der Name kommt davon, jemandem den Teppich unter den Füßen wegzuziehen. Du erkennst nicht jeden, aber die meisten haben dieselben Anzeichen.
 ~ Von [o0o0i0o0o](/about). Zuletzt geprüft: Dezember 2026.
 @ad
 ## Die drei häufigsten Arten
@@ -201,6 +201,10 @@ Coins werden gegen einen Topf mit echtem Geld gehandelt, zum Beispiel SOL. Wenn 
 Das Team und seine Freunde halten einen großen Anteil, oft auf viele Wallets verteilt, damit es normal aussieht. Wenn genug Leute gekauft haben, werfen sie alles gleichzeitig auf den Markt.
 ### Du kannst gar nicht verkaufen
 Das nennt man Honeypot. Der Coin ist so gebaut, dass Kaufen funktioniert und Verkaufen nicht. Der Chart sieht großartig aus, weil niemand verkaufen kann.
+
+### Harte und weiche Rug Pulls
+Ein **harter Rug Pull** ist von Anfang an eingebaut: versteckter Code, ein Pool, den das Team leeren kann, oder ein Coin, den du nicht verkaufen kannst. Ein **weicher Rug Pull** läuft langsamer. Das Team verkauft seine Coins einfach über Tage oder Wochen oder arbeitet still nicht mehr am Projekt. Der Code kann sauber aussehen, deshalb schauen die Checks unten auch darauf, wer die Coins hält.
+
 ## Die zehn Prüfungen
 Hak sie nacheinander ab. Die Häkchen werden nicht gespeichert. Kannst du eins nicht setzen, nimm das als Warnung.
 [] **Die Contract-Adresse ist die echte.** Du hast sie von der offiziellen Seite oder dem offiziellen Account, nicht aus einem Kommentar oder der Namenssuche.
@@ -231,6 +235,18 @@ Ein sauberes Ergebnis ist keine Garantie. Die Werkzeuge finden Tricks im Code. S
 1. Schütz den Rest | Hast du deine Wallet mit einer dubiosen Seite verbunden, leg eine ganz neue Wallet mit neuer Seed-Phrase an und schick alles andere dorthin.
 1. Sichere Beweise und erstatte Anzeige | Heb die Contract-Adresse, Links zu den Transaktionen und Screenshots auf. Melde den Fall bei der Polizei.
 Bietet dir jemand an, deine Coins gegen eine Gebühr zurückzuholen, geh von einem weiteren Betrug aus. Blockchain-Transaktionen lassen sich nicht rückgängig machen.
+
+## Ein berühmtes Beispiel
+Ende 2021 stieg ein Token, der nach der Serie Squid Game benannt war, innerhalb weniger Tage um tausende Prozent, fast nur wegen des Hypes. Dann merkten die Käufer, dass sie nicht verkaufen konnten. Die Entwickler kassierten Millionen Dollar, der Kurs fiel in Minuten fast auf null, und Website und Social-Media-Konten verschwanden. Es hatte fast jedes Warnsignal auf dieser Seite: einen angesagten Namen, keine Möglichkeit zu verkaufen und ein Team, das niemand prüfen konnte.
+## Rug Pull: häufige Fragen
+### Ist ein Rug Pull illegal?
+Oft ja. In vielen Ländern kann es als Betrug gelten, Anlegern auf diese Weise das Geld abzunehmen. Die Regeln sind aber je nach Land anders, und anonyme Teams sind schwer zu fassen. Ich bin kein Anwalt.
+### Bekomme ich mein Geld zurück?
+Selten. Blockchain-Transaktionen lassen sich nicht rückgängig machen. Zeig es trotzdem an, denn Polizei und Börsen frieren manchmal gestohlene Gelder ein. Ignorier alle, die anbieten, es gegen eine Gebühr zurückzuholen.
+### Ist jeder Memecoin ein Rug Pull?
+Nein. Aber die meisten neuen Memecoins sterben innerhalb von Wochen, und viele sind dafür gebaut, zu scheitern. Deshalb prüfst du vor dem Kauf, nicht danach.
+### Was heißt „rugged“?
+Slang dafür, Opfer eines Rug Pulls geworden zu sein, wie in „ich wurde gerugged“.
 @more
 @telegram
 
