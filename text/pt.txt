@@ -285,9 +285,9 @@ Decida quando vai vender antes de comprar. Uma regra simples é tirar o que voc�
 @telegram
 
 === guide-best-wallets
-title: Melhores carteiras de Solana para memecoins
-desc: Phantom, Solflare, Backpack e Ledger comparadas para quem está começando com memecoins, e como proteger sua frase de recuperação.
-# Melhores carteiras para memecoins
+title: Melhores carteiras Solana: Phantom vs Solflare vs Backpack
+desc: As melhores carteiras Solana para memecoins comparadas: Phantom, Solflare, Backpack e carteiras físicas. Taxas, prós e contras, e as melhores alternativas à Phantom.
+# Melhores carteiras Solana para memecoins
 @lead Uma carteira guarda as chaves das suas moedas. Com as desta página, só você controla essas chaves. Ninguém pode congelar seu dinheiro, e ninguém pode resgatá-lo também.
 ~ Por [o0o0i0o0o](/about). Última verificação: dezembro de 2026.
 @ad
@@ -328,6 +328,13 @@ O outro grande nome das carteiras físicas. O software é de código aberto, ent
 = App | Trezor Suite, grátis, e dá para fazer staking de SOL nele
 @button trezor | Ver os aparelhos Trezor
 ~ Taxas verificadas em dezembro de 2026. Elas mudam, então olhe a tela de troca antes de confirmar.
+
+## Melhores alternativas à Phantom
+A Phantom é boa, mas há dois bons motivos para olhar outras: a taxa de swap e querer algo feito só para a Solana.
+- **Backpack** é a escolha se as taxas te incomodam. Ela não cobra taxa de carteira nos swaps.
+- **Solflare** é a escolha se você só usa Solana. Tem boas ferramentas de staking e funciona bem com Ledger e Trezor.
+Trocar é fácil. Instale a nova carteira pelo site oficial e importe sua frase-semente, e as mesmas moedas aparecem. Suas moedas ficam na blockchain, não dentro do app.
+
 ## Configure com segurança
 1. Digite o endereço você mesmo | Anúncios de carteiras falsas são comuns nas buscas. Confira como o site está escrito e o nome do desenvolvedor do app.
 1. Escreva a frase de recuperação em papel, duas vezes | Guarde as duas cópias em lugares diferentes. Se o celular quebrar, essas palavras são o único jeito de voltar.
@@ -335,6 +342,16 @@ O outro grande nome das carteiras físicas. O software é de código aberto, ent
 1. Leia antes de aprovar | A carteira mostra o que vai sair da sua conta. Se aparecer mais do que você esperava, ou um aviso, recuse.
 ## A única regra
 Nunca compartilhe sua frase de recuperação. Nem com o suporte, nem com um site, nem com um amigo, nem comigo. Quem pede está roubando você.
+
+## Perguntas frequentes sobre carteiras Solana
+### Qual é a melhor carteira Solana?
+Para a primeira carteira, a Phantom, porque é a mais fácil e quase todo app da Solana aceita. Se você faz muitos swaps, a Backpack economiza taxas. Para valores maiores, use qualquer uma junto com uma carteira física.
+### A Phantom é segura?
+O app em si tem um bom histórico. A maioria de quem perde moedas na Phantom perde por sites falsos, apps falsos ou por compartilhar a frase-semente, não por uma falha da carteira.
+### Preciso de uma carteira física?
+Não para valores pequenos. Quando você tiver mais do que aceitaria perder, uma Ledger ou Trezor vale a pena, porque toda transação precisa ser confirmada no aparelho.
+### Posso usar a mesma carteira em dois apps?
+Sim. Importar sua frase-semente em outro app dá a ele controle total das mesmas moedas. Por isso você só digita ela em apps oficiais.
 @more
 @telegram
 

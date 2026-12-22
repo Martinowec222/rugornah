@@ -285,9 +285,9 @@ Decide cuándo venderás antes de comprar. Una regla sencilla es sacar lo que pu
 @telegram
 
 === guide-best-wallets
-title: Las mejores wallets de Solana para memecoins
-desc: Comparativa de Phantom, Solflare, Backpack y Ledger para quien empieza con memecoins, y cómo proteger tu frase semilla y tu wallet.
-# Las mejores wallets para memecoins
+title: Las mejores wallets de Solana: Phantom vs Solflare vs Backpack
+desc: Las mejores wallets de Solana para memecoins comparadas: Phantom, Solflare, Backpack y wallets físicas. Comisiones, pros y contras, y las mejores alternativas a Phantom.
+# Las mejores wallets de Solana para memecoins
 @lead Una wallet guarda las claves de tus monedas. Con las de esta página, esas claves solo las controlas tú. Nadie puede congelar tu dinero, y nadie puede rescatarlo tampoco.
 ~ Por [o0o0i0o0o](/about). Última revisión: diciembre de 2026.
 @ad
@@ -328,6 +328,13 @@ El otro gran nombre de las wallets físicas. Su software es de código abierto, 
 = App | Trezor Suite, gratis, y puedes hacer staking de SOL en ella
 @button trezor | Ver los Trezor
 ~ Comisiones revisadas en diciembre de 2026. Cambian, así que mira la pantalla de intercambio antes de confirmar.
+
+## Las mejores alternativas a Phantom
+Phantom está bien, pero hay dos buenos motivos para mirar otras: su comisión por swap y querer algo hecho solo para Solana.
+- **Backpack** es la opción si te molestan las comisiones. No cobra comisión de wallet en los swaps.
+- **Solflare** es la opción si solo usas Solana. Tiene buenas herramientas de staking y funciona bien con Ledger y Trezor.
+Cambiar es fácil. Instala la nueva wallet desde su web oficial e importa tu frase semilla, y verás las mismas monedas. Tus monedas viven en la blockchain, no dentro de la app.
+
 ## Configúrala de forma segura
 1. Escribe tú la dirección | En los buscadores abundan los anuncios de wallets falsas. Revisa cómo está escrita la web y el nombre del desarrollador de la app.
 1. Escribe la frase semilla en papel, dos veces | Guarda las dos copias en sitios distintos. Si tu móvil se rompe, esas palabras son la única forma de volver a entrar.
@@ -335,6 +342,16 @@ El otro gran nombre de las wallets físicas. Su software es de código abierto, 
 1. Lee antes de aprobar | Tu wallet muestra lo que va a salir de tu cuenta. Si ves más de lo que esperabas, o una advertencia, pulsa rechazar.
 ## La regla de oro
 No compartas nunca tu frase semilla. Ni con soporte, ni con una web, ni con un amigo, ni conmigo. Quien te la pide te está robando.
+
+## Preguntas frecuentes sobre wallets de Solana
+### ¿Cuál es la mejor wallet de Solana?
+Para empezar, Phantom, porque es la más fácil y casi todas las apps de Solana la admiten. Si haces muchos swaps, Backpack te ahorra comisiones. Para cantidades grandes, combina cualquiera con una wallet física.
+### ¿Es segura Phantom?
+La app en sí tiene buen historial. La mayoría de quienes pierden monedas en Phantom las pierden por webs falsas, apps falsas o por compartir la frase semilla, no por un fallo de la wallet.
+### ¿Necesito una wallet física?
+No para cantidades pequeñas. Cuando tengas más de lo que te daría igual perder, una Ledger o una Trezor vale la pena, porque cada transacción hay que confirmarla en el dispositivo.
+### ¿Puedo usar la misma wallet en dos apps?
+Sí. Al importar tu frase semilla en otra app, esa app controla por completo las mismas monedas. Por eso solo debes escribirla en apps oficiales.
 @more
 @telegram
 
