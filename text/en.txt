@@ -96,6 +96,53 @@ g_score: {n} of {t} right
 g_end: Want all ten checks?
 g_learn: Open the guide
 g_again: Play again
+nav_checker: Rug checker
+ck_label: Solana token address
+ck_ph: Paste the token address
+ck_go: Check it
+ck_hint: Solana tokens only. Paste the contract address (also called mint), not the name or ticker.
+ck_nojs: The checker needs JavaScript. You can also paste the address straight into RugCheck or DEX Screener.
+ck_bad: That doesn’t look like a Solana token address. It should be 32 to 44 letters and numbers.
+ck_wait: Checking…
+ck_fail: Couldn’t get the data right now. Try again in a minute, or open the token on RugCheck or DEX Screener below.
+ck_none: No trading data found for this address. Check that you copied the whole thing. Very new tokens can take a few minutes to show up.
+ck_part: {s} didn’t answer, so some checks are missing.
+ck_sum: {r} · {y}
+ck_rf: red flag|red flags
+ck_wn: warning|warnings
+ck_sum0: No red flags found
+ck_disc: This only looks for warning signs. No red flags doesn’t make a coin safe, and it isn’t advice to buy or sell.
+ck_rugged: RugCheck has marked this token as rugged.
+ck_red: Red flag
+ck_yellow: Warning
+ck_green: OK
+ck_grey: No data
+ck_t_mint: Minting
+ck_t_freeze: Freezing
+ck_t_lp: Locked liquidity
+ck_t_top: Top 10 wallets
+ck_t_liq: Liquidity
+ck_t_age: Age
+ck_t_trade: Trading, last 24 h
+ck_t_meta: Name and logo
+ck_mint_off: Switched off. Nobody can create more of this token.
+ck_mint_on: Still on. Someone can create more tokens and water yours down.
+ck_freeze_off: Switched off. Nobody can freeze your tokens.
+ck_freeze_on: Still on. Someone can freeze wallets so they can’t sell.
+ck_lp: {n} of the pool money is locked or burned.
+ck_top: They hold {n} of all tokens, not counting trading pools.
+ck_liq: {n} in trading pools.
+ck_age: First pool opened on {d}.
+ck_age_new: First pool opened less than a day ago. Most rugs happen early.
+ck_age_week: First pool opened on {d}, less than a week ago.
+ck_trade: {b} buys, {s} sells, {v} traded.
+ck_trade_nosell: {b} buys but no sells. People may not be able to sell.
+ck_trade_dead: Hardly anyone is trading it.
+ck_meta_mut: The creator can still change them.
+ck_meta_fix: Locked. They can’t be changed.
+ck_more: RugCheck also flags (in English)
+ck_links: Look closer
+ck_src: Data from RugCheck and DEX Screener, fetched {t}.
 
 === game
 rug | The team can still create new coins. | They can print millions and crush the price. Make sure the mint authority is off.
@@ -189,6 +236,26 @@ desc: Plain-English guides to buying memecoins on Solana, spotting rug pulls, an
 = Seed phrase | The 12 or 24 words that control your wallet. Anyone who has them has your money.
 @telegram
 
+=== rug-pull-checker
+title: Rug pull checker for Solana tokens
+desc: Free rug pull checker: paste a Solana token address and see the red flags in seconds. Mint and freeze rights, locked liquidity, top holders, age and trading.
+# Rug pull checker
+@lead Paste a Solana token address and see its red flags in seconds. Free, no sign-up.
+@checker
+## What each check means
+= Minting | If the mint right is still on, someone can print new tokens at any time and dump them on you.
+= Freezing | If the freeze right is still on, someone can lock your tokens so you can’t sell.
+= Locked liquidity | The money in the trading pool. If it isn’t locked or burned, the team can pull it out and the price goes to zero.
+= Top 10 wallets | If a few wallets hold most of the supply, one sale from them can crash the price.
+= Liquidity | Low liquidity means even a small sale moves the price a lot.
+= Age | Most rugs happen in the first hours or days.
+= Trading | Lots of buys and no sells can mean people aren’t able to sell (a honeypot).
+= Name and logo | If they can still be changed, the token can later pretend to be something else.
+> **This can’t catch everything.** A token can pass every check and still go to zero, for example if the team simply sells. Use it as a first look, then read the [rug pull guide](/guide-spot-a-rug-pull).
+~ When you press the button, your browser sends the address to RugCheck and DEX Screener to fetch the data. Nothing is stored on this site. More in the [privacy policy](/privacy).
+@guides-short
+@telegram
+
 === guide-spot-a-rug-pull
 title: Rug pull in crypto: what it is and 10 checks to spot one
 desc: What a rug pull is, hard vs soft rug pulls, a famous example, and ten quick checks to spot one before you buy a memecoin. In plain English.
@@ -196,6 +263,7 @@ desc: What a rug pull is, hard vs soft rug pulls, a famous example, and ten quic
 @lead A rug pull is a crypto scam where the people behind a coin take the money and leave you holding something worthless. The name comes from pulling the rug out from under someone. You can’t spot every one, but most share the same signs.
 ~ By [o0o0i0o0o](/about). Last checked December 2026.
 @ad
+> **Short on time?** Paste the token address into the [rug pull checker](/rug-pull-checker) for a quick first look.
 
 ## The three common types
 
@@ -581,6 +649,7 @@ If you message me on Telegram, I see whatever you send and your Telegram name.
 - **TikTok videos.** Some coin pages show a TikTok player. When it loads, TikTok receives your IP address and may set cookies under its own privacy policy.
 - **Affiliate links.** When you click one, the company you land on may use cookies to record that you came from here.
 - **Ads.** Ads here are plain images and links. Once you click, the advertiser’s own policy applies.
+- **Rug pull checker.** When you press Check it, your browser sends the token address straight to RugCheck and DEX Screener to fetch the data, so they receive your IP address under their own privacy policies. This site doesn’t store the address.
 
 ## How long data is kept
 Server logs are kept for as long as Render keeps them. I delete Telegram conversations about ads {{keep_months}} months after the campaign ends.

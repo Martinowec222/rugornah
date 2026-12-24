@@ -97,6 +97,53 @@ g_score: {t} soruda {n} doğru
 g_end: On kontrolün hepsini ister misin?
 g_learn: Rehberi aç
 g_again: Tekrar oyna
+nav_checker: Rug kontrolü
+ck_label: Solana token adresi
+ck_ph: Token adresini yapıştır
+ck_go: Kontrol et
+ck_hint: Sadece Solana token’ları. Adını ya da ticker’ını değil, kontrat adresini (mint de denir) yapıştır.
+ck_nojs: Kontrol aracı JavaScript gerektirir. Adresi doğrudan RugCheck veya DEX Screener’a da yapıştırabilirsin.
+ck_bad: Bu bir Solana token adresine benzemiyor. 32 ile 44 arasında harf ve rakamdan oluşmalı.
+ck_wait: Kontrol ediliyor…
+ck_fail: Veriler şu an alınamadı. Bir dakika sonra tekrar dene ya da token’ı aşağıdan RugCheck veya DEX Screener’da aç.
+ck_none: Bu adres için işlem verisi bulunamadı. Adresin tamamını kopyaladığından emin ol. Çok yeni token’ların görünmesi birkaç dakika sürebilir.
+ck_part: {s} yanıt vermedi, bu yüzden bazı kontroller eksik.
+ck_sum: {r} · {y}
+ck_rf: kırmızı bayrak|kırmızı bayrak
+ck_wn: uyarı|uyarı
+ck_sum0: Kırmızı bayrak bulunamadı
+ck_disc: Bu sadece uyarı işaretlerine bakar. Kırmızı bayrak olmaması bir coin’i güvenli yapmaz ve bu bir alım ya da satım tavsiyesi değildir.
+ck_rugged: RugCheck bu token’ı rug olarak işaretledi.
+ck_red: Kırmızı bayrak
+ck_yellow: Uyarı
+ck_green: Tamam
+ck_grey: Veri yok
+ck_t_mint: Basma yetkisi
+ck_t_freeze: Dondurma yetkisi
+ck_t_lp: Kilitli likidite
+ck_t_top: İlk 10 cüzdan
+ck_t_liq: Likidite
+ck_t_age: Yaş
+ck_t_trade: İşlemler, son 24 saat
+ck_t_meta: İsim ve logo
+ck_mint_off: Kapalı. Kimse yeni token basamaz.
+ck_mint_on: Hâlâ açık. Biri yeni token basıp seninkilerin değerini düşürebilir.
+ck_freeze_off: Kapalı. Kimse token’larını donduramaz.
+ck_freeze_on: Hâlâ açık. Biri cüzdanları dondurup satışı engelleyebilir.
+ck_lp: Havuzdaki paranın {n} kadarı kilitli ya da yakılmış.
+ck_top: İşlem havuzları hariç tüm token’ların {n} kadarını tutuyorlar.
+ck_liq: İşlem havuzlarında {n}.
+ck_age: İlk havuz {d} tarihinde açıldı.
+ck_age_new: İlk havuz bir günden kısa süre önce açıldı. Rug’ların çoğu ilk günlerde olur.
+ck_age_week: İlk havuz {d} tarihinde, bir haftadan kısa süre önce açıldı.
+ck_trade: {b} alım, {s} satım, {v} hacim.
+ck_trade_nosell: {b} alım var ama hiç satım yok. İnsanlar satamıyor olabilir.
+ck_trade_dead: Neredeyse kimse işlem yapmıyor.
+ck_meta_mut: Yaratıcısı hâlâ değiştirebilir.
+ck_meta_fix: Kilitli. Değiştirilemez.
+ck_more: RugCheck ayrıca bunları işaretliyor (İngilizce)
+ck_links: Daha yakından bak
+ck_src: Veriler RugCheck ve DEX Screener’dan, {t} alındı.
 
 === game
 rug | Ekip hâlâ yeni coin üretebiliyor. | Milyonlarca coin üretip fiyatı çökertebilir. “Mint” yetkisinin kapalı olduğunu kontrol et.
@@ -190,6 +237,26 @@ desc: Solana’da memecoin almak, rug pull’u fark etmek, cüzdan ve borsa seç
 = Kurtarma ifadesi | Cüzdanını yöneten 12 veya 24 kelime (seed phrase). Kimde varsa paran da ondadır.
 @telegram
 
+=== rug-pull-checker
+title: Solana token’ları için rug pull kontrolü
+desc: Ücretsiz rug pull kontrolü: bir Solana token adresini yapıştır, kırmızı bayrakları saniyeler içinde gör. Basma ve dondurma yetkisi, kilitli likidite, büyük cüzdanlar, yaş ve işlemler.
+# Rug pull kontrolü
+@lead Bir Solana token adresini yapıştır, kırmızı bayraklarını saniyeler içinde gör. Ücretsiz, üyelik yok.
+@checker
+## Her kontrol ne anlama geliyor?
+= Basma yetkisi | Bu yetki hâlâ açıksa biri istediği zaman yeni token basıp sana satabilir.
+= Dondurma yetkisi | Bu yetki hâlâ açıksa biri token’larını kilitleyip satmanı engelleyebilir.
+= Kilitli likidite | İşlem havuzundaki para. Kilitli ya da yakılmış değilse ekip onu çekebilir ve fiyat sıfıra iner.
+= İlk 10 cüzdan | Arzın çoğu birkaç cüzdandaysa, onlardan tek bir satış fiyatı çökertebilir.
+= Likidite | Likidite düşükse küçük bir satış bile fiyatı çok oynatır.
+= Yaş | Rug’ların çoğu ilk saatlerde ya da günlerde olur.
+= İşlemler | Çok alım olup hiç satım olmaması, insanların satamadığı anlamına gelebilir (honeypot).
+= İsim ve logo | Hâlâ değiştirilebiliyorsa token ileride kendini başka bir şey gibi gösterebilir.
+> **Bu her şeyi yakalayamaz.** Bir token tüm kontrollerden geçip yine de sıfıra gidebilir, örneğin ekip düpedüz satarsa. İlk bakış için kullan, sonra [rug pull rehberini](/guide-spot-a-rug-pull) oku.
+~ Butona bastığında tarayıcın verileri almak için adresi RugCheck ve DEX Screener’a gönderir. Bu sitede hiçbir şey saklanmaz. Ayrıntılar [gizlilik politikasında](/privacy).
+@guides-short
+@telegram
+
 === guide-spot-a-rug-pull
 title: Kriptoda rug pull nedir? Anlamak için 10 kontrol
 desc: Rug pull nedir, sert ve yumuşak rug pull farkı, ünlü bir örnek ve bir memecoin almadan önce rug pull’u fark etmek için on hızlı kontrol. Sade bir dille.
@@ -197,6 +264,7 @@ desc: Rug pull nedir, sert ve yumuşak rug pull farkı, ünlü bir örnek ve bir
 @lead Rug pull, bir coin’in arkasındakilerin parayı alıp seni değersiz bir şeyle bıraktığı bir kripto dolandırıcılığıdır. Adı, birinin ayağının altından «halıyı çekmek» deyiminden gelir. Hepsini yakalayamazsın, ama çoğunun işaretleri aynıdır.
 ~ Yazan: [o0o0i0o0o](/about). Son kontrol: Aralık 2026.
 @ad
+> **Vaktin mi yok?** Hızlı bir ilk bakış için token adresini [rug pull kontrolüne](/rug-pull-checker) yapıştır.
 ## En sık görülen üç tür
 ### Likiditeyi çekerler
 Coin’ler, SOL gibi gerçek paranın durduğu bir havuza karşı alınıp satılır. Havuz ekibin kontrolündeyse boşaltabilirler. Coin cüzdanında görünmeye devam eder ama karşılığında satabileceğin bir şey kalmaz.
@@ -518,6 +586,7 @@ Telegram’dan yazarsan gönderdiğin mesajı ve Telegram adını görürüm.
 - **TikTok videoları.** Bazı coin sayfalarında TikTok oynatıcısı bulunur. Yüklendiğinde TikTok IP adresini alır ve kendi gizlilik politikasına göre çerez kullanabilir.
 - **Ortaklık bağlantıları.** Tıkladığında gittiğin şirket, buradan geldiğini kaydetmek için çerez kullanabilir.
 - **Reklamlar.** Buradaki reklamlar bağlantısı olan düz resimlerdir. Tıkladıktan sonra reklam verenin kendi politikası geçerlidir.
+- **Rug pull kontrolü.** «Kontrol et»e bastığında tarayıcın verileri almak için token adresini doğrudan RugCheck ve DEX Screener’a gönderir; böylece onlar kendi gizlilik politikalarına göre IP adresini alır. Bu site adresi saklamaz.
 ## Veriler ne kadar saklanıyor?
 Sunucu kayıtları Render’ın sakladığı süre boyunca tutulur. Reklamlarla ilgili Telegram yazışmalarını kampanya bittikten {{keep_months}} ay sonra silerim.
 ## Hakların

@@ -95,6 +95,53 @@ g_score: {n} von {t} richtig
 g_end: Willst du alle zehn Prüfungen?
 g_learn: Zur Anleitung
 g_again: Noch mal spielen
+nav_checker: Rug-Check
+ck_label: Solana-Token-Adresse
+ck_ph: Token-Adresse einfügen
+ck_go: Prüfen
+ck_hint: Nur Solana-Tokens. Füge die Contract-Adresse (auch Mint genannt) ein, nicht den Namen oder Ticker.
+ck_nojs: Der Checker braucht JavaScript. Du kannst die Adresse auch direkt bei RugCheck oder DEX Screener einfügen.
+ck_bad: Das sieht nicht nach einer Solana-Token-Adresse aus. Sie hat 32 bis 44 Buchstaben und Zahlen.
+ck_wait: Wird geprüft …
+ck_fail: Die Daten sind gerade nicht abrufbar. Versuch es in einer Minute noch mal oder öffne den Token unten bei RugCheck oder DEX Screener.
+ck_none: Keine Handelsdaten für diese Adresse gefunden. Prüf, ob du sie komplett kopiert hast. Ganz neue Tokens tauchen manchmal erst nach ein paar Minuten auf.
+ck_part: {s} hat nicht geantwortet, deshalb fehlen einige Checks.
+ck_sum: {r} · {y}
+ck_rf: rote Flagge|rote Flaggen
+ck_wn: Warnung|Warnungen
+ck_sum0: Keine roten Flaggen gefunden
+ck_disc: Das sucht nur nach Warnzeichen. Keine roten Flaggen heißt nicht, dass ein Coin sicher ist, und es ist keine Kauf- oder Verkaufsempfehlung.
+ck_rugged: RugCheck hat diesen Token als Rug markiert.
+ck_red: Rote Flagge
+ck_yellow: Warnung
+ck_green: OK
+ck_grey: Keine Daten
+ck_t_mint: Minten
+ck_t_freeze: Einfrieren
+ck_t_lp: Gesperrte Liquidität
+ck_t_top: Top-10-Wallets
+ck_t_liq: Liquidität
+ck_t_age: Alter
+ck_t_trade: Handel, letzte 24 Std.
+ck_t_meta: Name und Logo
+ck_mint_off: Abgeschaltet. Niemand kann mehr Tokens erzeugen.
+ck_mint_on: Noch an. Jemand kann neue Tokens erzeugen und deine verwässern.
+ck_freeze_off: Abgeschaltet. Niemand kann deine Tokens einfrieren.
+ck_freeze_on: Noch an. Jemand kann Wallets einfrieren, sodass sie nicht verkaufen können.
+ck_lp: {n} des Pool-Geldes sind gesperrt oder verbrannt.
+ck_top: Sie halten {n} aller Tokens, Handelspools nicht mitgezählt.
+ck_liq: {n} in Handelspools.
+ck_age: Erster Pool eröffnet am {d}.
+ck_age_new: Erster Pool vor weniger als einem Tag eröffnet. Die meisten Rugs passieren früh.
+ck_age_week: Erster Pool eröffnet am {d}, vor weniger als einer Woche.
+ck_trade: {b} Käufe, {s} Verkäufe, {v} gehandelt.
+ck_trade_nosell: {b} Käufe, aber kein einziger Verkauf. Vielleicht kann niemand verkaufen.
+ck_trade_dead: Kaum jemand handelt ihn.
+ck_meta_mut: Der Ersteller kann sie noch ändern.
+ck_meta_fix: Gesperrt. Sie lassen sich nicht ändern.
+ck_more: RugCheck meldet außerdem (auf Englisch)
+ck_links: Genauer hinsehen
+ck_src: Daten von RugCheck und DEX Screener, abgerufen {t}.
 
 === game
 rug | Das Team kann noch neue Coins erzeugen. | Es kann Millionen davon erzeugen und den Preis zerstören. Prüf, ob das Mint-Recht aus ist.
@@ -187,6 +234,26 @@ desc: Einfache Anleitungen: Memecoins auf Solana kaufen, Rug Pulls erkennen und 
 = Seed-Phrase | Die 12 oder 24 Wörter, die deine Wallet steuern. Wer sie hat, hat dein Geld.
 @telegram
 
+=== rug-pull-checker
+title: Rug-Pull-Checker für Solana-Tokens
+desc: Kostenloser Rug-Pull-Checker: Solana-Token-Adresse einfügen und die roten Flaggen in Sekunden sehen. Mint- und Freeze-Rechte, gesperrte Liquidität, Top-Wallets, Alter und Handel.
+# Rug-Pull-Checker
+@lead Füge eine Solana-Token-Adresse ein und sieh ihre roten Flaggen in Sekunden. Kostenlos, ohne Anmeldung.
+@checker
+## Was jeder Check bedeutet
+= Minten | Ist das Mint-Recht noch an, kann jemand jederzeit neue Tokens drucken und sie auf den Markt werfen.
+= Einfrieren | Ist das Freeze-Recht noch an, kann jemand deine Tokens sperren, sodass du nicht verkaufen kannst.
+= Gesperrte Liquidität | Das Geld im Handelspool. Ist es nicht gesperrt oder verbrannt, kann das Team es abziehen und der Preis fällt auf null.
+= Top-10-Wallets | Halten wenige Wallets fast alles, kann ein einziger Verkauf von ihnen den Preis abstürzen lassen.
+= Liquidität | Bei wenig Liquidität bewegt schon ein kleiner Verkauf den Preis stark.
+= Alter | Die meisten Rugs passieren in den ersten Stunden oder Tagen.
+= Handel | Viele Käufe und keine Verkäufe können heißen, dass niemand verkaufen kann (ein Honeypot).
+= Name und Logo | Lassen sie sich noch ändern, kann sich der Token später als etwas anderes ausgeben.
+> **Das erkennt nicht alles.** Ein Token kann jeden Check bestehen und trotzdem auf null fallen, zum Beispiel wenn das Team einfach verkauft. Nutz es als ersten Blick und lies dann die [Anleitung zu Rug Pulls](/guide-spot-a-rug-pull).
+~ Wenn du auf den Button drückst, schickt dein Browser die Adresse an RugCheck und DEX Screener, um die Daten zu holen. Diese Seite speichert nichts. Mehr in der [Datenschutzerklärung](/privacy).
+@guides-short
+@telegram
+
 === guide-spot-a-rug-pull
 title: Rug Pull bei Krypto: was es ist und 10 Checks, um ihn zu erkennen
 desc: Was ein Rug Pull ist, harte und weiche Rug Pulls, ein berühmtes Beispiel und zehn schnelle Checks, um einen vor dem Memecoin-Kauf zu erkennen. Einfach erklärt.
@@ -194,6 +261,7 @@ desc: Was ein Rug Pull ist, harte und weiche Rug Pulls, ein berühmtes Beispiel 
 @lead Ein Rug Pull ist ein Krypto-Betrug, bei dem die Leute hinter einem Coin das Geld nehmen und dich mit etwas Wertlosem sitzen lassen. Der Name kommt davon, jemandem den Teppich unter den Füßen wegzuziehen. Du erkennst nicht jeden, aber die meisten haben dieselben Anzeichen.
 ~ Von [o0o0i0o0o](/about). Zuletzt geprüft: Dezember 2026.
 @ad
+> **Wenig Zeit?** Füg die Token-Adresse in den [Rug-Pull-Checker](/rug-pull-checker) ein, für einen schnellen ersten Blick.
 ## Die drei häufigsten Arten
 ### Sie ziehen die Liquidität ab
 Coins werden gegen einen Topf mit echtem Geld gehandelt, zum Beispiel SOL. Wenn das Team diesen Pool kontrolliert, kann es ihn leeren. Der Coin steht noch in deiner Wallet, aber es ist nichts mehr da, wogegen du ihn verkaufen könntest.
@@ -536,6 +604,7 @@ Schreibst du mir auf Telegram, sehe ich deine Nachricht und deinen Telegram-Name
 - **TikTok-Videos.** Manche Coin-Seiten zeigen einen TikTok-Player. Wenn er lädt, erhält TikTok deine IP-Adresse und kann nach seinen eigenen Datenschutzregeln Cookies setzen.
 - **Affiliate-Links.** Wenn du darauf klickst, kann die Zielseite mit Cookies festhalten, dass du von hier kommst.
 - **Anzeigen.** Anzeigen sind hier einfache Bilder mit Link. Nach dem Klick gelten die Regeln des Werbekunden.
+- **Rug-Pull-Checker.** Wenn du auf „Prüfen“ drückst, schickt dein Browser die Token-Adresse direkt an RugCheck und DEX Screener, um die Daten zu holen. Sie erhalten dabei deine IP-Adresse nach ihren eigenen Datenschutzregeln. Diese Seite speichert die Adresse nicht.
 ## Wie lange Daten gespeichert werden
 Server-Protokolle bleiben so lange gespeichert, wie Render sie aufbewahrt. Telegram-Chats über Anzeigen lösche ich {{keep_months}} Monate nach Ende der Kampagne.
 ## Deine Rechte

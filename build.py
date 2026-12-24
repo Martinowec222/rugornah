@@ -7,7 +7,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(ROOT, 'pub
 LANGS = {'en': ('en', 'English', 'en_US'), 'es': ('es', 'Español', 'es_ES'), 'pt': ('pt-BR', 'Português', 'pt_BR'),
          'tr': ('tr', 'Türkçe', 'tr_TR'), 'de': ('de', 'Deutsch', 'de_DE')}
 GAS = {'solana': 'SOL', 'ethereum': 'ETH', 'base': 'ETH', 'bnb chain': 'BNB'}
-PAGES = ['', 'new-launches', 'guides', 'guide-spot-a-rug-pull', 'guide-buy-memecoins-solana', 'guide-best-wallets',
+PAGES = ['', 'new-launches', 'guides', 'rug-pull-checker', 'guide-spot-a-rug-pull', 'guide-buy-memecoins-solana', 'guide-best-wallets',
          'guide-best-exchanges', 'guide-technical-analysis', 'guide-my-mistakes', 'advertise', 'about', 'disclaimer', 'privacy']
 GUIDES = [('guide-spot-a-rug-pull', 'guide_rug'), ('guide-buy-memecoins-solana', 'guide_buy'),
           ('guide-best-wallets', 'guide_wallets'), ('guide-best-exchanges', 'guide_exchanges'), ('guide-technical-analysis', 'guide_ta'), ('guide-my-mistakes', 'guide_mistakes')]
@@ -27,7 +27,7 @@ _ry = open(os.path.join(ROOT, 'render.yaml'), encoding='utf-8').read()
 # affiliate buttons stay hidden until their link in render.yaml is real
 LIVE_GO = {k for k, d in re.findall(r'source: /go/(\S+)\s+destination: (\S+)', _ry) if 'REPLACE' not in d}
 import hashlib   # changes the ?v= number when the design changes, so visitors get the new one at once
-VER = hashlib.md5(b''.join(open(os.path.join(ROOT, 'static', f), 'rb').read() for f in ('styles.css', 'app.js'))).hexdigest()[:8]
+VER = hashlib.md5(b''.join(open(os.path.join(ROOT, 'static', f), 'rb').read() for f in ('styles.css', 'app.js', 'checker.js'))).hexdigest()[:8]
 import json
 LD = '\n<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': [{'@type': 'Organization', 'name': SITE['name'], 'url': 'https://' + SITE['domain'].strip('/') + '/', 'logo': 'https://' + SITE['domain'].strip('/') + '/icon-512.png'}, {'@type': 'WebSite', 'name': SITE['name'], 'url': 'https://' + SITE['domain'].strip('/') + '/'}]}) + '</script>'
 NAME = SITE['name']; TT = SITE['tiktok']; TG = SITE['telegram']; CT = SITE['contact']
@@ -220,6 +220,16 @@ class L:
         return f'<p class="affp"><a class="btn{" line" if line else ""}" href="/go/{slug}" rel="sponsored nofollow noopener" target="_blank">{esc(label)}</a><span class="aff">{s.t("affiliate")}</span></p>'
     def telegram(s):
         return f'<section class="cta"><h2>{s.t("tg_title")}</h2><p>{s.t("tg_text")}</p>{s.btn(TG, s.t("tg_button"))}<p class="soft">{s.t("tg_note")}</p>{svg("plane")}</section>'
+    def checker(s):
+        """The rug pull checker form. static/checker.js fills in the results."""
+        t = s.t; words = {k: v for k, v in s.ui.items() if k.startswith('ck_')}
+        return (f'<section class="chk" data-t="{esc(json.dumps(words, ensure_ascii=False))}">\n'
+                f'<form class="chk-form" autocomplete="off"><label for="ca">{t("ck_label")}</label>'
+                f'<div class="chk-row"><input id="ca" name="ca" type="text" inputmode="text" spellcheck="false" autocapitalize="off" maxlength="200" placeholder="{t("ck_ph")}" required>'
+                f'<button class="btn" type="submit">{t("ck_go")}</button></div>'
+                f'<p class="soft">{t("ck_hint")}</p></form>\n'
+                f'<p class="chk-msg" role="status" aria-live="polite" hidden></p>\n<div class="chk-out" hidden></div>\n'
+                f'<noscript><div class="note"><p>{t("ck_nojs")}</p></div></noscript></section>')
     def prices(s):
         r = ''
         for k, size in (('top', '728x90, 320x100'), ('box', '300x250'), ('featured', ''), ('launch', ''), ('review', '')):
@@ -271,6 +281,7 @@ class L:
                 elif cmd == 'tiktok': out.append(s.btn(TT, s.t('tiktok_button')))
                 elif cmd == 'channel': out.append(s.btn(TG, s.t('tg_button'), True))
                 elif cmd == 'prices': out.append(s.prices())
+                elif cmd == 'checker': out.append(s.checker())
                 elif cmd == 'hotlist': out.append(s.hot())
                 elif cmd == 'newlist': out.append(s.new())
                 elif cmd == 'featured-home': out.append(s.featured('home'))
@@ -345,7 +356,7 @@ class L:
         return '\n<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>'
     def shell(s, slug, title, desc, body, index=True, ads=True, og='website', alts=True):
         t = s.t; hl, _, loc = LANGS[s.c]; url = BASE + s.url(slug)
-        links = [('', 'nav_home'), ('new-launches', 'nav_new'), ('guides', 'nav_guides'), ('advertise', 'nav_advertise'), ('about', 'nav_about')]
+        links = [('', 'nav_home'), ('new-launches', 'nav_new'), ('guides', 'nav_guides'), ('rug-pull-checker', 'nav_checker'), ('advertise', 'nav_advertise'), ('about', 'nav_about')]
         nav = ''.join(f'<a href="{s.url(h)}"{" aria-current=page" if h == slug else ""}>{t(k)}</a>' for h, k in links)
         to = lambda c: ('/' if c == 'en' else f'/{c}/') + (slug if alts else '')
         lang = ''.join(f'<a href="{to(c)}" lang="{LANGS[c][0]}" hreflang="{LANGS[c][0]}"{" aria-current=page" if c == s.c else ""}>{LANGS[c][1]}</a>' for c in LANGS)
@@ -377,7 +388,7 @@ class L:
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/anton.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v={VER}">{f"{chr(10)}<script src=/app.js?v={VER} defer></script>" if slug == "" else ""}
+<link rel="stylesheet" href="/styles.css?v={VER}">{f"{chr(10)}<script src=/app.js?v={VER} defer></script>" if slug == "" else ""}{f"{chr(10)}<script src=/checker.js?v={VER} defer></script>" if slug == "rug-pull-checker" else ""}
 </head>
 <body>
 <a class="skip" href="#main">{t("skip")}</a>

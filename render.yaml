@@ -43,7 +43,7 @@ services:
       # ---- Security ----
       - path: /*
         name: Content-Security-Policy
-        value: "default-src 'none'; script-src 'self'; manifest-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; frame-src https://www.tiktok.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+        value: "default-src 'none'; script-src 'self'; manifest-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://api.rugcheck.xyz https://api.dexscreener.com; frame-src https://www.tiktok.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
       - path: /*
         name: X-Content-Type-Options
         value: nosniff
@@ -69,6 +69,9 @@ services:
         name: Cache-Control
         value: public, max-age=0, must-revalidate
       - path: /guides
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /rug-pull-checker
         name: Cache-Control
         value: public, max-age=0, must-revalidate
       - path: /guide-spot-a-rug-pull
@@ -120,6 +123,9 @@ services:
         name: Cache-Control
         value: public, max-age=3600, stale-while-revalidate=86400
       - path: /app.js
+        name: Cache-Control
+        value: public, max-age=3600, stale-while-revalidate=86400
+      - path: /checker.js
         name: Cache-Control
         value: public, max-age=3600, stale-while-revalidate=86400
       - path: /coins/*

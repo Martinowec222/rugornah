@@ -95,6 +95,53 @@ g_score: {n} de {t} bien
 g_end: ¿Quieres las diez comprobaciones?
 g_learn: Abrir la guía
 g_again: Jugar otra vez
+nav_checker: Detector de rugs
+ck_label: Dirección del token en Solana
+ck_ph: Pega la dirección del token
+ck_go: Comprobar
+ck_hint: Solo tokens de Solana. Pega la dirección del contrato (también llamada mint), no el nombre ni el ticker.
+ck_nojs: El detector necesita JavaScript. También puedes pegar la dirección directamente en RugCheck o DEX Screener.
+ck_bad: Eso no parece una dirección de token de Solana. Debe tener entre 32 y 44 letras y números.
+ck_wait: Comprobando…
+ck_fail: Ahora mismo no se pudieron obtener los datos. Prueba otra vez en un minuto o abre el token en RugCheck o DEX Screener aquí abajo.
+ck_none: No hay datos de trading para esta dirección. Comprueba que la copiaste entera. Los tokens muy nuevos pueden tardar unos minutos en aparecer.
+ck_part: {s} no respondió, así que faltan algunas comprobaciones.
+ck_sum: {r} · {y}
+ck_rf: señal roja|señales rojas
+ck_wn: aviso|avisos
+ck_sum0: No se encontraron señales rojas
+ck_disc: Esto solo busca señales de alerta. Que no haya señales rojas no hace segura una moneda, y no es un consejo para comprar o vender.
+ck_rugged: RugCheck ha marcado este token como rug.
+ck_red: Señal roja
+ck_yellow: Aviso
+ck_green: OK
+ck_grey: Sin datos
+ck_t_mint: Emisión
+ck_t_freeze: Congelación
+ck_t_lp: Liquidez bloqueada
+ck_t_top: Top 10 carteras
+ck_t_liq: Liquidez
+ck_t_age: Antigüedad
+ck_t_trade: Trading, últimas 24 h
+ck_t_meta: Nombre y logo
+ck_mint_off: Desactivada. Nadie puede crear más tokens.
+ck_mint_on: Sigue activa. Alguien puede crear más tokens y diluir los tuyos.
+ck_freeze_off: Desactivada. Nadie puede congelar tus tokens.
+ck_freeze_on: Sigue activa. Alguien puede congelar carteras para que no puedan vender.
+ck_lp: El {n} del dinero del pool está bloqueado o quemado.
+ck_top: Tienen el {n} de todos los tokens, sin contar los pools de trading.
+ck_liq: {n} en pools de trading.
+ck_age: El primer pool se abrió el {d}.
+ck_age_new: El primer pool se abrió hace menos de un día. La mayoría de los rugs pasan al principio.
+ck_age_week: El primer pool se abrió el {d}, hace menos de una semana.
+ck_trade: {b} compras, {s} ventas, {v} negociados.
+ck_trade_nosell: {b} compras y ninguna venta. Puede que la gente no pueda vender.
+ck_trade_dead: Casi nadie lo está negociando.
+ck_meta_mut: El creador todavía puede cambiarlos.
+ck_meta_fix: Bloqueados. No se pueden cambiar.
+ck_more: RugCheck también avisa de esto (en inglés)
+ck_links: Mira más a fondo
+ck_src: Datos de RugCheck y DEX Screener, obtenidos {t}.
 
 === game
 rug | El equipo todavía puede crear monedas nuevas. | Puede crear millones y hundir el precio. Comprueba que el permiso «mint» está desactivado.
@@ -187,6 +234,26 @@ desc: Guías en lenguaje claro para comprar memecoins en Solana, detectar rug pu
 = Frase semilla | Las 12 o 24 palabras que controlan tu wallet. Quien las tenga, tiene tu dinero.
 @telegram
 
+=== rug-pull-checker
+title: Detector de rug pulls para tokens de Solana
+desc: Detector de rug pulls gratis: pega la dirección de un token de Solana y mira sus señales rojas en segundos. Emisión, congelación, liquidez bloqueada, mayores carteras, antigüedad y trading.
+# Detector de rug pulls
+@lead Pega la dirección de un token de Solana y mira sus señales rojas en segundos. Gratis y sin registro.
+@checker
+## Qué significa cada comprobación
+= Emisión | Si el permiso de emisión sigue activo, alguien puede crear tokens nuevos cuando quiera y vendértelos encima.
+= Congelación | Si el permiso de congelación sigue activo, alguien puede bloquear tus tokens para que no puedas vender.
+= Liquidez bloqueada | El dinero del pool de trading. Si no está bloqueado o quemado, el equipo puede sacarlo y el precio se va a cero.
+= Top 10 carteras | Si unas pocas carteras tienen casi todo, una sola venta suya puede hundir el precio.
+= Liquidez | Con poca liquidez, hasta una venta pequeña mueve mucho el precio.
+= Antigüedad | La mayoría de los rugs pasan en las primeras horas o días.
+= Trading | Muchas compras y ninguna venta pueden significar que la gente no puede vender (un honeypot).
+= Nombre y logo | Si todavía se pueden cambiar, el token puede hacerse pasar por otro más adelante.
+> **Esto no lo detecta todo.** Un token puede pasar todas las comprobaciones y aun así irse a cero, por ejemplo si el equipo simplemente vende. Úsalo como primer vistazo y luego lee la [guía sobre rug pulls](/guide-spot-a-rug-pull).
+~ Al pulsar el botón, tu navegador envía la dirección a RugCheck y DEX Screener para obtener los datos. Esta web no guarda nada. Más en la [política de privacidad](/privacy).
+@guides-short
+@telegram
+
 === guide-spot-a-rug-pull
 title: Rug pull en cripto: qué es y 10 comprobaciones para detectarlo
 desc: Qué es un rug pull, rug pulls duros y suaves, un caso famoso y diez comprobaciones rápidas para detectarlo antes de comprar una memecoin. En lenguaje claro.
@@ -194,6 +261,7 @@ desc: Qué es un rug pull, rug pulls duros y suaves, un caso famoso y diez compr
 @lead Un rug pull es una estafa cripto en la que los que están detrás de una moneda se llevan el dinero y te dejan con algo que no vale nada. El nombre viene de «tirar de la alfombra» bajo los pies de alguien. No puedes detectarlos todos, pero la mayoría tiene las mismas señales.
 ~ Por [o0o0i0o0o](/about). Última revisión: diciembre de 2026.
 @ad
+> **¿Vas con prisa?** Pega la dirección del token en el [detector de rug pulls](/rug-pull-checker) para un primer vistazo rápido.
 ## Los tres tipos más comunes
 ### Se llevan la liquidez
 Las monedas se negocian contra un fondo de dinero real, como SOL. Si el equipo controla ese fondo, puede vaciarlo. La moneda sigue apareciendo en tu wallet, pero ya no queda nada por lo que venderla.
@@ -538,6 +606,7 @@ Si me escribes por Telegram, veo lo que me envías y tu nombre de Telegram.
 - **Vídeos de TikTok.** Algunas páginas de monedas muestran un reproductor de TikTok. Al cargarse, TikTok recibe tu dirección IP y puede poner cookies según su propia política de privacidad.
 - **Enlaces de afiliado.** Al pulsarlos, la empresa a la que llegas puede usar cookies para registrar que vienes de aquí.
 - **Anuncios.** Los anuncios son simples imágenes con enlace. Después de pulsar, se aplica la política del anunciante.
+- **Detector de rug pulls.** Al pulsar «Comprobar», tu navegador envía la dirección del token directamente a RugCheck y DEX Screener para obtener los datos, así que reciben tu dirección IP según sus propias políticas de privacidad. Esta web no guarda la dirección.
 ## Cuánto tiempo se guardan los datos
 Los registros del servidor se guardan el tiempo que los conserve Render. Borro las conversaciones de Telegram sobre anuncios {{keep_months}} meses después de terminar la campaña.
 ## Tus derechos
